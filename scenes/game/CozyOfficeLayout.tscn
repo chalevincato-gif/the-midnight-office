@@ -1,0 +1,680 @@
+[gd_scene format=3]
+
+[sub_resource type="BoxShape3D" id="OfficeFloorShape"]
+size = Vector3(8.4, 0.08, 6.6)
+
+[sub_resource type="BoxShape3D" id="OfficeCeilingShape"]
+size = Vector3(8.4, 0.08, 6.6)
+
+[sub_resource type="BoxShape3D" id="AnnexFloorShape"]
+size = Vector3(5.25, 0.08, 8.6)
+
+[sub_resource type="BoxShape3D" id="AnnexCeilingShape"]
+size = Vector3(5.25, 0.08, 8.6)
+
+[sub_resource type="BoxShape3D" id="FoyerFloorShape"]
+size = Vector3(3.53, 0.08, 2.15)
+
+[sub_resource type="BoxShape3D" id="FoyerCeilingShape"]
+size = Vector3(3.53, 0.08, 2.15)
+
+[sub_resource type="BoxShape3D" id="NorthWallShape"]
+size = Vector3(13.81, 2.95, 0.16)
+
+[sub_resource type="BoxShape3D" id="WestWallShape"]
+size = Vector3(0.16, 2.95, 6.76)
+
+[sub_resource type="BoxShape3D" id="EastWallShape"]
+size = Vector3(0.16, 2.95, 8.76)
+
+[sub_resource type="BoxShape3D" id="AnnexSouthShape"]
+size = Vector3(5.41, 2.95, 0.16)
+
+[sub_resource type="BoxShape3D" id="AnnexReturnShape"]
+size = Vector3(0.16, 2.95, 2.16)
+
+[sub_resource type="BoxShape3D" id="OfficeSouthLeftShape"]
+size = Vector3(2.18, 2.95, 0.16)
+
+[sub_resource type="BoxShape3D" id="FoyerWestShape"]
+size = Vector3(0.16, 2.95, 2.31)
+
+[sub_resource type="BoxShape3D" id="FoyerEastShape"]
+size = Vector3(0.16, 2.95, 2.31)
+
+[sub_resource type="BoxShape3D" id="EntryWallShape"]
+size = Vector3(3.69, 2.95, 0.16)
+
+[sub_resource type="BoxShape3D" id="NorthPierShape"]
+size = Vector3(0.16, 2.95, 2.1)
+
+[sub_resource type="BoxShape3D" id="SouthPierShape"]
+size = Vector3(0.16, 2.95, 1.2)
+
+[sub_resource type="BoxShape3D" id="WindowJambLeftShape"]
+size = Vector3(0.33, 2.95, 0.16)
+
+[sub_resource type="BoxShape3D" id="WindowJambRightShape"]
+size = Vector3(0.32, 2.95, 0.16)
+
+[sub_resource type="BoxShape3D" id="SillWallShape"]
+size = Vector3(2.68, 0.77, 0.16)
+
+[sub_resource type="BoxShape3D" id="WindowLintelShape"]
+size = Vector3(2.68, 0.3, 0.16)
+
+[sub_resource type="BoxShape3D" id="OfficeGlazingShape"]
+size = Vector3(2.52, 1.89, 0.043)
+
+[sub_resource type="BoxShape3D" id="SurveillanceScreenShape"]
+size = Vector3(3.12, 2.48, 0.12)
+
+[sub_resource type="BoxShape3D" id="ArchiveReadingTableShape"]
+size = Vector3(1.27, 0.8, 0.69)
+
+[sub_resource type="BoxShape3D" id="ArchiveChairSeatShape"]
+size = Vector3(0.71, 0.46, 0.64)
+
+[sub_resource type="BoxShape3D" id="ArchiveChairBackShape"]
+size = Vector3(0.7, 0.53, 0.15)
+
+[sub_resource type="BoxShape3D" id="ArchiveGlassCabinetShape"]
+size = Vector3(0.6, 2.3, 1.5)
+
+[sub_resource type="BoxShape3D" id="ArchiveLadderShape"]
+size = Vector3(0.36, 1.88, 0.3)
+
+[sub_resource type="BoxShape3D" id="Planter0Shape"]
+size = Vector3(0.31, 0.3, 0.31)
+
+[sub_resource type="BoxShape3D" id="Planter1Shape"]
+size = Vector3(0.31, 0.3, 0.31)
+
+[sub_resource type="BoxShape3D" id="Planter2Shape"]
+size = Vector3(0.31, 0.3, 0.31)
+
+[sub_resource type="BoxShape3D" id="DeskTopShape"]
+size = Vector3(0.944, 0.078, 2.1)
+
+[sub_resource type="BoxShape3D" id="DeskPedestal0Shape"]
+size = Vector3(0.788, 0.7, 0.53)
+
+[sub_resource type="BoxShape3D" id="DeskPedestal2Shape"]
+size = Vector3(0.788, 0.7, 0.53)
+
+[sub_resource type="BoxShape3D" id="DeskModestyShape"]
+size = Vector3(0.037, 0.48, 1.11)
+
+[sub_resource type="BoxShape3D" id="ChairSeatShape"]
+size = Vector3(0.59, 0.54, 0.52)
+
+[sub_resource type="BoxShape3D" id="SurveillanceChairSeatShape"]
+size = Vector3(0.52, 0.542, 0.59)
+
+[sub_resource type="BoxShape3D" id="ChairBackShape"]
+size = Vector3(0.123, 0.55, 0.527)
+
+[sub_resource type="BoxShape3D" id="SurveillanceChairBackShape"]
+size = Vector3(0.527, 0.55, 0.123)
+
+[sub_resource type="BoxShape3D" id="CCTVTopShape"]
+size = Vector3(2.841, 0.067, 0.767)
+
+[sub_resource type="BoxShape3D" id="CCTVBase0Shape"]
+size = Vector3(0.394, 0.725, 0.573)
+
+[sub_resource type="BoxShape3D" id="CCTVBase2Shape"]
+size = Vector3(0.394, 0.725, 0.573)
+
+[sub_resource type="BoxShape3D" id="ConsoleStretcherShape"]
+size = Vector3(1.48, 0.076, 0.068)
+
+[sub_resource type="BoxShape3D" id="LibraryBookcase0Shape"]
+size = Vector3(3.93, 2.91, 0.51)
+
+[sub_resource type="BoxShape3D" id="FilingCabinet0Shape"]
+size = Vector3(0.67, 1.34, 1.35)
+
+[sub_resource type="BoxShape3D" id="SetteeBaseShape"]
+size = Vector3(0.86, 0.536, 2.04)
+
+[sub_resource type="BoxShape3D" id="SetteeBackShape"]
+size = Vector3(0.359, 0.505, 2.0)
+
+[sub_resource type="BoxShape3D" id="SetteeArm0Shape"]
+size = Vector3(0.844, 0.248, 0.254)
+
+[sub_resource type="BoxShape3D" id="SetteeArm2Shape"]
+size = Vector3(0.844, 0.248, 0.254)
+
+[sub_resource type="BoxShape3D" id="CoffeeTableShape"]
+size = Vector3(0.606, 0.486, 1.095)
+
+[sub_resource type="BoxShape3D" id="LoungeLampBaseShape"]
+size = Vector3(0.26, 1.46, 0.26)
+
+[sub_resource type="BoxShape3D" id="SurveillanceStorageShape"]
+size = Vector3(0.595, 2.14, 0.505)
+
+[sub_resource type="BoxShape3D" id="DeskSideCabinetShape"]
+size = Vector3(0.85, 0.82, 0.4)
+
+[sub_resource type="BoxShape3D" id="CaseworkTableShape"]
+size = Vector3(2.12, 0.8, 1.02)
+
+[sub_resource type="BoxShape3D" id="ArchiveStockroomReturnShape"]
+size = Vector3(2.11, 2.92, 0.13)
+
+[sub_resource type="BoxShape3D" id="MainDeskShape"]
+size = Vector3(0.38, 0.6, 0.8)
+
+[sub_resource type="BoxShape3D" id="TelephoneShape"]
+size = Vector3(0.32, 0.318, 0.42)
+
+[sub_resource type="BoxShape3D" id="EvidenceBoardShape"]
+size = Vector3(2.39, 1.26, 0.29)
+
+[sub_resource type="BoxShape3D" id="CCTVStationShape"]
+size = Vector3(0.53, 0.13, 0.2)
+
+[sub_resource type="BoxShape3D" id="ArchiveShape"]
+size = Vector3(0.24, 0.3, 0.35)
+
+[sub_resource type="BoxShape3D" id="ClosedRecordsShape"]
+size = Vector3(0.24, 0.3, 0.35)
+
+[sub_resource type="BoxShape3D" id="ArchiveChairShape"]
+size = Vector3(0.75, 0.7, 0.68)
+
+[sub_resource type="BoxShape3D" id="DeskChairShape"]
+size = Vector3(0.64, 0.64, 0.6)
+
+[sub_resource type="BoxShape3D" id="ReviewChairShape"]
+size = Vector3(0.61, 0.63, 0.66)
+
+[sub_resource type="BoxShape3D" id="LoungeSeatShape"]
+size = Vector3(0.73, 0.27, 0.7)
+
+[sub_resource type="BoxShape3D" id="DeskComputerShape"]
+size = Vector3(0.19, 0.36, 0.48)
+
+[sub_resource type="BoxShape3D" id="DeskDrawerShape"]
+size = Vector3(0.18, 0.16, 0.43)
+
+[sub_resource type="BoxShape3D" id="ReferenceBooksShape"]
+size = Vector3(0.21, 0.267, 0.145)
+
+[sub_resource type="BoxShape3D" id="FootageReferenceShape"]
+size = Vector3(0.21, 0.267, 0.145)
+
+[sub_resource type="BoxShape3D" id="PastLedgerShape"]
+size = Vector3(0.37, 0.1, 0.27)
+
+[sub_resource type="BoxShape3D" id="CoffeeShape"]
+size = Vector3(0.17, 0.18, 0.17)
+
+[sub_resource type="BoxShape3D" id="WorkshopPlanShape"]
+size = Vector3(0.57, 0.064, 0.39)
+
+[sub_resource type="BoxShape3D" id="TableEvidenceShape"]
+size = Vector3(0.37, 0.096, 0.27)
+
+[node name="OfficeLayout" type="Node3D"]
+
+[node name="Collision" type="StaticBody3D" parent="."]
+
+[node name="OfficeFloor" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0.0, -0.04, 0.0)
+shape = SubResource("OfficeFloorShape")
+
+[node name="OfficeCeiling" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0.0, 2.99, 0.0)
+shape = SubResource("OfficeCeilingShape")
+
+[node name="AnnexFloor" type="CollisionShape3D" parent="Collision"]
+position = Vector3(6.825, -0.04, 1.0)
+shape = SubResource("AnnexFloorShape")
+
+[node name="AnnexCeiling" type="CollisionShape3D" parent="Collision"]
+position = Vector3(6.825, 2.99, 1.0)
+shape = SubResource("AnnexCeilingShape")
+
+[node name="FoyerFloor" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-0.415, -0.04, 4.375)
+shape = SubResource("FoyerFloorShape")
+
+[node name="FoyerCeiling" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-0.415, 2.99, 4.375)
+shape = SubResource("FoyerCeilingShape")
+
+[node name="NorthWall" type="CollisionShape3D" parent="Collision"]
+position = Vector3(2.625, 1.475, -3.38)
+shape = SubResource("NorthWallShape")
+
+[node name="WestWall" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-4.28, 1.475, 0.0)
+shape = SubResource("WestWallShape")
+
+[node name="EastWall" type="CollisionShape3D" parent="Collision"]
+position = Vector3(9.53, 1.475, 1.0)
+shape = SubResource("EastWallShape")
+
+[node name="AnnexSouth" type="CollisionShape3D" parent="Collision"]
+position = Vector3(6.825, 1.475, 5.38)
+shape = SubResource("AnnexSouthShape")
+
+[node name="AnnexReturn" type="CollisionShape3D" parent="Collision"]
+position = Vector3(4.12, 1.475, 4.3)
+shape = SubResource("AnnexReturnShape")
+
+[node name="OfficeSouthLeft" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-3.19, 1.475, 3.38)
+shape = SubResource("OfficeSouthLeftShape")
+
+[node name="FoyerWest" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-2.26, 1.475, 4.375)
+shape = SubResource("FoyerWestShape")
+
+[node name="FoyerEast" type="CollisionShape3D" parent="Collision"]
+position = Vector3(1.43, 1.475, 4.375)
+shape = SubResource("FoyerEastShape")
+
+[node name="EntryWall" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-0.415, 1.475, 5.53)
+shape = SubResource("EntryWallShape")
+
+[node name="NorthPier" type="CollisionShape3D" parent="Collision"]
+position = Vector3(4.28, 1.475, -2.33)
+shape = SubResource("NorthPierShape")
+
+[node name="SouthPier" type="CollisionShape3D" parent="Collision"]
+position = Vector3(4.28, 1.475, 2.78)
+shape = SubResource("SouthPierShape")
+
+[node name="WindowJambLeft" type="CollisionShape3D" parent="Collision"]
+position = Vector3(1.435, 1.475, 3.38)
+shape = SubResource("WindowJambLeftShape")
+
+[node name="WindowJambRight" type="CollisionShape3D" parent="Collision"]
+position = Vector3(4.12, 1.475, 3.38)
+shape = SubResource("WindowJambRightShape")
+
+[node name="SillWall" type="CollisionShape3D" parent="Collision"]
+position = Vector3(2.78, 0.385, 3.38)
+shape = SubResource("SillWallShape")
+
+[node name="WindowLintel" type="CollisionShape3D" parent="Collision"]
+position = Vector3(2.78, 2.8, 3.38)
+shape = SubResource("WindowLintelShape")
+
+[node name="OfficeGlazing" type="CollisionShape3D" parent="Collision"]
+position = Vector3(2.78, 1.71, 3.33)
+shape = SubResource("OfficeGlazingShape")
+
+[node name="SurveillanceScreen" type="CollisionShape3D" parent="Collision"]
+position = Vector3(7.83, 1.24, -0.58)
+shape = SubResource("SurveillanceScreenShape")
+
+[node name="ArchiveReadingTable" type="CollisionShape3D" parent="Collision"]
+position = Vector3(7.55, 0.4, 3.88)
+shape = SubResource("ArchiveReadingTableShape")
+
+[node name="ArchiveChairSeat" type="CollisionShape3D" parent="Collision"]
+position = Vector3(7.37, 0.23, 2.72)
+shape = SubResource("ArchiveChairSeatShape")
+
+[node name="ArchiveChairBack" type="CollisionShape3D" parent="Collision"]
+position = Vector3(7.37, 0.738, 2.429)
+shape = SubResource("ArchiveChairBackShape")
+
+[node name="ArchiveGlassCabinet" type="CollisionShape3D" parent="Collision"]
+position = Vector3(4.535, 1.15, 4.355)
+shape = SubResource("ArchiveGlassCabinetShape")
+
+[node name="ArchiveLadder" type="CollisionShape3D" parent="Collision"]
+position = Vector3(5.563, 0.94, 4.298)
+shape = SubResource("ArchiveLadderShape")
+
+[node name="Planter0" type="CollisionShape3D" parent="Collision"]
+position = Vector3(4.51, 0.15, 2.98)
+shape = SubResource("Planter0Shape")
+
+[node name="Planter1" type="CollisionShape3D" parent="Collision"]
+position = Vector3(9.16, 0.15, 3.52)
+shape = SubResource("Planter1Shape")
+
+[node name="Planter2" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-1.99, 0.15, 5.1)
+shape = SubResource("Planter2Shape")
+
+[node name="DeskTop" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-3.58, 0.814, -1.64)
+shape = SubResource("DeskTopShape")
+
+[node name="DeskPedestal0" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-3.572, 0.35, -2.395)
+shape = SubResource("DeskPedestal0Shape")
+
+[node name="DeskPedestal2" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-3.572, 0.35, -0.885)
+shape = SubResource("DeskPedestal2Shape")
+
+[node name="DeskModesty" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-3.903, 0.431, -1.64)
+shape = SubResource("DeskModestyShape")
+
+[node name="ChairSeat" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-2.743, 0.272, -1.805)
+shape = SubResource("ChairSeatShape")
+
+[node name="SurveillanceChairSeat" type="CollisionShape3D" parent="Collision"]
+position = Vector3(1.67, 0.271, -1.448)
+shape = SubResource("SurveillanceChairSeatShape")
+
+[node name="ChairBack" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-2.5, 0.746, -1.805)
+shape = SubResource("ChairBackShape")
+
+[node name="SurveillanceChairBack" type="CollisionShape3D" parent="Collision"]
+position = Vector3(1.67, 0.746, -1.205)
+shape = SubResource("SurveillanceChairBackShape")
+
+[node name="CCTVTop" type="CollisionShape3D" parent="Collision"]
+position = Vector3(1.635, 0.778, -2.833)
+shape = SubResource("CCTVTopShape")
+
+[node name="CCTVBase0" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0.555, 0.363, -2.867)
+shape = SubResource("CCTVBase0Shape")
+
+[node name="CCTVBase2" type="CollisionShape3D" parent="Collision"]
+position = Vector3(2.925, 0.363, -2.867)
+shape = SubResource("CCTVBase2Shape")
+
+[node name="ConsoleStretcher" type="CollisionShape3D" parent="Collision"]
+position = Vector3(1.67, 0.322, -3.105)
+shape = SubResource("ConsoleStretcherShape")
+
+[node name="LibraryBookcase0" type="CollisionShape3D" parent="Collision"]
+position = Vector3(7.29, 1.455, 5.005)
+shape = SubResource("LibraryBookcase0Shape")
+
+[node name="FilingCabinet0" type="CollisionShape3D" parent="Collision"]
+position = Vector3(9.005, 0.67, 2.42)
+shape = SubResource("FilingCabinet0Shape")
+
+[node name="SetteeBase" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-3.64, 0.268, 1.66)
+shape = SubResource("SetteeBaseShape")
+
+[node name="SetteeBack" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-3.905, 0.695, 1.66)
+shape = SubResource("SetteeBackShape")
+
+[node name="SetteeArm0" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-3.627, 0.591, 2.569)
+shape = SubResource("SetteeArm0Shape")
+
+[node name="SetteeArm2" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-3.627, 0.591, 0.751)
+shape = SubResource("SetteeArm2Shape")
+
+[node name="CoffeeTable" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-2.317, 0.243, 1.48)
+shape = SubResource("CoffeeTableShape")
+
+[node name="LoungeLampBase" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-3.871, 0.73, 0.4)
+shape = SubResource("LoungeLampBaseShape")
+
+[node name="SurveillanceStorage" type="CollisionShape3D" parent="Collision"]
+position = Vector3(3.604, 1.074, -2.909)
+shape = SubResource("SurveillanceStorageShape")
+
+[node name="DeskSideCabinet" type="CollisionShape3D" parent="Collision"]
+position = Vector3(-1.81, 0.41, -3.012)
+shape = SubResource("DeskSideCabinetShape")
+
+[node name="CaseworkTable" type="CollisionShape3D" parent="Collision"]
+position = Vector3(0.18, 0.4, 0.46)
+shape = SubResource("CaseworkTableShape")
+
+[node name="ArchiveStockroomReturn" type="CollisionShape3D" parent="Collision"]
+position = Vector3(5.255, 1.46, -0.58)
+shape = SubResource("ArchiveStockroomReturnShape")
+
+[node name="Stations" type="Node3D" parent="."]
+
+[node name="MainDesk" type="Area3D" parent="Stations"]
+position = Vector3(-3.17, 1.115, -1.9)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+monitorable = false
+metadata/interactable = true
+metadata/station_id = "main_desk"
+metadata/display_name = "MainDesk"
+
+[node name="TargetShape" type="CollisionShape3D" parent="Stations/MainDesk"]
+shape = SubResource("MainDeskShape")
+
+[node name="Telephone" type="Area3D" parent="Stations"]
+position = Vector3(-3.18, 0.964, -0.855)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+monitorable = false
+metadata/interactable = true
+metadata/station_id = "telephone"
+metadata/display_name = "Telephone"
+
+[node name="TargetShape" type="CollisionShape3D" parent="Stations/Telephone"]
+shape = SubResource("TelephoneShape")
+
+[node name="EvidenceBoard" type="Area3D" parent="Stations"]
+position = Vector3(-1.33, 1.763, -3.062)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+monitorable = false
+metadata/interactable = true
+metadata/station_id = "evidence_board"
+metadata/display_name = "EvidenceBoard"
+
+[node name="TargetShape" type="CollisionShape3D" parent="Stations/EvidenceBoard"]
+shape = SubResource("EvidenceBoardShape")
+
+[node name="CCTVStation" type="Area3D" parent="Stations"]
+position = Vector3(2.08, 0.856, -2.565)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+monitorable = false
+metadata/interactable = true
+metadata/station_id = "cctv"
+metadata/display_name = "CCTVStation"
+
+[node name="TargetShape" type="CollisionShape3D" parent="Stations/CCTVStation"]
+shape = SubResource("CCTVStationShape")
+
+[node name="Archive" type="Area3D" parent="Stations"]
+position = Vector3(8.554, 1.018, 1.983)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+monitorable = false
+metadata/interactable = true
+metadata/station_id = "archive"
+metadata/display_name = "Archive"
+
+[node name="TargetShape" type="CollisionShape3D" parent="Stations/Archive"]
+shape = SubResource("ArchiveShape")
+
+[node name="ClosedRecords" type="Area3D" parent="Stations"]
+position = Vector3(8.551, 1.017, 2.42)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+monitorable = false
+metadata/interactable = true
+metadata/station_id = "old_files"
+metadata/display_name = "ClosedRecords"
+
+[node name="TargetShape" type="CollisionShape3D" parent="Stations/ClosedRecords"]
+shape = SubResource("ClosedRecordsShape")
+
+[node name="ArchiveChair" type="Area3D" parent="Stations"]
+position = Vector3(7.37, 0.69, 2.72)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+monitorable = false
+metadata/interactable = true
+metadata/station_id = "archive_seat"
+metadata/display_name = "ArchiveChair"
+
+[node name="TargetShape" type="CollisionShape3D" parent="Stations/ArchiveChair"]
+shape = SubResource("ArchiveChairShape")
+
+[node name="DeskChair" type="Area3D" parent="Stations"]
+position = Vector3(-2.74, 0.75, -1.805)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+monitorable = false
+metadata/interactable = true
+metadata/station_id = "desk_seat"
+metadata/display_name = "DeskChair"
+
+[node name="TargetShape" type="CollisionShape3D" parent="Stations/DeskChair"]
+shape = SubResource("DeskChairShape")
+
+[node name="ReviewChair" type="Area3D" parent="Stations"]
+position = Vector3(1.67, 0.736, -1.448)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+monitorable = false
+metadata/interactable = true
+metadata/station_id = "cctv_seat"
+metadata/display_name = "ReviewChair"
+
+[node name="TargetShape" type="CollisionShape3D" parent="Stations/ReviewChair"]
+shape = SubResource("ReviewChairShape")
+
+[node name="LoungeSeat" type="Area3D" parent="Stations"]
+position = Vector3(-3.56, 0.64, 1.98)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+monitorable = false
+metadata/interactable = true
+metadata/station_id = "lounge_seat"
+metadata/display_name = "LoungeSeat"
+
+[node name="TargetShape" type="CollisionShape3D" parent="Stations/LoungeSeat"]
+shape = SubResource("LoungeSeatShape")
+
+[node name="DeskComputer" type="Area3D" parent="Stations"]
+position = Vector3(-3.6, 1.18, -2.035)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+monitorable = false
+metadata/interactable = true
+metadata/station_id = "computer"
+metadata/display_name = "DeskComputer"
+
+[node name="TargetShape" type="CollisionShape3D" parent="Stations/DeskComputer"]
+shape = SubResource("DeskComputerShape")
+
+[node name="DeskDrawer" type="Area3D" parent="Stations"]
+position = Vector3(-3.15, 0.565, -0.885)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+monitorable = false
+metadata/interactable = true
+metadata/station_id = "desk_drawer"
+metadata/display_name = "DeskDrawer"
+
+[node name="TargetShape" type="CollisionShape3D" parent="Stations/DeskDrawer"]
+shape = SubResource("DeskDrawerShape")
+
+[node name="ReferenceBooks" type="Area3D" parent="Stations"]
+position = Vector3(5.93, 1.353, 4.735)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+monitorable = false
+metadata/interactable = true
+metadata/station_id = "books"
+metadata/display_name = "Observation notebook"
+
+[node name="TargetShape" type="CollisionShape3D" parent="Stations/ReferenceBooks"]
+shape = SubResource("ReferenceBooksShape")
+
+[node name="FootageReference" type="Area3D" parent="Stations"]
+position = Vector3(6.19, 1.353, 4.735)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+monitorable = false
+metadata/interactable = true
+metadata/station_id = "books"
+metadata/display_name = "Working with security footage"
+
+[node name="TargetShape" type="CollisionShape3D" parent="Stations/FootageReference"]
+shape = SubResource("FootageReferenceShape")
+
+[node name="PastLedger" type="Area3D" parent="Stations"]
+position = Vector3(7.31, 0.863, 3.8)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+monitorable = false
+metadata/interactable = true
+metadata/station_id = "ledger"
+metadata/display_name = "PastLedger"
+
+[node name="TargetShape" type="CollisionShape3D" parent="Stations/PastLedger"]
+shape = SubResource("PastLedgerShape")
+
+[node name="Coffee" type="Area3D" parent="Stations"]
+position = Vector3(-2.42, 0.55, 1.82)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+monitorable = false
+metadata/interactable = true
+metadata/station_id = "coffee"
+metadata/display_name = "Coffee"
+
+[node name="TargetShape" type="CollisionShape3D" parent="Stations/Coffee"]
+shape = SubResource("CoffeeShape")
+
+[node name="WorkshopPlan" type="Area3D" parent="Stations"]
+position = Vector3(-0.18, 0.813, 0.5)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+monitorable = false
+metadata/interactable = true
+metadata/station_id = "workshop_plan"
+metadata/display_name = "WorkshopPlan"
+
+[node name="TargetShape" type="CollisionShape3D" parent="Stations/WorkshopPlan"]
+shape = SubResource("WorkshopPlanShape")
+
+[node name="TableEvidence" type="Area3D" parent="Stations"]
+position = Vector3(0.55, 0.831, 0.7)
+collision_layer = 2
+collision_mask = 0
+monitoring = false
+monitorable = false
+metadata/interactable = true
+metadata/station_id = "table_evidence"
+metadata/display_name = "TableEvidence"
+
+[node name="TargetShape" type="CollisionShape3D" parent="Stations/TableEvidence"]
+shape = SubResource("TableEvidenceShape")

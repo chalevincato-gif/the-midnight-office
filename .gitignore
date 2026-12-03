@@ -1,0 +1,108 @@
+﻿# Godot generated files
+.godot/
+.import/
+export.cfg
+export_presets.cfg
+
+# Build outputs
+build/
+dist/
+target/
+bin/
+obj/
+
+# Node.js
+node_modules/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+tokenhub_student_quickstart.txt
+student-071*.json
+
+# Logs and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Release packages (keep locally; publish separately as GitHub Releases)
+/submission/
+
+# Editor backups and local tooling
+*.blend1
+*.blend2
+.bsp/
+.metals/
+
+
+# Godot generated files
+.godot/
+.import/
+
+# Build and temporary files
+build/
+dist/
+*.tmp
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Old packaged submissions
+submission/*.zip
+submission/*.mp4
+submission/*.avi
+
+# Packaged Windows release
+submission/The-Midnight-Office-1.0-Windows/
+
+# Private Tencent metadata
+assets/characters/detective/source/hy3d-job.json
+
+# Local credentials
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Private API files
+tokenhub_student_quickstart.txt
+student-071*.json
+
+# Backend generated files
+backend/target/
+backend/.bsp/
+backend/.metals/
+
+# Godot generated files
+.godot/
+.import/
+
+# Private local data
+*.sqlite
+*.db

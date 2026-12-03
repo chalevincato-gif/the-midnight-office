@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="334" viewBox="0 0 640 334">
+  <rect x="0" y="0" width="640" height="334" rx="0" fill="#2a3430" stroke="#2a3430" />
+  <path d="M0 0H640V224L0 197Z" fill="#626e60" stroke="#626e60" stroke-width="2" stroke-linejoin="round" />
+  <path d="M0 197L640 224V334H0Z" fill="#485348" stroke="#485348" stroke-width="2" stroke-linejoin="round" />
+  <path d="M0 197L640 224M50 334L310 218M320 334L448 222M560 334L590 225" fill="none" stroke="#7a8070" stroke-width="2" stroke-linejoin="round" />
+  <rect x="285" y="42" width="257" height="207" rx="3" fill="#293831" stroke="#9ca392" />
+  <rect x="304" y="62" width="220" height="156" rx="3" fill="#46584b" stroke="#7f8d7c" />
+  <rect x="301" y="223" width="226" height="16" rx="0" fill="#8b9181" stroke="#8b9181" />
+  <ellipse cx="405" cy="227" rx="110" ry="12" fill="#626f60" />
+  <path d="M311 200H511L523 213H302Z" fill="#838a77" stroke="#838a77" stroke-width="2" stroke-linejoin="round" />
+  <path d="M352 173h142" fill="none" stroke="#d3c097" stroke-width="7" stroke-linejoin="round" />
+  <rect x="485" y="112" width="30" height="12" rx="0" fill="#a0a691" stroke="#a0a691" />
+  <path d="M305 63L359 49L359 211L305 218ZM313 74L347 65V201L313 207Z" fill="#899787" stroke="#9da894" stroke-width="2" stroke-linejoin="round" />
+  <path d="M330 72L471 77L483 211L336 212Z" fill="#526359" stroke="#6e7c70" stroke-width="2" stroke-linejoin="round" />
+  <path d="M98 68H235V172H98Z" fill="#6b786b" stroke="#818d7d" stroke-width="2" stroke-linejoin="round" />
+  <path d="M110 95H218M110 111H202M110 133H221" fill="none" stroke="#9da18d" stroke-width="2" stroke-linejoin="round" />
+  <g opacity=".19">
+    <rect x="0" y="19" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="26" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="33" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="40" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="47" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="54" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="61" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="68" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="75" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="82" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="89" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="96" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="103" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="110" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="117" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="124" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="131" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="138" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="145" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="152" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="159" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="166" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="173" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="180" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="187" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="194" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="201" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="208" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="215" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="222" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="229" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="236" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="243" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="250" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="257" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="264" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="271" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="278" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="285" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="292" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="299" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="306" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="313" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="320" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+    <rect x="0" y="327" width="640" height="1" rx="0" fill="#25312d" stroke="#25312d" />
+  </g>
+  <path d="M25 49V25H49M591 25H615V49M25 285V309H49M591 309H615V285" fill="none" stroke="#a8b3a6" stroke-width="2" stroke-linejoin="round" />
+</svg>

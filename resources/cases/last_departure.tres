@@ -1,0 +1,81 @@
+[gd_resource type="Resource" script_class="InvestigationCase" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/casework/investigation_case.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+case_number = "CASE 003"
+title = "The Last Departure"
+briefing = "A departure was stamped at 02:17 in the station's own books. The railway has no corresponding movement. Take Lift 04 to Platform 0 and establish which records describe a train, and which describe another kind of passage."
+evidence = {
+"timetable": {
+"name": "Night departures sheet", "source": "field", "station": "platform_0", "location": "Ticket hall / departure board",
+"record": "MARROW FEN  /  STATION COPY\n17 NOVEMBER 1956\n01:46    Goods relief    P. 2\n02:17    Special          P. 0    DEPARTED\n05:36    First up          P. 1",
+"description": "A red DEPARTED stamp is set over a handwritten 02:17 special. The train-number column beside it is blank.",
+"significance": "The stamp attests to a local entry. A movement record from the signalman would independently verify a train."
+},
+"station_map": {
+"name": "Official station plan", "source": "field", "station": "platform_0", "location": "Ticket hall / noticeboard",
+"record": "EASTERN DISTRICT  /  PUBLIC PLAN 1956\nTicket office → Platform 1 (Up)\nFootbridge   → Platform 2 (Down)\nRed hatched area   /   Solid retaining wall",
+"description": "The public map lists platforms 1 and 2. Where the doorway ahead leads to the edge of Platform 0, the plan shows a retaining wall.",
+"significance": "Compare the plan to the platform’s physical sign and the ticket issued for it."
+},
+"stopped_clock": {
+"name": "Stopped platform clock", "source": "field", "station": "platform_0", "location": "Platform 0 / canopy clock",
+"record": "PLATFORM 0  /  EAST CLOCK\nHands fixed at 02:17.\nClock circuit isolated. 17 NOV 1956.\nDo not reset until tested.",
+"description": "The hands are stopped at 02:17. A dated isolation tag is wired through the movement housing below the enamel Platform 0 sign.",
+"significance": "The clock is physical evidence of the platform. A stopped clock cannot independently time a departure."
+},
+"platform_ticket": {
+"name": "Platform 0 ticket", "source": "field", "station": "platform_0", "location": "Platform 0 / bench by the carriage",
+"record": "MARROW FEN  /  PLATFORM 0\n17 NOV 56     02:17\nCounterfoil MF-217     One passenger\nTransfer docket   L04 / R-04",
+"description": "A green card on the platform bench carries a counterfoil and a transfer docket in two different inks.",
+"significance": "The same counterfoil number should appear on any luggage sent with this passenger."
+},
+"signal_register": {
+"name": "Night signal register", "source": "field", "station": "platform_0", "location": "Signal room / writing desk",
+"record": "EASTERN DISTRICT  /  BLOCK REGISTER\n01:46   Goods relief clear of block\n02:00–02:40   Down line blocked for works\n02:17   Starter at danger. No authority issued.\nLever seal 113 intact at handover.",
+"description": "The block register records the line closed at 02:17 and the starter at danger. The control lever carries the matching seal number.",
+"significance": "The station departure stamp has no authorized railway movement behind it."
+},
+"luggage_record": {
+"name": "Luggage transfer ledger", "source": "field", "station": "platform_0", "location": "Signal room / locked dispatch cabinet",
+"requires": ["signal_register"],
+"record": "MARROW FEN  /  TRANSFERS\n17 NOV 56     02:17\nMF-217   Brown valise   1 piece\nSent by service lift 04. Return circuit R-04.\nReceiving shelf marked PRIVATE OFFICE.",
+"description": "The luggage line repeats the passenger’s counterfoil. It names Lift 04 and the return relay from the earlier survey.",
+"significance": "The matching transfer links the passenger’s docket to the passage network. It records a valise, without saying what happened to the passenger."
+}
+}
+relations = {
+"conflicts": "Records conflict",
+"omits": "Plan omits a place",
+"matches": "Transfer identifiers match"
+}
+deductions = {
+"unverified_departure": {
+"name": "The railway cannot verify the departure", "relation": "conflicts",
+"recipes": [["timetable", "stopped_clock", "signal_register"]],
+"reason": "The local sheet was stamped at 02:17. The stopped clock cannot verify the time, and the sealed starter and blocked line rule out an authorized movement on that line.",
+"hint": "Compare the local stamp, the stopped time and the independent movement record."
+},
+"unmapped_platform": {
+"name": "Platform 0 is missing from the official plan", "relation": "omits",
+"recipes": [["station_map", "stopped_clock", "platform_ticket"]],
+"reason": "The numbered platform and issued ticket establish a place that the railway’s public plan depicts as a wall.",
+"hint": "Compare the official plan, the physical platform marking and the issued ticket."
+},
+"lift_transfer": {
+"name": "The transfer belongs to the passage network", "relation": "matches",
+"recipes": [["platform_ticket", "luggage_record"]],
+"reason": "MF-217, Lift 04 and R–04 match across the ticket and the luggage ledger. The recorded transfer goes through the passage network.",
+"hint": "Look for the ticket number and transfer docket on another record."
+}
+}
+solution = {
+"questions": {}, "timeline": [], "timeline_items": {}, "support": [], "require_all_deductions": true,
+"summary": "Marrow Fen stamped a departure at 02:17. The stopped clock cannot corroborate it, and the sealed starter and blocked line establish no authorized railway movement. The issued ticket and the physical Platform 0 marking contradict the public plan. Ticket and luggage counterfoil MF-217 name Lift 04 and R–04, matching the earlier passage survey. A valise was recorded as transferred. The passenger’s fate remains open."
+}
+scoring = {
+"evidence": 50, "deductions": 50, "timeline": 0, "person": 0,
+"support": 0, "outcome_answer": 0, "method_answer": 0, "support_each": 0
+}

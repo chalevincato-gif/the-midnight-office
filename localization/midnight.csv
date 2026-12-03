@@ -1,0 +1,137 @@
+keys,zh_CN
+THE MIDNIGHT,午夜
+OFFICE,事务所
+The office is open. It should be empty.,事务所还开着门。按理说里面应该没人。
+Start Shift,开始值班
+Statistics,统计
+Settings,设置
+Exit,退出
+Night shift briefing,夜班须知
+WASD to move  ·  Mouse to look,WASD 移动  ·  鼠标观察
+Shift to walk faster  ·  Esc to pause,Shift 快走  ·  Esc 暂停
+Aim at an unusual object and press E.,对准异常物品并按 E 上报。
+"F uses the radio, kettle and handover note.",按 F 使用收音机、水壶或查看交班便笺。
+File five reports before the clock runs out.,在时间结束前上报五处异常。
+Three false reports end the shift.,误报三次即结束值班。
+Practice filed. The coffee has landed.,练习报告已归档。咖啡已安全着陆。
+Try the practice report,练习上报
+Main menu,主菜单
+On a break,休息中
+Resume,继续值班
+Master volume,主音量
+Mouse sensitivity,鼠标灵敏度
+Account,账号
+Sign in to sync your completed shifts.,登录后可同步已结束的值班记录。
+Synced shifts,已同步班次
+Back,返回
+Shift cleared,夜班完成
+Too many false reports,误报次数过多
+Time ran out,值班时间已到
+Score,得分
+Reports,正确上报
+Strikes,误报
+Best streak,最高连报
+Time,用时
+Shift level,夜班等级
+Seed,随机种子
+This device could not save your progress.,此设备无法保存进度。
+Start another shift,再值一班
+Shift statistics,值班统计
+This device,本机记录
+Shifts,值班次数
+High score,最高分
+Last played,上次值班
+Practice report,上报练习
+Aim at the floating mug and press E.,对准漂浮的咖啡杯并按 E。
+Remaining,待上报
+Observe the office,观察事务所
+Something has changed,有东西变了
+Check,请查看
+E  File report,E  上报
+Detective’s desk,侦探办公桌
+Lounge,休息区
+Surveillance bay,监控区
+Archive,档案室
+The chair has turned around.,椅子转了个身。
+The supply drawer opened itself.,文具抽屉自己打开了。
+The coffee has achieved lift-off.,咖啡正式起飞了。
+The coffee crossed the table.,咖啡杯溜到了桌子另一边。
+A case file is hovering.,一份案卷悬在半空。
+The archive drawer is filing itself.,档案抽屉在自行归档。
+The green handbook is missing.,绿色手册不见了。
+The handbook brought a copy.,手册带来了一本分身。
+The monitors are requesting leave.,监视器正在请假。
+The receiver answered itself.,听筒自己接了电话。
+The lounge lamp is breathing.,休息区的灯在呼吸。
+The board posted a very unusual memo.,公告板贴出了一份奇怪的通知。
+The review chair got a promotion.,监控椅升职了，块头也变大了。
+The clerk is working upside down.,档案员正倒挂着办公。
+MEMO,通知
+The building has requested,本楼申请
+its own office.,一间专属办公室。
+OUT TO LUNCH,午休中
+— Monitor 02,—— 02 号监视器
+Aim at a nearby office object to file a report.,请对准附近的办公物品再上报。
+−30  ·  Object is behaving normally.,−30  ·  该物品一切正常。
+Switch on the radio,打开收音机
+Switch off the radio,关闭收音机
+Read the handover note,查看交班便笺
+Heat the kettle,烧水
+Kettle is warming,水壶正在烧水
+Water is ready · Take the cup,水烧好了 · 倒杯热水
+The late broadcast is on.,深夜节目开始了。
+The radio is quiet.,收音机已关闭。
+A cup for the night shift.,给夜班倒杯热水。
+Spare key on the hook. I left the kettle full.,备用钥匙在挂钩上，水壶已经加满了。
+NIGHT HANDOVER,夜班交接
+DECEMBER,十二月
+NIGHT OFFICE,夜间事务所
+RING ONCE,请按铃一次
+NIGHT WATCH,夜间监控
+EAST HALL,东侧走廊
+SHOWROOM,陈列室
+WORKSHOP,工坊
+City window,临街窗户
+The archive clock is giving time back.,档案室的时钟把时间倒回去了。
+Channel 02 is broadcasting upside down.,02 号监视器的画面倒过来了。
+The rain is falling into the sky.,雨滴正往天上落。
+The city has put its windows in formation.,城里的窗灯排起了队形。
+Office Shift,仅巡查事务所
+Aim at Lift 04 and press E to pick a floor.,对准 04 号电梯并按 E 选择楼层。
+Return to G after filing all five reports.,上报五处异常后，返回 G 层交班。
+Review your assignment and take Lift 04.,查看巡查任务，乘坐 04 号电梯。
+Aim at a nearby object to file a report.,请对准附近的物品再上报。
+Marrow Fen Station,马罗芬站
+Assigned,需巡查
+Inspected,已巡查
+Hub,总部
+Arrived at %s.,已到达%s。
+E  Open Lift 04,E  打开 04 号电梯
+To inspect: %s,待巡查：%s
+Return to G,返回 G 层
+Take Lift 04 back to the office to file the shift.,乘 04 号电梯返回事务所交班。
+Inspect this floor,巡查本层
+Take Lift 04 to an assigned floor,乘 04 号电梯前往指定楼层
+The corridor sign points below the building.,走廊指示牌指向了大楼下方。
+A second Lift 04 has appeared in a solid wall.,实墙上出现了第二部 04 号电梯。
+A fluorescent fixture is breathing violet.,日光灯正一明一暗地泛着紫光。
+The return feed is carrying power backwards.,回程供电管线正在逆向输送电力。
+The isolated relay is throwing itself.,断电的继电器拨杆自己跳动了。
+The stores trolley has left the floor.,物料推车离开了地面。
+Every train is now arriving yesterday.,每趟列车都改为昨天到站。
+The platform ticket is floating above the bench.,站台票漂浮在长椅上方。
+The locked dispatch cabinet is opening itself.,上锁的调度柜自己打开了。
+B1   ↓   BELOW THIS FLOOR,B1   ↓   本层下方
+LIVE / BREAKER OPEN,带电 / 断路器已断开
+ALL TRAINS ARRIVE,所有列车均于
+YESTERDAY,昨日到站
+Press E at Lift 04 to visit your assigned floors.,对准 04 号电梯按 E，前往指定楼层。
+Lift 04,04 号电梯
+Floor clear · Take Lift 04,本层巡查完毕 · 请乘 04 号电梯
+Five reports filed. Return to G via Lift 04.,五处异常已上报。请乘 04 号电梯返回 G 层。
+All five reports filed at the office.,五份报告均已在事务所归档。
+04  /  RETURN   →,04 号电梯   →
+↓   04  /  RETURN,↓   04 号电梯
+HANDBOOK,工作手册
+LIVE,带电
+BREAKER OPEN,断路器已断开

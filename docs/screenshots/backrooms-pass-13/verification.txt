@@ -1,0 +1,72 @@
+PASS 13 — SERVICE LIFT SURVEY
+
+Test environment
+Godot 4.7.2 Standard, OpenGL 3.3 Compatibility, Intel UHD Graphics 620,
+driver 27.20.100.8729, 960 x 540. The Utility kit was exported from Blender
+5.2.4 LTS and imported as a GLB.
+
+Rendered expedition result
+63 checks passed, including 10 captures. Zero failures. Godot exit code 0.
+Each uncapped performance sample used a 240-frame camera sweep with VSync
+disabled. The test restored its 60 FPS cap and VSync after each sample.
+
+Area             View           Mean FPS     P95 frame time
+Office           First person     107.04           11.28 ms
+Yellow Halls     First person     204.57            5.76 ms
+Maintenance      Third person     201.37            6.00 ms
+
+Expedition coverage
+- Spawned on the existing office floor. Walked with W in both views and
+  switched with V. Opened the desk folder with E and read the survey brief.
+- Called the lift with E and selected Yellow Halls. Confirmed Maintenance was
+  locked before filing.
+- Walked the Yellow Halls route using movement input, toggled perspective,
+  and pushed the capsule into a wall to verify collision. Used E to inspect
+  the duplicate lift plate, familiar desk drawer, and workshop carbon copy.
+  Re-examined the carbon copy and confirmed it produced one field note.
+- Returned via lift 04, confirmed that the same detective and CASE 001
+  evidence survived travel, and filed the three notes in the desk survey.
+  Confirmed the physical lift now offered Maintenance.
+- Entered Maintenance, checked that the return lift lacked power,
+  traversed the corridor and restored the return circuit from third person,
+  and rode the lift back. Filed the relay observation and verified that the
+  completed survey fits at 960 x 540.
+- Checked playback state as each landing changed the ambience, and checked
+  that the relay played its spatial Tencent TokenHub announcement.
+
+The expedition script sends Godot input events. It positions the detective
+at controlled starting points for the office station checks and walks the
+field routes through their connecting cells with movement input. It seeds
+one CASE 001 photograph record to check state retention across travel.
+
+Regression results
+- Fixed-step headless expedition, 49 checks passed.
+- Rendered office perspective test, 54 checks passed. It covered capsule
+  and follow-camera collision, camera and animation during movement, desk
+  drawer, coffee pick-up and set-down, folder and photograph inspection,
+  telephone close-up and hang-up, archive page turns, and seated CCTV.
+  At a 60 FPS cap it averaged 59.99 FPS in both views over 9 seconds each.
+- CASE 001 UI playthrough, 84 checks passed. The test exercised evidence
+  collection, the CCTV timeline, telephone testimony, evidence wall
+  deductions, report submission, and revision to the solved report.
+- CASE 001 rules, 92 checks passed.
+
+Screenshots
+01-office-hub.png                 Office from the foyer
+02-office-service-lift.png        Lift 04 in the foyer
+03-lift-destinations.png          Landing controls before the unlock
+04-yellow-halls.png               Yellow Halls arrival
+05-yellow-halls-third-person.png  Yellow Halls with the orbit camera
+06-yellow-duplicate-plate.png      Duplicate plate observation
+07-lift-survey.png                Returned field notes before filing
+08-maintenance.png                Maintenance corridor and overhead conduit
+09-maintenance-relay.png          Energized relay
+10-filed-expedition.png           Completed desk survey
+
+Reproduce from the project root with the Godot 4.7.2 console executable
+
+--path . --resolution 960x540 --script res://tests/expedition_playthrough.gd
+--path . --resolution 960x540 --script res://tests/office_perspective_review.gd
+--headless --fixed-fps 60 --path . --script res://tests/expedition_playthrough.gd
+--headless --fixed-fps 60 --path . --script res://tests/case_001_playthrough.gd
+--headless --path . --script res://tests/case_001_rules.gd

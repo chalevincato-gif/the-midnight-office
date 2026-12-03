@@ -1,0 +1,25 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/expedition/platform_zero.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/expedition/platform_zero.glb" id="2"]
+
+[sub_resource type="Environment" id="NightStation"]
+background_mode = 1
+background_color = Color(0.047, 0.065, 0.094, 1)
+ambient_light_source = 3
+ambient_light_color = Color(0.68, 0.74, 0.86, 1)
+ambient_light_energy = 0.47
+reflected_light_source = 2
+tonemap_mode = 1
+
+[node name="PlatformZero" type="Node3D"]
+script = ExtResource("1")
+atmosphere = SubResource("NightStation")
+
+[node name="StationArt" parent="." instance=ExtResource("2")]
+
+[node name="NightFill" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-36, 148, 0)
+light_color = Color(0.58, 0.71, 0.94, 1)
+light_energy = 0.32
+shadow_enabled = false

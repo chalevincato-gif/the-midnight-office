@@ -1,0 +1,798 @@
+Source	Line	Classification	English source
+ui/case_objective_hud.gd	66	visible surface	%d/%d clues filed
+ui/case_objective_hud.gd	70	review	Objective updated
+ui/case_objective_hud.gd	72	review	Case notes updated
+ui/case_objective_hud.gd	79	review	Investigation complete. Review the filed report in the case ledger.
+ui/case_objective_hud.gd	81	review	Read the case folder on your desk.
+ui/case_objective_hud.gd	81	review	Read the case briefing
+ui/case_objective_hud.gd	83	review	Review the workshop records in the archive.
+ui/case_objective_hud.gd	85	review	Examine the desk photograph and the workshop records.
+ui/case_objective_hud.gd	86	review	Review workshop records
+ui/case_objective_hud.gd	88	review	Examine and file the photograph in the case folder.
+ui/case_objective_hud.gd	89	review	Examine the case photograph
+ui/case_objective_hud.gd	91	review	Review the three CCTV feeds and file significant observations.
+ui/case_objective_hud.gd	92	review	Sit down to review the recordings
+ui/case_objective_hud.gd	94	review	Call Rowan Vale, press him on the recordings, and file his admission.
+ui/case_objective_hud.gd	95	review	Lift the receiver to call Vale
+ui/case_objective_hud.gd	97	review	Connect the filed clues at the evidence wall.
+ui/case_objective_hud.gd	98	review	Connect the filed clues
+ui/case_objective_hud.gd	100	review	Write and submit the investigation report at your desk.
+ui/case_objective_hud.gd	101	review	Open the case folder to write your report
+ui/case_objective_hud.gd	103	review	Review the returned report and revise it at your desk.
+ui/case_objective_hud.gd	104	review	Open the case folder to revise your report
+ui/case_objective_hud.gd	119	visible surface	Current objective: 
+ui/case_objective_hud.gd	132	review	modulate:a
+ui/case_objective_hud.gd	134	review	modulate:a
+ui/case_papers.gd	42	visible surface	    /    ASSIGNMENT
+ui/case_papers.gd	55	visible surface	Write report
+ui/case_papers.gd	59	visible surface	Last result
+ui/case_papers.gd	76	visible surface	CLIENT ENCLOSURE
+ui/case_papers.gd	87	visible surface	Lift print  →
+ui/case_papers.gd	117	visible surface	Mark detail
+ui/case_papers.gd	120	visible surface	Wheel zoom · Drag to pan
+ui/case_papers.gd	125	visible surface	Set print down
+ui/case_papers.gd	145	visible surface	Compare records
+ui/case_papers.gd	149	visible surface	This drawer is empty.
+ui/case_papers.gd	154	visible surface	WORKSHOP FILES
+ui/case_papers.gd	157	visible surface	Pull a folder by its tab.
+ui/case_papers.gd	184	visible surface	Single record
+ui/case_papers.gd	184	visible surface	Compare records
+ui/case_papers.gd	222	visible surface	File as evidence
+ui/case_papers.gd	225	visible surface	Filed in case notes
+ui/case_papers.gd	229	visible surface	Filed in case notes
+ui/game_locale.gd	52	review	Microsoft YaHei UI
+ui/game_locale.gd	52	review	Microsoft YaHei
+ui/game_locale.gd	53	review	Noto Sans CJK SC
+ui/game_locale.gd	53	review	PingFang SC
+ui/game_locale.gd	53	review	WenQuanYi Zen Hei
+ui/interview_view.gd	41	visible surface	Hang up · Esc
+ui/interview_view.gd	55	visible surface	File admission · B
+ui/interview_view.gd	73	visible surface	WORKSHOP LINE
+ui/interview_view.gd	74	visible surface	Connecting…
+ui/interview_view.gd	80	visible surface	  ·  WORKSHOP LINE
+ui/interview_view.gd	81	visible surface	Workshop. Rowan Vale speaking.
+ui/interview_view.gd	125	visible surface	←/→  Choose question    E  Ask
+ui/interview_view.gd	144	visible surface	Space  Advance subtitle
+ui/interview_view.gd	162	visible surface	beat_%d
+ui/interview_view.gd	175	visible surface	Admission filed
+ui/interview_view.gd	175	visible surface	File admission · B
+ui/investigation_panel.gd	15	review	Case folder
+ui/investigation_panel.gd	16	review	Workshop archive
+ui/investigation_panel.gd	17	review	Surveillance case illustrations
+ui/investigation_panel.gd	18	review	Evidence wall
+ui/investigation_panel.gd	72	visible surface	Case notes
+ui/investigation_panel.gd	73	visible surface	Case folder
+ui/investigation_panel.gd	74	visible surface	Case ledger
+ui/investigation_panel.gd	75	review	Case ledger
+ui/investigation_panel.gd	76	visible surface	Compare case records  ›
+ui/investigation_panel.gd	81	visible surface	Return to office  ·  Esc
+ui/investigation_panel.gd	120	review	modulate:a
+ui/investigation_panel.gd	177	review	Investigation report   /   
+ui/investigation_panel.gd	188	review	Report returned   /   
+ui/investigation_panel.gd	191	visible surface	Revise report
+ui/investigation_panel.gd	219	review	Field notes   /   
+ui/investigation_panel.gd	225	visible surface	Filed observations
+ui/investigation_panel.gd	234	visible surface	Your notebook is empty. File an observation to keep it here.
+ui/investigation_panel.gd	269	visible surface	Thread  /  
+ui/investigation_panel.gd	277	visible surface	Return to station
+ui/investigation_panel.gd	277	visible surface	Case notes
+ui/investigation_panel.gd	279	visible surface	Return to office  ·  Esc
+ui/investigation_panel.gd	312	visible surface	%d/%d clues   |   %d/%d deductions
+ui/investigation_report_view.gd	25	visible surface	Supporting evidence
+ui/investigation_report_view.gd	26	visible surface	Cite the filed clues that support your answers.
+ui/investigation_report_view.gd	29	visible surface	Your evidence file is empty.
+ui/investigation_report_view.gd	39	visible surface	Submit investigation report
+ui/investigation_report_view.gd	47	visible surface	Choose an answer
+ui/investigation_report_view.gd	54	visible surface	Reconstruct the sequence from earliest to latest
+ui/investigation_report_view.gd	60	review	%d. Choose an event
+ui/investigation_report_view.gd	60	review	Timeline_%d
+ui/investigation_report_view.gd	84	visible surface	Submitting reveals the solution. You can review and revise your report.
+ui/investigation_report_view.gd	86	visible surface	Answer all three questions and use each event once to enable submission.
+ui/investigation_report_view.gd	102	visible surface	REVIEWED  /  CASE RECORD
+ui/investigation_report_view.gd	111	visible surface	All evidence filed.
+ui/investigation_report_view.gd	113	visible surface	Unfiled evidence
+ui/investigation_report_view.gd	125	visible surface	Submitted conclusions
+ui/investigation_report_view.gd	129	review	\nExpected: 
+ui/investigation_report_view.gd	131	visible surface	Actual sequence
+ui/investigation_report_view.gd	135	review	  /  Correct
+ui/investigation_report_view.gd	135	review	\nYour slot %d: %s
+ui/investigation_report_view.gd	137	visible surface	Evidence support
+ui/investigation_report_view.gd	139	review	Needs support.
+ui/investigation_widgets.gd	24	review	Liberation Serif
+ui/investigation_widgets.gd	24	review	DejaVu Serif
+ui/investigation_widgets.gd	26	review	Liberation Mono
+ui/investigation_widgets.gd	26	review	DejaVu Sans Mono
+ui/investigation_widgets.gd	65	review	modulate:a
+ui/office_casework.gd	56	review	Passage Atlas
+ui/office_casework.gd	56	review	Evidence wall
+ui/office_casework.gd	57	review	The Passage File
+ui/office_casework.gd	57	review	Detective progression
+ui/office_casework.gd	65	visible surface	Close · Esc
+ui/office_casework.gd	66	review	Close · Esc
+ui/office_casework.gd	74	review	Opens after CASE 003 is filed
+ui/office_casework.gd	82	review	modulate:a
+ui/office_casework.gd	132	review	Investigation complete
+ui/office_casework.gd	132	review	Investigation open
+ui/office_casework.gd	134	review	Office casework filed
+ui/office_casework.gd	134	review	Active casework
+ui/office_casework.gd	138	visible surface	CASE RECORDS
+ui/office_casework.gd	144	visible surface	KNOWN CONNECTIONS
+ui/office_casework.gd	157	visible surface	Further stops are added as you visit them.
+ui/office_casework.gd	158	visible surface	DISCOVERED EVIDENCE
+ui/office_casework.gd	169	visible surface	No records collected here yet.
+ui/office_casework.gd	188	visible surface	Pinned records
+ui/office_casework.gd	217	visible surface	Review deductions
+ui/office_casework.gd	244	visible surface	No records collected
+ui/office_casework.gd	269	visible surface	%d tied  ·  %d unresolved comparisons
+ui/office_casework.gd	274	visible surface	Established deductions
+ui/office_casework.gd	307	visible surface	FIRST RECORD
+ui/office_casework.gd	307	visible surface	SECOND RECORD
+ui/office_casework.gd	308	visible surface	Pin a record
+ui/office_casework.gd	309	visible surface	Choose a collected record from the index.
+ui/office_casework.gd	310	review	Choose a record from another case, then transcribe the marking shared by both.
+ui/office_casework.gd	333	review	Transcribe the shared marking
+ui/office_casework.gd	339	visible surface	Tie thread
+ui/office_casework.gd	341	visible surface	Compare the original records before tying a thread.
+ui/office_casework.gd	343	visible surface	THREAD TIED  ·  
+ui/office_casework.gd	367	visible surface	PRIVATE INVESTIGATION  /  OPEN
+ui/office_casework.gd	368	visible surface	The Passage File
+ui/office_casework.gd	370	visible surface	ON THE RECORD
+ui/office_casework.gd	371	visible surface	Lift 04 reaches landings outside the building plan. Closing the Maintenance relay restored its return circuit.
+ui/office_casework.gd	372	visible surface	At Marrow Fen, the station stamped a departure at 02:17 while the signal register recorded the line blocked. The transfer ledger records a valise.
+ui/office_casework.gd	373	visible surface	CROSS-CASE FINDINGS
+ui/office_casework.gd	378	visible surface	Still open
+ui/office_casework.gd	380	review	Why does Lift 04 reach rooms outside the building plan?
+ui/office_casework.gd	381	review	Who copied the maintenance records, and why do route marks recur?
+ui/office_casework.gd	382	review	Who designed the network?
+ui/office_casework.gd	382	review	What happened to the passengers and objects in transit?
+ui/office_casework.gd	385	visible surface	Compare the source records  ›
+ui/office_casework.gd	391	visible surface	Cross-case findings appear here after you tie a thread on the evidence wall.
+ui/office_casework.gd	396	visible surface	Compare these sources  ›
+ui/office_casework.gd	417	visible surface	DETECTIVE SERVICE RECORD
+ui/office_casework.gd	419	visible surface	RANK %d  /  %d XP
+ui/office_casework.gd	431	visible surface	%d XP to %s
+ui/office_casework.gd	433	visible surface	Highest office rank attained
+ui/office_casework.gd	434	visible surface	%d cases filed
+ui/office_casework.gd	440	visible surface	Office privileges
+ui/office_casework.gd	443	visible surface	%s  ·  %d XP
+ui/office_casework.gd	444	visible surface	  /  Issued
+ui/office_reader.gd	10	review	03 Nov · Key inventory
+ui/office_reader.gd	10	review	LANDLORD CORRESPONDENCE\n\nThe landlord signed for the duplicate keys. The inventory and signatures went into the same envelope.\n\nRetention note\nKeep access records by date. A person named in a register may have received a key without using it.
+ui/office_reader.gd	11	review	08 Nov · Claim photographs
+ui/office_reader.gd	11	review	INSURANCE CORRESPONDENCE\n\nOriginal negatives returned by hand. The contact sheet stays with the signed receipt.\n\nRetention note\nDescribe what each angle actually shows. A wide shot can place an object without showing the damage.
+ui/office_reader.gd	12	review	12 Nov · Address confirmation
+ui/office_reader.gd	12	review	GENERAL CORRESPONDENCE\n\nAddress verified against the directory and confirmed in writing. Copy filed, inquiry closed.\n\nRetention note\nFile the source document alongside the follow-up rather than copying only the conclusion.
+ui/office_reader.gd	53	visible surface	Put away  ·  Esc
+ui/office_reader.gd	55	review	Put away  ·  Esc
+ui/office_reader.gd	66	visible surface	Casework terminal
+ui/office_reader.gd	68	visible surface	Filed evidence
+ui/office_reader.gd	70	visible surface	Closed correspondence
+ui/office_reader.gd	73	visible surface	Case ledger
+ui/office_reader.gd	75	visible surface	Workshop plan
+ui/office_reader.gd	76	visible surface	Camera coverage
+ui/office_reader.gd	78	visible surface	Working evidence folio
+ui/office_reader.gd	79	visible surface	Filed evidence
+ui/office_reader.gd	146	review	Security export locations
+ui/office_reader.gd	153	visible surface	Use the camera numbers to orient the three workshop exports.
+ui/office_reader.gd	157	review	Filed evidence
+ui/office_reader.gd	157	review	No observations filed yet.
+ui/passage_atlas.gd	74	review	PASSAGE ATLAS   /   LIFT 04
+ui/passage_ledger.gd	53	visible surface	Case ledger
+ui/passage_ledger.gd	65	visible surface	Detective progression  ›
+ui/passage_ledger.gd	66	visible surface	Close ledger · Esc
+ui/passage_ledger.gd	87	visible surface	  /  Closed
+ui/passage_ledger.gd	87	visible surface	  /  Active
+ui/passage_ledger.gd	88	visible surface	  /  Closed
+ui/passage_ledger.gd	88	visible surface	  /  Active
+ui/passage_ledger.gd	89	visible surface	  /  Closed
+ui/passage_ledger.gd	90	review	  /  Active
+ui/passage_ledger.gd	90	review	  /  Locked
+ui/passage_ledger.gd	108	visible surface	%s\nLEVEL %d  /  %d XP
+ui/passage_ledger.gd	123	visible surface	Filed report
+ui/passage_ledger.gd	125	visible surface	III  /  The Deduction
+ui/passage_ledger.gd	125	visible surface	The evidence supports your conclusion. File the report to close the case.
+ui/passage_ledger.gd	126	visible surface	Report draft
+ui/passage_ledger.gd	127	visible surface	File investigation report
+ui/passage_ledger.gd	129	visible surface	III  /  The Deduction
+ui/passage_ledger.gd	129	visible surface	Compare the records with the physical route. Explain what Lift 04 links and cite the evidence that proves it.
+ui/passage_ledger.gd	130	visible surface	Compare findings
+ui/passage_ledger.gd	132	visible surface	II  /  The Connection
+ui/passage_ledger.gd	132	visible surface	R–04 restored the return lift. File that observation to finish tracing the route.
+ui/passage_ledger.gd	134	visible surface	II  /  The Connection
+ui/passage_ledger.gd	134	visible surface	The three field notes identify Maintenance. Take lift 04, trace the conduit to R–04, and file the relay observation when you return.
+ui/passage_ledger.gd	136	visible surface	I  /  The Anomaly
+ui/passage_ledger.gd	138	visible surface	File return notes
+ui/passage_ledger.gd	140	visible surface	Field notes
+ui/passage_ledger.gd	140	visible surface	No observations logged. Lift 04 is beside the office entrance.
+ui/passage_ledger.gd	144	review	Field note
+ui/passage_ledger.gd	146	visible surface	Passage record
+ui/passage_ledger.gd	161	review	Compare findings
+ui/passage_ledger.gd	162	visible surface	Choose a conclusion
+ui/passage_ledger.gd	163	visible surface	Cite the shaft marking, the workshop record, the matching office drawer and the return circuit.
+ui/passage_ledger.gd	175	visible surface	Check deduction
+ui/passage_ledger.gd	176	visible surface	Back to notes
+ui/passage_ledger.gd	196	visible surface	Platform 0 · Locked
+ui/passage_ledger.gd	196	visible surface	File the completed CASE 002 report to open the next landing.
+ui/passage_ledger.gd	200	visible surface	Filed report
+ui/passage_ledger.gd	202	visible surface	IV  /  The Report
+ui/passage_ledger.gd	202	visible surface	All three deductions are supported. File the findings and their cited records.
+ui/passage_ledger.gd	203	visible surface	File investigation report
+ui/passage_ledger.gd	207	visible surface	I  /  The Record
+ui/passage_ledger.gd	207	visible surface	Read the hall’s records, then look along the platform for the clock and passenger ticket.
+ui/passage_ledger.gd	209	visible surface	II  /  The Signal
+ui/passage_ledger.gd	209	visible surface	Follow the right-hand wall of the platform to the signal room and read its night register.
+ui/passage_ledger.gd	211	visible surface	III  /  The Missing Route
+ui/passage_ledger.gd	211	visible surface	Use the key from the night register to open the dispatch cabinet.
+ui/passage_ledger.gd	213	visible surface	III  /  The Missing Route
+ui/passage_ledger.gd	213	visible surface	Check the hall’s departure sheet and plan, and the clock under the platform canopy, for any records still missing.
+ui/passage_ledger.gd	215	visible surface	IV  /  The Report
+ui/passage_ledger.gd	215	visible surface	Compare the filed records to establish what happened at 02:17.
+ui/passage_ledger.gd	217	visible surface	Compare station records
+ui/passage_ledger.gd	218	visible surface	Investigation progress
+ui/passage_ledger.gd	218	visible surface	%d / %d records filed    ·    %d / %d deductions established
+ui/passage_ledger.gd	225	visible surface	\nSources  /  
+ui/passage_ledger.gd	228	visible surface	  /  Filed
+ui/passage_ledger.gd	234	review	Compare station records
+ui/passage_ledger.gd	236	visible surface	Choose a relationship
+ui/passage_ledger.gd	237	visible surface	%d / %d deductions
+ui/passage_ledger.gd	238	visible surface	Select the filed records that establish the relationship.
+ui/passage_ledger.gd	256	visible surface	Check connection
+ui/passage_ledger.gd	257	visible surface	Back to records
+ui/passage_ledger.gd	285	visible surface	Filed report  /  %d of 100
+ui/passage_ledger.gd	288	visible surface	Reconstructed timeline
+ui/passage_ledger.gd	291	visible surface	Current objective
+ui/passage_ledger.gd	294	visible surface	Report returned
+ui/passage_ledger.gd	294	visible surface	Score %d of 100. Reopen the report at the desk to revise it.
+ui/passage_ledger.gd	295	visible surface	Investigation progress
+ui/passage_ledger.gd	295	visible surface	%d / %d clues filed    ·    %d / %d deductions established
+ui/surveillance_review.gd	64	visible surface	—   NO RECORDING   —
+ui/surveillance_review.gd	104	visible surface	EXPORT INDEX
+ui/surveillance_review.gd	122	visible surface	Case illustrations
+ui/surveillance_review.gd	124	visible surface	Live · Esc
+ui/surveillance_review.gd	134	visible surface	File observation · B
+ui/surveillance_review.gd	240	visible surface	Excerpt_%d
+ui/surveillance_review.gd	259	visible surface	This minute falls outside the usable export.
+ui/surveillance_review.gd	266	visible surface	◆   Observation filed
+ui/surveillance_review.gd	268	visible surface	◇   No observation to file
+ui/surveillance_review.gd	270	visible surface	◇   Bookmark observation
+ui/surveillance_review.gd	280	visible surface	Workshop export missing
+ui/surveillance_review.gd	280	visible surface	No recording at this time.
+ui/surveillance_review.gd	287	visible surface	Observation filed
+ui/surveillance_review.gd	287	visible surface	File observation · B
+ui/surveillance_review.gd	301	visible surface	Filed moments
+ui/thread_board.gd	39	visible surface	Working deductions
+ui/thread_board.gd	46	visible surface	How are these clues linked?
+ui/thread_board.gd	50	visible surface	Tie thread
+ui/thread_board.gd	53	visible surface	Select two or more pinned clues, then choose what connects them.
+ui/thread_board.gd	59	visible surface	File evidence to pin it here.
+ui/thread_board.gd	200	visible surface	Tied threads will leave a note here.
+scripts/archive_book.gd	42	review	Raised stitching rib*
+scripts/archive_book.gd	92	review	_%02d.jpg
+scripts/archive_book.gd	108	review	rotation:y
+scripts/archive_book.gd	109	review	position:z
+scripts/archive_book.gd	110	review	position:z
+scripts/archive_book.gd	111	review	scale:x
+scripts/archive_book.gd	138	review	rotation:y
+scripts/archive_book.gd	139	review	position:z
+scripts/archive_book.gd	141	review	position:z
+scripts/archive_book.gd	142	review	position:z
+scripts/archive_book.gd	165	review	rotation:y
+scripts/archive_book.gd	166	review	position:z
+scripts/archive_book.gd	167	review	position:z
+scripts/archive_book.gd	168	review	scale:x
+scripts/casework/detective_profile.gd	9	review	Trainee Detective
+scripts/casework/detective_profile.gd	9	review	Junior Investigator
+scripts/casework/detective_profile.gd	9	review	Field Investigator
+scripts/casework/detective_profile.gd	10	review	Senior Detective
+scripts/casework/detective_profile.gd	10	review	Chief Investigator
+scripts/casework/detective_profile.gd	12	review	Office and case archive
+scripts/casework/detective_profile.gd	12	review	Reference volumes on the desk
+scripts/casework/detective_profile.gd	13	review	Survey kit at the Atlas
+scripts/casework/detective_profile.gd	13	review	Citation annotations in the Atlas
+scripts/casework/detective_profile.gd	14	review	Chief Investigator’s field binders
+scripts/casework/detective_profile.gd	48	review	This profile was written by a newer version. Saving is paused.
+scripts/casework/detective_profile.gd	51	review	Profile could not be read. This session is running without saves.
+scripts/casework/detective_profile.gd	53	review	The profile was restored from its last readable copy.
+scripts/casework/detective_profile.gd	144	review	First evidence logged
+scripts/casework/detective_profile.gd	146	review	Both landings surveyed
+scripts/casework/detective_profile.gd	148	review	 solved
+scripts/casework/detective_profile.gd	190	review	Profile could not be saved. Progress is still available in this session.
+scripts/casework/field_collection.gd	4	review	Cleaning round card
+scripts/casework/field_collection.gd	5	review	Evening round · service corridor\n\nVent grilles brushed. Skirting lifted for treatment. Keep the trolley off the carpet until dry.\n\nThe last three boxes were initialled in the same hand. The location box was left blank.
+scripts/casework/field_collection.gd	6	review	Electrical stores inventory
+scripts/casework/field_collection.gd	7	review	Stores issue · return circuit\n\nTwo porcelain fuses, one coil of insulated wire and an oil pencil. Place spent fuses in the marked tin for collection.\n\nA second count in the margin corrects the quantity. The entry has no issue date.
+scripts/casework/field_collection.gd	8	review	Booking office closing notice
+scripts/casework/field_collection.gd	9	review	Marrow Fen · Booking office\n\nAfter the last advertised train, secure the ticket drawer and leave the platform lamp on until the line is clear. Forward unclaimed luggage to the station clerk against a receipt.
+scripts/casework/investigation_scoring.gd	54	review	Evidence collected
+scripts/casework/investigation_scoring.gd	55	review	Deductions established
+scripts/casework/investigation_scoring.gd	56	review	Timeline reconstruction
+scripts/casework/investigation_scoring.gd	57	review	Responsible person
+scripts/casework/investigation_scoring.gd	58	review	Explanation and citations
+scripts/casework/investigation_session.gd	78	review	Select at least two filed clues and choose a relationship.
+scripts/casework/investigation_session.gd	82	review	Use distinct clues from your evidence file.
+scripts/casework/investigation_session.gd	86	review	Look for a shared object, a conflicting claim, or a statement about the same event.
+scripts/casework/investigation_session.gd	92	review	These clues belong together. Reconsider what kind of relationship they establish.
+scripts/casework/investigation_session.gd	104	review	That combination is incomplete or includes an unrelated clue. 
+scripts/casework/passage_file.gd	8	review	CASE 001/repair_request
+scripts/casework/passage_file.gd	8	review	CASE 002/carbon
+scripts/casework/passage_file.gd	9	visible surface	The workshop copy
+scripts/casework/passage_file.gd	10	review	BD-17 identifies the same workshop prototype on the repair request and the carbon found in Yellow Halls. Who copied the paperwork, and how did it reach the landing?
+scripts/casework/passage_file.gd	13	review	CASE 002/relay
+scripts/casework/passage_file.gd	13	review	CASE 003/platform_ticket
+scripts/casework/passage_file.gd	14	visible surface	The return docket
+scripts/casework/passage_file.gd	15	review	R-04 is both the working Maintenance relay and part of the printed transfer docket at Marrow Fen. The repeated designation ties the paperwork to the return circuit.
+scripts/casework/passage_file.gd	51	visible surface	Maintenance / return circuit
+scripts/casework/passage_file.gd	51	visible surface	Yellow Halls / lift survey
+scripts/casework/passage_file.gd	64	review	The unmapped landing
+scripts/casework/passage_file.gd	84	review	Pin two different collected records.
+scripts/casework/passage_file.gd	86	review	Choose records from two case files. Use the case ledger or original board for deductions within a case.
+scripts/casework/passage_file.gd	97	review	Read both sources again and transcribe the shared identifier.
+scripts/casework/passage_file.gd	98	review	These two records do not establish a cross-case link. Look for a shared identifier in the source text.
+scripts/character/detective_character.gd	114	review	parameters/%sShot/request
+scripts/character/detective_character_test.gd	28	visible surface	E  ·  Pick up the evidence sleeve
+scripts/character/detective_character_test.gd	30	visible surface	E  ·  Inspect the photograph
+scripts/character/detective_character_test.gd	32	visible surface	Evidence sleeve recovered
+scripts/cozy_office_finishes.gd	7	review	Worn herringbone parquet
+scripts/cozy_office_finishes.gd	8	review	Olive plaster
+scripts/cozy_office_finishes.gd	9	review	Burgundy wool
+scripts/cozy_office_finishes.gd	11	review	Oiled walnut
+scripts/cozy_office_finishes.gd	12	review	Satin mahogany
+scripts/cozy_office_finishes.gd	13	review	Dark walnut surveillance bench
+scripts/cozy_office_finishes.gd	14	review	Old oiled walnut
+scripts/cozy_office_finishes.gd	15	review	Oxblood leather
+scripts/cozy_office_finishes.gd	20	review	Slate powder-coated steel
+scripts/cozy_office_finishes.gd	21	review	Warm grey ABS case
+scripts/cozy_office_finishes.gd	22	review	Aged archive leaf
+scripts/cozy_office_finishes.gd	23	review	Office paper
+scripts/cozy_office_finishes.gd	38	review	Beside the city
+scripts/cozy_office_finishes.gd	40	review	Rain city silhouettes
+scripts/cozy_office_finishes.gd	41	review	Office contacts
+scripts/cozy_office_finishes.gd	46	review	Personal details
+scripts/cozy_office_finishes.gd	50	review	Banker's glass
+scripts/cozy_office_finishes.gd	66	visible surface	CASEWORK\n> FILES READY
+scripts/cozy_office_finishes.gd	92	review	Lamp diffuser
+scripts/cozy_office_finishes.gd	92	review	Warm opal diffuser
+scripts/cozy_office_finishes.gd	92	review	Amber parchment
+scripts/cozy_office_finishes.gd	107	review	City window
+scripts/cozy_office_finishes.gd	111	review	Night facade
+scripts/detective_office.gd	30	review	Open case folder
+scripts/detective_office.gd	31	review	Open workshop files
+scripts/detective_office.gd	32	review	Review surveillance
+scripts/detective_office.gd	33	review	Lift receiver
+scripts/detective_office.gd	34	review	Examine evidence wall
+scripts/detective_office.gd	35	review	Open the Passage Atlas
+scripts/detective_office.gd	36	review	Sit at the desk
+scripts/detective_office.gd	37	review	Sit at the monitors
+scripts/detective_office.gd	38	review	Sit on the sofa
+scripts/detective_office.gd	39	review	Sit at the reading table
+scripts/detective_office.gd	40	review	Use casework terminal
+scripts/detective_office.gd	41	review	Open desk drawer
+scripts/detective_office.gd	42	review	Read reference books
+scripts/detective_office.gd	43	review	Pick up Private Case Records
+scripts/detective_office.gd	44	review	Open closed records
+scripts/detective_office.gd	45	review	Examine the workshop plan
+scripts/detective_office.gd	46	review	Review filed evidence
+scripts/detective_office.gd	47	review	Pick up coffee
+scripts/detective_office.gd	48	review	Read office notices
+scripts/detective_office.gd	49	review	Open the field collection
+scripts/detective_office.gd	50	review	Read the detective service record
+scripts/detective_office.gd	51	review	Switch the desk lamp
+scripts/detective_office.gd	52	review	Turn on the radio
+scripts/detective_office.gd	53	review	Heat the kettle
+scripts/detective_office.gd	54	review	Talk to staff
+scripts/detective_office.gd	110	review	DETECTIVE: CASEWORK
+scripts/detective_office.gd	227	review	Turn off the radio
+scripts/detective_office.gd	229	review	Switch off the desk lamp
+scripts/detective_office.gd	229	review	Switch on the desk lamp
+scripts/detective_office.gd	235	review	Review case camera %02d
+scripts/detective_office.gd	237	review	Pick up 
+scripts/detective_office.gd	237	review	Workshop Maintenance
+scripts/detective_office.gd	237	review	Private Investigation
+scripts/detective_office.gd	239	review	Close desk drawer
+scripts/detective_office.gd	241	review	Set down coffee
+scripts/detective_office.gd	243	review	Pick up fresh tea
+scripts/detective_office.gd	363	review	Surveillance console
+scripts/detective_office.gd	363	review	Review chair
+scripts/detective_office.gd	482	visible surface	A / ←   Previous       D / →   Next       Esc   Put back
+scripts/detective_office.gd	515	visible surface	THIRD PERSON
+scripts/detective_office.gd	515	visible surface	FIRST PERSON
+scripts/detective_office.gd	517	review	\nAfter this close-up
+scripts/detective_office.gd	521	review	modulate:a
+scripts/detective_office.gd	523	review	modulate:a
+scripts/detective_office.gd	633	visible surface	Office settings
+scripts/detective_office.gd	635	review	Office settings
+scripts/detective_office.gd	663	visible surface	Resume  ·  Esc
+scripts/detective_office.gd	664	review	Resume  ·  Esc
+scripts/detective_office.gd	800	review	1–3 Case cameras
+scripts/detective_office.gd	802	review	Esc to stand
+scripts/detective_office.gd	804	review	Click to sip · Q at coffee table
+scripts/detective_office.gd	969	review	Office notices
+scripts/detective_office.gd	971	visible surface	Late shift
+scripts/detective_office.gd	972	review	Return the keys to the brass hook. The reading lamp can stay on until the last file is put away.
+scripts/detective_office.gd	973	visible surface	Field copies
+scripts/detective_office.gd	974	review	Keep a copy of interesting notices when you revisit a landing. At the archive counter you can read and sleeve the copies you bring back.
+scripts/detective_office.gd	977	review	Field collection
+scripts/detective_office.gd	981	review	Arthur Bell · Archive attendant
+scripts/detective_office.gd	981	review	Mr. Marsh · Maintenance porter
+scripts/detective_office.gd	990	visible surface	Collection register
+scripts/detective_office.gd	997	review	Sleeve this copy
+scripts/detective_office.gd	998	review	Filed in a sleeve
+scripts/detective_office.gd	1000	review	Filed in a sleeve
+scripts/detective_office.gd	1003	visible surface	Client contact print
+scripts/detective_office.gd	1003	visible surface	The original CASE 001 enclosure.
+scripts/detective_office.gd	1006	visible surface	Marrow Fen · Platform
+scripts/detective_office.gd	1006	visible surface	Trackside under the canopy.
+scripts/detective_office.gd	1008	visible surface	Marrow Fen · Signal room
+scripts/detective_office.gd	1008	visible surface	The night register was kept at this desk.
+scripts/detective_office.gd	1014	review	%d of %d field copies filed · %d sleeved
+scripts/detective_office.gd	1028	visible surface	The return relay
+scripts/detective_office.gd	1028	visible surface	Marsh: The contact holds now. I’ve put the spare fuses back in their tin. If you’re returning to the office, use the lift before you start looking for another staircase.
+scripts/detective_office.gd	1029	visible surface	The stores inventory
+scripts/detective_office.gd	1029	visible surface	Marsh: I count the parts twice. The stock card and the hardware ought to agree, even when nothing else does.
+scripts/detective_office.gd	1030	review	Bell: The Atlas brackets are solid. Bring back a survey note if the lift gives you anywhere to put it.
+scripts/detective_office.gd	1032	review	Bell: A station label in the building files. I’ve left the railway prints beside your field copies.
+scripts/detective_office.gd	1034	review	Bell: Marrow Fen was never on the building’s directory. I’ve set aside an envelope for whatever prints come back.
+scripts/detective_office.gd	1036	review	Bell: The return bell sounds the same from every stop. That’s the part I can’t get used to.
+scripts/detective_office.gd	1037	review	Bell: I leave the reading lamp on late. Leave original photographs in their envelopes, if you would.
+scripts/detective_office.gd	1039	review	Bell: The accepted workshop report has its own folder. I put the latch photograph with it so the next reader can see what you saw.
+scripts/detective_office.gd	1040	visible surface	At the archive counter
+scripts/detective_office.gd	1040	visible surface	Lift 04
+scripts/detective_office.gd	1047	review	Bring the cup back to the coffee table.
+scripts/detective_player.gd	152	review	parameters/%sShot/request
+scripts/detective_player.gd	175	review	parameters/%sShot/request
+scripts/detective_player.gd	179	review	parameters/%sShot/request
+scripts/detective_presence.gd	31	review	Reach arm
+scripts/detective_presence.gd	37	review	Tobacco wool
+scripts/detective_presence.gd	51	review	Upper trousers
+scripts/detective_presence.gd	52	review	Lower trousers
+scripts/detective_presence.gd	70	review	Tobacco wool
+scripts/dev/axis_check.gd	6	review	AXIS_FAIL no scene
+scripts/dev/axis_check.gd	18	review	AXIS 
+scripts/dev/axis_check.gd	18	review	 local 
+scripts/dev/axis_check.gd	18	review	 rot 
+scripts/dev/axis_check.gd	18	review	 scale 
+scripts/dev/axis_check.gd	20	review	AXIS_AABB 
+scripts/expedition/destinations.gd	14	visible surface	Detective Office
+scripts/expedition/destinations.gd	15	visible surface	The foyer light is always on. Review and file your findings here.
+scripts/expedition/destinations.gd	17	review	CASE 001
+scripts/expedition/destinations.gd	17	review	CASE 002
+scripts/expedition/destinations.gd	17	review	CASE 003
+scripts/expedition/destinations.gd	22	visible surface	Yellow Halls
+scripts/expedition/destinations.gd	23	visible surface	A yellow corridor answers lift 04. Its floor is missing from the building plan.
+scripts/expedition/destinations.gd	25	review	CASE 002
+scripts/expedition/destinations.gd	27	review	LIFT 04
+scripts/expedition/destinations.gd	28	review	Check the blind lift plate against the office records.
+scripts/expedition/destinations.gd	29	review	How does Lift 04 reach a landing outside the building plan?
+scripts/expedition/destinations.gd	33	visible surface	Follow the overhead conduit to the return circuit.
+scripts/expedition/destinations.gd	34	review	File all three Yellow Halls observations to identify this landing.
+scripts/expedition/destinations.gd	36	review	CASE 002
+scripts/expedition/destinations.gd	38	review	RELAY R-04
+scripts/expedition/destinations.gd	39	review	The return circuit still needs a field test.
+scripts/expedition/destinations.gd	40	review	Who installed the return circuit?
+scripts/expedition/destinations.gd	43	visible surface	Platform 0
+scripts/expedition/destinations.gd	44	visible surface	Marrow Fen station. A departure was stamped at 02:17.
+scripts/expedition/destinations.gd	45	review	File the completed CASE 002 report to open this route.
+scripts/expedition/destinations.gd	47	review	CASE 003
+scripts/expedition/destinations.gd	48	review	CASE 002
+scripts/expedition/destinations.gd	48	review	CASE 003
+scripts/expedition/destinations.gd	49	review	Marrow Fen
+scripts/expedition/destinations.gd	49	review	PLATFORM 0
+scripts/expedition/destinations.gd	50	review	The station records still need to be reconciled.
+scripts/expedition/destinations.gd	51	review	Where did the passenger and the recorded luggage end up?
+scripts/expedition/expedition_flow.gd	57	review	SERVICE LIFT   /   04
+scripts/expedition/expedition_flow.gd	68	review	Call the service lift
+scripts/expedition/expedition_flow.gd	71	review	Return to 
+scripts/expedition/expedition_flow.gd	71	review	Check lift power
+scripts/expedition/expedition_flow.gd	74	review	Enter 
+scripts/expedition/expedition_flow.gd	74	review	Passage locked
+scripts/expedition/expedition_flow.gd	89	visible surface	The return lift has no power. Follow the conduit to relay R–04.
+scripts/expedition/expedition_flow.gd	156	visible surface	CAR 04     /     FLOOR G
+scripts/expedition/expedition_flow.gd	158	visible surface	Service lift
+scripts/expedition/expedition_flow.gd	162	visible surface	Step away · Esc
+scripts/expedition/expedition_flow.gd	247	visible surface	This passage is unavailable.
+scripts/expedition/expedition_flow.gd	252	visible surface	This passage is unavailable.
+scripts/expedition/expedition_flow.gd	265	review	modulate:a
+scripts/expedition/expedition_flow.gd	289	review	Talk to the maintenance porter
+scripts/expedition/expedition_flow.gd	300	review	modulate:a
+scripts/expedition/expedition_flow.gd	310	review	CASE 003 complete · Report archived
+scripts/expedition/expedition_flow.gd	312	review	CASE 003 · Compare the station records in the case ledger
+scripts/expedition/expedition_flow.gd	313	review	CASE 003 · Platform 0 is now listed in Lift 04
+scripts/expedition/expedition_flow.gd	315	review	CASE 002 · File your field notes at the desk
+scripts/expedition/expedition_flow.gd	317	review	CASE 002 · Compare findings and file the report at the desk
+scripts/expedition/expedition_flow.gd	319	review	CASE 002 · Take lift 04 to Maintenance
+scripts/expedition/expedition_flow.gd	321	review	CASE 002 · Return to Yellow Halls for the remaining observations
+scripts/expedition/expedition_flow.gd	322	review	CASE 002 · Read the lift survey in the case ledger
+scripts/expedition/expedition_flow.gd	334	visible surface	01  /  YELLOW HALLS
+scripts/expedition/expedition_flow.gd	335	visible surface	%d / 3 observations   ·   %s
+scripts/expedition/expedition_flow.gd	336	review	Follow the return markings to lift 04.
+scripts/expedition/expedition_flow.gd	336	review	Look for traces of the office and workshop.
+scripts/expedition/expedition_flow.gd	338	visible surface	02  /  MAINTENANCE
+scripts/expedition/expedition_flow.gd	339	visible surface	Power restored   ·   Return to lift 04.
+scripts/expedition/expedition_flow.gd	340	review	Follow the conduit to return relay R–04.
+scripts/expedition/expedition_flow.gd	342	visible surface	P0  /  MARROW FEN
+scripts/expedition/expedition_flow.gd	344	visible surface	%d / %d records filed   ·   %s
+scripts/expedition/expedition_flow.gd	345	review	Return via Lift 04.
+scripts/expedition/expedition_flow.gd	345	review	Trace the 02:17 departure.
+scripts/expedition/expedition_flow.gd	375	visible surface	The dispatch cabinet is locked. Check the signal register for the key.
+scripts/expedition/expedition_flow.gd	387	visible surface	A small key marked DISPATCH sits in the register’s spine.
+scripts/expedition/expedition_flow.gd	389	visible surface	File evidence
+scripts/expedition/expedition_flow.gd	391	visible surface	Put away · Esc
+scripts/expedition/expedition_flow.gd	401	visible surface	FIELD COLLECTION
+scripts/expedition/expedition_flow.gd	407	visible surface	Keep a copy
+scripts/expedition/expedition_flow.gd	409	visible surface	Put away · Esc
+scripts/expedition/expedition_flow.gd	465	review	modulate:a
+scripts/expedition/expedition_landing.gd	21	review	SERVICE LIFT   /   04
+scripts/expedition/expedition_level.gd	63	visible surface	04  /  RETURN
+scripts/expedition/expedition_level.gd	112	visible surface	←   RETURN TO 04
+scripts/expedition/expedition_level.gd	113	visible surface	←   RETURN TO 04
+scripts/expedition/expedition_level.gd	114	visible surface	RETURN TO 04   →
+scripts/expedition/expedition_level.gd	115	visible surface	RETURN TO 04   →
+scripts/expedition/expedition_level.gd	118	visible surface	04  /  LIFT
+scripts/expedition/expedition_level.gd	119	visible surface	Examine the duplicate lift plate
+scripts/expedition/expedition_level.gd	123	visible surface	WORKSHOP\nBD-17
+scripts/expedition/expedition_level.gd	124	visible surface	Read the workshop carbon copy
+scripts/expedition/expedition_level.gd	128	visible surface	Examine the familiar drawer
+scripts/expedition/expedition_level.gd	144	visible surface	R–04    /    LIFT CIRCUIT
+scripts/expedition/expedition_level.gd	145	visible surface	RELAY BANK   /   NORTH
+scripts/expedition/expedition_level.gd	151	visible surface	Close return relay R–04
+scripts/expedition/expedition_level.gd	167	review	rotation:x
+scripts/expedition/expedition_level.gd	172	visible surface	04  /  POWER ON
+scripts/expedition/expedition_level.gd	172	visible surface	04  /  NO POWER
+scripts/expedition/expedition_level.gd	174	review	Check return relay R–04
+scripts/expedition/expedition_level.gd	174	review	Close return relay R–04
+scripts/expedition/field_dressing.gd	11	review	CLEANING ROUND\nSERVICE CORRIDOR
+scripts/expedition/field_dressing.gd	12	review	Read the cleaning round card
+scripts/expedition/field_dressing.gd	15	review	01   /   SERVICE CORRIDOR
+scripts/expedition/field_dressing.gd	19	review	STAFF WORK POINT
+scripts/expedition/field_dressing.gd	27	review	STORES ISSUE\nFUSES  /  INSULATED WIRE
+scripts/expedition/field_dressing.gd	28	review	Read the electrical stores inventory
+scripts/expedition/field_dressing.gd	34	review	R-04   /   RETURN FEED
+scripts/expedition/field_dressing.gd	41	review	MARROW FEN\nMarket day services
+scripts/expedition/field_dressing.gd	41	review	LUGGAGE\nPlease keep your receipt
+scripts/expedition/field_dressing.gd	45	review	BOOKING OFFICE\nCLOSING NOTICE
+scripts/expedition/field_dressing.gd	46	review	Read the booking office notice
+scripts/expedition/platform_zero.gd	61	review	Read the dispatch ledger
+scripts/expedition/platform_zero.gd	65	visible surface	MARROW FEN
+scripts/expedition/platform_zero.gd	67	visible surface	01:46     GOODS RELIEF         P. 2\n02:17     SPECIAL                  P. 0\n05:36     FIRST UP                  P. 1
+scripts/expedition/platform_zero.gd	70	visible surface	BOOKING OFFICE
+scripts/expedition/platform_zero.gd	71	visible surface	OFFICIAL PLAN
+scripts/expedition/platform_zero.gd	72	visible surface	1   UP LINE\n2   DOWN LINE
+scripts/expedition/platform_zero.gd	73	visible surface	STATION NOTICES
+scripts/expedition/platform_zero.gd	74	visible surface	04   /   OFFICE RETURN
+scripts/expedition/platform_zero.gd	75	visible surface	PLATFORM 0
+scripts/expedition/platform_zero.gd	76	visible surface	PLATFORM 0
+scripts/expedition/platform_zero.gd	77	visible surface	PLATFORM 0
+scripts/expedition/platform_zero.gd	78	visible surface	SIGNAL ROOM   →
+scripts/expedition/platform_zero.gd	79	visible surface	STARTER  /  DANGER
+scripts/expedition/platform_zero.gd	85	visible surface	Read the departure sheet
+scripts/expedition/platform_zero.gd	87	visible surface	Inspect the official station plan
+scripts/expedition/platform_zero.gd	89	visible surface	Inspect the stopped clock
+scripts/expedition/platform_zero.gd	91	visible surface	Inspect the Platform 0 ticket
+scripts/expedition/platform_zero.gd	93	visible surface	Read the signal register
+scripts/expedition/platform_zero.gd	95	visible surface	Check the dispatch cabinet
+scripts/expedition/survey_records.gd	5	review	CASE 002
+scripts/expedition/survey_records.gd	6	review	The Floor That Wasn’t There
+scripts/expedition/survey_records.gd	7	review	Lift 04 has started stopping on a floor outside the building plan. Compare the landing with the office and workshop records, then trace the circuit that brings it home.
+scripts/expedition/survey_records.gd	9	review	Duplicate lift plate
+scripts/expedition/survey_records.gd	9	review	A plate stamped 04 is bolted to a blind wall, with no shaft behind it.
+scripts/expedition/survey_records.gd	10	review	The number appears where a conventional lift could never stop. The marking alone can't identify a shaft.
+scripts/expedition/survey_records.gd	11	review	Impossible carbon copy
+scripts/expedition/survey_records.gd	11	review	A workshop form carries a BD-17 impression on its reverse, beside a fresh lift inspection stamp.
+scripts/expedition/survey_records.gd	12	review	BD-17 is the workshop prototype in the office file. The stamp puts a familiar record inside the lift survey.
+scripts/expedition/survey_records.gd	13	review	Familiar drawer
+scripts/expedition/survey_records.gd	13	review	The only desk in the hall has the same chipped brass drawer pull as the one in your office.
+scripts/expedition/survey_records.gd	14	review	The matching chip gives you a second point of comparison, independent of the workshop paperwork.
+scripts/expedition/survey_records.gd	15	review	Return relay R–04
+scripts/expedition/survey_records.gd	15	review	The maintenance relay was open. Closing it energized the return lift from the utility floor.
+scripts/expedition/survey_records.gd	16	review	Changing the circuit changed the lift's behavior. The return route can be tested and used again.
+scripts/expedition/survey_records.gd	21	review	Yellow Halls is a renumbered floor
+scripts/expedition/survey_records.gd	22	review	The workshop built a concealed annex
+scripts/expedition/survey_records.gd	23	review	Lift 04 links an unmapped landing
+scripts/expedition/survey_records.gd	54	review	Recheck the plate against the building plan and the copy against the workshop file.
+scripts/expedition/survey_records.gd	56	review	Cite the false shaft, the workshop record, the matching office drawer and the working return circuit.
+scripts/expedition/survey_records.gd	73	review	The BD-17 carbon copy ties the landing to the workshop.
+scripts/expedition/survey_records.gd	75	review	The BD-17 carbon copy and the matching drawer tie the landing to the workshop and the office.
+scripts/expedition/survey_records.gd	76	review	Lift 04 reaches a repeatable landing outside the building plan. The blind 04 plate rules out a conventional shaft at the marked point. %s Closing R–04 restored the return circuit from Maintenance. Record both landings in the passage ledger and leave the origin of the copies open.
+scripts/office_amenities.gd	103	review	Talk to the archive attendant
+scripts/office_amenities.gd	145	review	Water is ready · Take the cup
+scripts/office_amenities.gd	145	review	Kettle is warming
+scripts/office_amenities.gd	145	review	Heat the kettle
+scripts/office_amenities.gd	155	visible surface	SERVICE RECORD\n
+scripts/office_amenities.gd	156	visible surface	FIELD COLLECTION   /   %d FILED · %d SLEEVED
+scripts/office_architecture.gd	8	review	Personal details
+scripts/office_architecture.gd	9	review	Dark walnut
+scripts/office_architecture.gd	10	review	Oiled walnut
+scripts/office_architecture.gd	11	review	Office architecture
+scripts/office_architecture.gd	11	review	Olive plaster
+scripts/office_architecture.gd	39	review	ARCHIVE  /  STAFF STORAGE
+scripts/office_architecture.gd	45	review	Smoked dressing mirror
+scripts/office_architecture.gd	49	review	OFFICE\nNOTICES
+scripts/office_architecture.gd	50	review	LATE SHIFT\n\nReturn keys to\nthe brass hook.
+scripts/office_architecture.gd	51	review	PRIVATE\nINVESTIGATIONS\n\nBy appointment
+scripts/office_architecture.gd	66	review	PRIVATE INVESTIGATIONS
+scripts/office_live_monitors.gd	4	review	MAIN DESK
+scripts/office_live_monitors.gd	30	review	Liberation Mono
+scripts/office_live_monitors.gd	30	review	DejaVu Sans Mono
+scripts/office_live_monitors.gd	50	review	FeedScreen%d
+scripts/office_live_monitors.gd	68	review	CctvInput%d
+scripts/office_live_monitors.gd	83	visible surface	CH %02d  ·  STANDBY
+scripts/office_live_monitors.gd	130	visible surface	CH %02d  ·  STANDBY
+scripts/office_live_monitors.gd	147	visible surface	CH %02d  ·  STANDBY
+scripts/office_live_monitors.gd	162	review	NO EXPORT
+scripts/office_live_monitors.gd	184	visible surface	CAM %02d  %s\n%s
+scripts/office_live_monitors.gd	227	visible surface	LIVE %02d  %s
+scripts/office_progress.gd	63	review	CASE 001
+scripts/office_progress.gd	67	review	LIFT 04\nFIELD SURVEY\nReturn tested
+scripts/office_progress.gd	74	review	MARROW FEN · P0\n17 NOV 1956\n02:17  /  TRANSFER
+scripts/office_progress.gd	83	review	FIELD SURVEY KIT  ·  LIFT 04
+scripts/office_progress.gd	101	review	CASE %03d
+scripts/office_station_motion.gd	16	review	Main desk
+scripts/office_station_motion.gd	16	review	Desk chair
+scripts/office_station_motion.gd	16	review	Evidence board
+scripts/office_station_motion.gd	21	review	Filing cabinets
+scripts/office_station_motion.gd	21	review	Archive shelves
+scripts/office_station_motion.gd	23	review	Personal details
+scripts/office_station_motion.gd	41	review	Case board art
+resources/cases/broken_display.tres	7	review	CASE 001
+resources/cases/broken_display.tres	8	review	The Broken Display
+resources/cases/broken_display.tres	9	review	A prototype marked BD-17 has vanished from a private workshop. Its caretaker reported an outside thief and a broken display bracket. The client wants the prototype located and the order of events established. The file, security exports and the caretaker are available from your office.
+resources/cases/broken_display.tres	14	visible surface	Incident report
+resources/cases/broken_display.tres	14	visible surface	Archive cabinet / security file
+resources/cases/broken_display.tres	15	visible surface	Filed by caretaker Rowan Vale at 21:10. Vale reports that an unknown intruder forced the display latch and removed prototype BD-17 after closing. The report cites a bent display bracket as evidence of entry.
+resources/cases/broken_display.tres	16	visible surface	This is Vale's account. It establishes the time and means of the alleged theft for comparison with independent observations.
+resources/cases/broken_display.tres	19	visible surface	Repair request BD-17
+resources/cases/broken_display.tres	19	visible surface	Archive cabinet / maintenance file
+resources/cases/broken_display.tres	20	visible surface	20:45, same evening. Rowan Vale requests a quiet calibration adjustment to BD-17. The supervisor marks it DEFERRED until the morning. The handover note lists the W-3 trolley with white chevrons and the repair bench as the equipment to use once approved.
+resources/cases/broken_display.tres	21	visible surface	The request identifies the object, the planned equipment and the caretaker's reason to consider moving it. Approval had been deferred.
+resources/cases/broken_display.tres	24	visible surface	Intact latch photograph
+resources/cases/broken_display.tres	24	visible surface	Main desk / client enclosure
+resources/cases/broken_display.tres	26	visible surface	The client photographed the cabinet after the report. Both latch halves are straight and seated. A continuous stripe of inspection paint crosses the latch and its fixings. The bent display bracket is a separate fitting inside the cabinet.
+resources/cases/broken_display.tres	27	visible surface	The absence of damage at the reported entry point is independent of the damage to the internal bracket.
+resources/cases/broken_display.tres	30	visible surface	Keyed cabinet access
+resources/cases/broken_display.tres	30	visible surface	CCTV / Cam 01 / Display area
+resources/cases/broken_display.tres	31	visible surface	At 20:52 Vale opens the occupied display with a key. The latch stays seated and the bracket is still straight.
+resources/cases/broken_display.tres	32	visible surface	The person on camera had key access, and the prototype was still inside at this point.
+resources/cases/broken_display.tres	35	visible surface	White-chevron trolley
+resources/cases/broken_display.tres	35	visible surface	CCTV / Cam 02 / Service corridor
+resources/cases/broken_display.tres	36	visible surface	At 20:55 Vale pushes trolley W-3 toward the repair bay. The load's BD-17 tag and the trolley's white chevrons are visible.
+resources/cases/broken_display.tres	37	visible surface	The marked load can be matched across the corridor and repair-bay recordings.
+resources/cases/broken_display.tres	40	visible surface	Prototype on repair bench
+resources/cases/broken_display.tres	40	visible surface	CCTV / Cam 03 / Repair bay
+resources/cases/broken_display.tres	41	visible surface	At 20:57 Vale unloads BD-17 from the same white-chevron trolley and sets it on the repair bench.
+resources/cases/broken_display.tres	42	visible surface	The recording places the prototype inside the workshop thirteen minutes before the claimed theft.
+resources/cases/broken_display.tres	45	visible surface	Damage to empty display
+resources/cases/broken_display.tres	45	visible surface	CCTV / Cam 01 / Display area
+resources/cases/broken_display.tres	46	visible surface	At 21:04 Vale levers the internal bracket in the already-empty display. The cabinet door is open and the external latch is clear of the tool.
+resources/cases/broken_display.tres	47	visible surface	The damage occurs after the move. The footage shows what Vale did, while the motive requires corroboration.
+resources/cases/broken_display.tres	50	visible surface	Vale's follow-up admission
+resources/cases/broken_display.tres	50	visible surface	Telephone / recorded follow-up
+resources/cases/broken_display.tres	51	visible surface	Vale admits moving BD-17 to the repair bench without approval, bending the empty bracket and filing the break-in story to conceal the move.
+resources/cases/broken_display.tres	52	visible surface	The admission supplies intent and explains why the damage and the written account diverge from the recordings.
+resources/cases/broken_display.tres	57	visible surface	CAM 01
+resources/cases/broken_display.tres	57	visible surface	Display area
+resources/cases/broken_display.tres	58	review	Usable export 20:50-20:54 and 21:02-21:06.
+resources/cases/broken_display.tres	60	visible surface	Cabinet closed
+resources/cases/broken_display.tres	60	visible surface	BD-17 is inside the cabinet. The corridor outside this camera's field of view is unavailable.
+resources/cases/broken_display.tres	61	visible surface	Key at the latch
+resources/cases/broken_display.tres	61	visible surface	Vale turns a key in the latch and opens the occupied cabinet. The inner bracket remains straight.
+resources/cases/broken_display.tres	62	visible surface	Display aisle clear
+resources/cases/broken_display.tres	62	visible surface	The door has been left ajar. The cabinet recess is obscured by the door from this angle.
+resources/cases/broken_display.tres	63	visible surface	Empty display
+resources/cases/broken_display.tres	63	visible surface	The view into the cabinet is clear. The display is empty and its bracket is still straight.
+resources/cases/broken_display.tres	64	visible surface	Tool inside the cabinet
+resources/cases/broken_display.tres	64	visible surface	Vale levers the internal bracket. The fixture bends inside the already-empty display.
+resources/cases/broken_display.tres	65	visible surface	After the damage
+resources/cases/broken_display.tres	65	visible surface	The aisle is empty. The interior bracket remains bent.
+resources/cases/broken_display.tres	68	visible surface	CAM 02
+resources/cases/broken_display.tres	68	visible surface	Service corridor
+resources/cases/broken_display.tres	69	review	Usable export 20:53-20:57.
+resources/cases/broken_display.tres	71	visible surface	Corridor clear
+resources/cases/broken_display.tres	71	visible surface	The view faces the marked repair-bay door. Nobody passes during this excerpt.
+resources/cases/broken_display.tres	72	visible surface	Marked trolley passes
+resources/cases/broken_display.tres	72	visible surface	Vale pushes white-chevron trolley W-3 toward the bay. The object on it carries the BD-17 tag.
+resources/cases/broken_display.tres	73	visible surface	Repair door ajar
+resources/cases/broken_display.tres	73	visible surface	The rear door remains ajar after the trolley passes. The corridor is clear again.
+resources/cases/broken_display.tres	76	visible surface	CAM 03
+resources/cases/broken_display.tres	76	visible surface	Repair bay
+resources/cases/broken_display.tres	77	review	Usable export 20:55-21:01.
+resources/cases/broken_display.tres	79	visible surface	Bench clear
+resources/cases/broken_display.tres	79	visible surface	The bench is clear. A vise and a loose wrench are visible along the back edge.
+resources/cases/broken_display.tres	80	visible surface	Prototype on the bench
+resources/cases/broken_display.tres	80	visible surface	Vale sets the tagged BD-17 unit on the bench next to trolley W-3.
+resources/cases/broken_display.tres	81	visible surface	Prototype remains
+resources/cases/broken_display.tres	81	visible surface	Vale has left the shot. The same unit remains on the bench for the rest of the export.
+resources/cases/broken_display.tres	85	visible surface	Rowan Vale
+resources/cases/broken_display.tres	85	visible surface	Workshop caretaker
+resources/cases/broken_display.tres	86	review	The caretaker answers on the workshop line. Choose a question to interview Vale. You can call back whenever you find something new.
+resources/cases/broken_display.tres	88	visible surface	What did you report at 21:10?
+resources/cases/broken_display.tres	88	visible surface	I found the display empty. From the bracket I figured somebody forced the latch and got out before I filed the report. I didn't see anyone leave.
+resources/cases/broken_display.tres	89	visible surface	Ask about the deferred repair request
+resources/cases/broken_display.tres	89	visible surface	Read and file the repair request in the archive.
+resources/cases/broken_display.tres	89	visible surface	I wanted to adjust BD-17. The supervisor told me to wait until morning. I had a cabinet key for routine maintenance.
+resources/cases/broken_display.tres	90	visible surface	Ask about the trolley and the bench
+resources/cases/broken_display.tres	90	visible surface	Bookmark the corridor trolley and the repair-bay placement.
+resources/cases/broken_display.tres	90	visible surface	That's W-3, and yes, that's me at the bench. I can account for how it got there. The broken bracket is a separate thing.
+resources/cases/broken_display.tres	91	visible surface	Confront Vale with the transfer and later damage
+resources/cases/broken_display.tres	91	visible surface	Bookmark the transfer in the corridor and repair bay, then find when the empty display was damaged.
+resources/cases/broken_display.tres	91	visible surface	All right. I moved BD-17 to the bench for the adjustment even though permission was deferred. Later I bent the empty bracket with a tool and wrote the forced-latch story. I thought it would hide the move. The unit is still in the repair bay.
+resources/cases/broken_display.tres	95	review	Contradicts a claim
+resources/cases/broken_display.tres	96	review	Establishes an event sequence
+resources/cases/broken_display.tres	97	review	Corroborates a statement
+resources/cases/broken_display.tres	101	visible surface	Forced entry account undermined
+resources/cases/broken_display.tres	103	visible surface	The report names the latch as the point of force. The photo shows intact fixings, and the earlier recording shows Vale use a key. The bent inner bracket does not support the reported point of entry.
+resources/cases/broken_display.tres	104	visible surface	Compare the written claim about entry with both the latch's condition and the footage showing how the door opened.
+resources/cases/broken_display.tres	107	visible surface	Prototype relocated before the report
+resources/cases/broken_display.tres	109	visible surface	The white-chevron trolley and BD-17 tag match across the 20:55 corridor and 20:57 bench recordings. That places the unit at the repair bench before the 21:10 claim.
+resources/cases/broken_display.tres	110	visible surface	Match the identifying marks across the route and its destination.
+resources/cases/broken_display.tres	113	visible surface	Damage and report were staged
+resources/cases/broken_display.tres	115	visible surface	The bracket was bent with the cabinet already empty. The footage corroborates Vale's admission that the damage and report were intended to conceal the unauthorized move.
+resources/cases/broken_display.tres	116	visible surface	Pair the observed damage with testimony that explains why it happened.
+resources/cases/broken_display.tres	120	visible surface	Rowan Vale moved BD-17 to the workshop repair bench for a deferred adjustment. Vale later bent the empty cabinet's internal bracket and reported a forced-latch theft to hide the unauthorized move. The prototype remained in the repair bay.
+resources/cases/broken_display.tres	122	visible surface	What happened to BD-17?
+resources/cases/broken_display.tres	122	visible surface	An outsider took it from the workshop
+resources/cases/broken_display.tres	122	visible surface	It was moved to the workshop repair bench
+resources/cases/broken_display.tres	122	visible surface	It was discarded after breaking
+resources/cases/broken_display.tres	123	visible surface	Who was responsible?
+resources/cases/broken_display.tres	123	visible surface	An unidentified outside intruder
+resources/cases/broken_display.tres	123	visible surface	The workshop supervisor
+resources/cases/broken_display.tres	123	visible surface	Rowan Vale, the caretaker
+resources/cases/broken_display.tres	124	visible surface	How was the incident carried out?
+resources/cases/broken_display.tres	124	visible surface	The latch was forced during a genuine break-in
+resources/cases/broken_display.tres	124	visible surface	The bracket broke during an approved handover
+resources/cases/broken_display.tres	124	visible surface	The empty bracket was bent to stage a theft
+resources/cases/broken_display.tres	127	visible surface	Empty display bracket was bent
+resources/cases/broken_display.tres	128	visible surface	BD-17 was placed on the repair bench
+resources/cases/broken_display.tres	129	visible surface	Vale opened the cabinet with a key
+resources/cases/broken_display.tres	130	visible surface	Marked trolley passed the corridor
+resources/cases/broken_display.tres	134	visible surface	Trace the prototype to the bench
+resources/cases/broken_display.tres	134	visible surface	Cite the matching corridor and repair-bay footage.
+resources/cases/broken_display.tres	135	visible surface	Connect Vale to the incident
+resources/cases/broken_display.tres	135	visible surface	Cite the admission, or tie keyed access to the placement.
+resources/cases/broken_display.tres	136	visible surface	Support the staging explanation
+resources/cases/broken_display.tres	136	visible surface	Cite the empty-bracket damage alongside the admission.
+resources/cases/last_departure.tres	7	review	CASE 003
+resources/cases/last_departure.tres	8	review	The Last Departure
+resources/cases/last_departure.tres	9	review	A departure was stamped at 02:17 in the station's own books. The railway has no corresponding movement. Take Lift 04 to Platform 0 and establish which records describe a train, and which describe another kind of passage.
+resources/cases/last_departure.tres	12	visible surface	Night departures sheet
+resources/cases/last_departure.tres	12	visible surface	Ticket hall / departure board
+resources/cases/last_departure.tres	13	visible surface	MARROW FEN  /  STATION COPY\n17 NOVEMBER 1956\n01:46    Goods relief    P. 2\n02:17    Special          P. 0    DEPARTED\n05:36    First up          P. 1
+resources/cases/last_departure.tres	14	visible surface	A red DEPARTED stamp is set over a handwritten 02:17 special. The train-number column beside it is blank.
+resources/cases/last_departure.tres	15	visible surface	The stamp attests to a local entry. A movement record from the signalman would independently verify a train.
+resources/cases/last_departure.tres	18	visible surface	Official station plan
+resources/cases/last_departure.tres	18	visible surface	Ticket hall / noticeboard
+resources/cases/last_departure.tres	19	visible surface	EASTERN DISTRICT  /  PUBLIC PLAN 1956\nTicket office → Platform 1 (Up)\nFootbridge   → Platform 2 (Down)\nRed hatched area   /   Solid retaining wall
+resources/cases/last_departure.tres	20	visible surface	The public map lists platforms 1 and 2. Where the doorway ahead leads to the edge of Platform 0, the plan shows a retaining wall.
+resources/cases/last_departure.tres	21	visible surface	Compare the plan to the platform’s physical sign and the ticket issued for it.
+resources/cases/last_departure.tres	24	visible surface	Stopped platform clock
+resources/cases/last_departure.tres	24	visible surface	Platform 0 / canopy clock
+resources/cases/last_departure.tres	25	visible surface	PLATFORM 0  /  EAST CLOCK\nHands fixed at 02:17.\nClock circuit isolated. 17 NOV 1956.\nDo not reset until tested.
+resources/cases/last_departure.tres	26	visible surface	The hands are stopped at 02:17. A dated isolation tag is wired through the movement housing below the enamel Platform 0 sign.
+resources/cases/last_departure.tres	27	visible surface	The clock is physical evidence of the platform. A stopped clock cannot independently time a departure.
+resources/cases/last_departure.tres	30	visible surface	Platform 0 ticket
+resources/cases/last_departure.tres	30	visible surface	Platform 0 / bench by the carriage
+resources/cases/last_departure.tres	31	visible surface	MARROW FEN  /  PLATFORM 0\n17 NOV 56     02:17\nCounterfoil MF-217     One passenger\nTransfer docket   L04 / R-04
+resources/cases/last_departure.tres	32	visible surface	A green card on the platform bench carries a counterfoil and a transfer docket in two different inks.
+resources/cases/last_departure.tres	33	visible surface	The same counterfoil number should appear on any luggage sent with this passenger.
+resources/cases/last_departure.tres	36	visible surface	Night signal register
+resources/cases/last_departure.tres	36	visible surface	Signal room / writing desk
+resources/cases/last_departure.tres	37	visible surface	EASTERN DISTRICT  /  BLOCK REGISTER\n01:46   Goods relief clear of block\n02:00–02:40   Down line blocked for works\n02:17   Starter at danger. No authority issued.\nLever seal 113 intact at handover.
+resources/cases/last_departure.tres	38	visible surface	The block register records the line closed at 02:17 and the starter at danger. The control lever carries the matching seal number.
+resources/cases/last_departure.tres	39	visible surface	The station departure stamp has no authorized railway movement behind it.
+resources/cases/last_departure.tres	42	visible surface	Luggage transfer ledger
+resources/cases/last_departure.tres	42	visible surface	Signal room / locked dispatch cabinet
+resources/cases/last_departure.tres	44	visible surface	MARROW FEN  /  TRANSFERS\n17 NOV 56     02:17\nMF-217   Brown valise   1 piece\nSent by service lift 04. Return circuit R-04.\nReceiving shelf marked PRIVATE OFFICE.
+resources/cases/last_departure.tres	45	visible surface	The luggage line repeats the passenger’s counterfoil. It names Lift 04 and the return relay from the earlier survey.
+resources/cases/last_departure.tres	46	visible surface	The matching transfer links the passenger’s docket to the passage network. It records a valise, without saying what happened to the passenger.
+resources/cases/last_departure.tres	50	review	Records conflict
+resources/cases/last_departure.tres	51	review	Plan omits a place
+resources/cases/last_departure.tres	52	review	Transfer identifiers match
+resources/cases/last_departure.tres	56	visible surface	The railway cannot verify the departure
+resources/cases/last_departure.tres	58	visible surface	The local sheet was stamped at 02:17. The stopped clock cannot verify the time, and the sealed starter and blocked line rule out an authorized movement on that line.
+resources/cases/last_departure.tres	59	visible surface	Compare the local stamp, the stopped time and the independent movement record.
+resources/cases/last_departure.tres	62	visible surface	Platform 0 is missing from the official plan
+resources/cases/last_departure.tres	64	visible surface	The numbered platform and issued ticket establish a place that the railway’s public plan depicts as a wall.
+resources/cases/last_departure.tres	65	visible surface	Compare the official plan, the physical platform marking and the issued ticket.
+resources/cases/last_departure.tres	68	visible surface	The transfer belongs to the passage network
+resources/cases/last_departure.tres	70	visible surface	MF-217, Lift 04 and R–04 match across the ticket and the luggage ledger. The recorded transfer goes through the passage network.
+resources/cases/last_departure.tres	71	visible surface	Look for the ticket number and transfer docket on another record.
+resources/cases/last_departure.tres	76	visible surface	Marrow Fen stamped a departure at 02:17. The stopped clock cannot corroborate it, and the sealed starter and blocked line establish no authorized railway movement. The issued ticket and the physical Platform 0 marking contradict the public plan. Ticket and luggage counterfoil MF-217 name Lift 04 and R–04, matching the earlier passage survey. A valise was recorded as transferred. The passenger’s fate remains open.

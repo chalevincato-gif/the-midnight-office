@@ -1,0 +1,117 @@
+﻿CASE 001 investigation flow verification
+
+Rules suite: 92 checks passed, zero failures.
+Automated playthrough and benchmark: 99 checks passed, zero failures.
+The existing station UI was exercised, including an early archive clue and CCTV observation, all eight clues, all three deductions, and report revision from 83/100 to 100/100.
+
+Screenshot capture run
+PASS Captured 01-initial-objective
+PASS Captured 02-surveillance-objective
+PASS Captured 03-interview-objective
+PASS Captured 04-report-objective
+
+Playthrough and benchmark output
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+OpenGL API 3.3.0 - Build 27.20.100.8729 - Compatibility - Using Device: Intel - Intel(R) UHD Graphics 620
+
+PASS Folder, drawer and receiver retain their moving meshes and all three CRTs are bound
+PASS A new case points to the original briefing
+PASS archive opens with the world interaction ray (got 'archive')
+PASS Station card is present
+PASS archive panel fits the viewport [P: (36.0, 19.0), S: (888.0, 502.0)]
+PASS Archive evidence can be filed before opening the desk folder
+PASS cctv opens with the world interaction ray (got 'cctv')
+PASS Station card is present
+PASS cctv panel fits the viewport [P: (25.0, 19.0), S: (910.0, 502.0)]
+PASS A CCTV clue can be filed before the briefing and updates the HUD count
+PASS Early leads leave the unopened briefing as the current objective
+PASS telephone opens with the world interaction ray (got 'telephone')
+PASS The world receiver is held during the subtitle interview
+PASS Confrontation remains locked with only one CCTV clue
+PASS Vale's initial account is available early and leaves evidence unchanged
+PASS main_desk opens with the world interaction ray (got 'main_desk')
+PASS Station card is present
+PASS main_desk panel fits the viewport [P: (36.0, 19.0), S: (888.0, 502.0)]
+PASS Opening the folder moves the objective to records
+PASS Station keyboard focus lands on the loose print
+PASS Opening the case raises the original folder cover
+PASS Inspect photograph before filing
+PASS Photo observation precedes filing
+PASS Station card is present
+PASS Lifted photograph panel fits the viewport [P: (36.0, 19.0), S: (888.0, 502.0)]
+PASS archive opens with the world interaction ray (got 'archive')
+PASS Station card is present
+PASS archive panel fits the viewport [P: (36.0, 19.0), S: (888.0, 502.0)]
+PASS Revisiting the archive keeps guidance on the missing repair request
+PASS Archive comparison keeps both original records visible
+PASS Records drawer slides out of the cabinet
+PASS Archive and desk share evidence progress
+PASS Filing the last document advances to surveillance
+PASS cctv opens with the world interaction ray (got 'cctv')
+PASS Station card is present
+PASS cctv panel fits the viewport [P: (25.0, 19.0), S: (910.0, 502.0)]
+PASS Aiming at the left monitor selects its feed
+PASS Display event changes frame, timecode, and position
+PASS Viewing an excerpt leaves it unfiled
+PASS Scrubbing into a gap clears the frame and bookmark
+PASS Returning to the early CCTV clue preserves its filed state
+PASS Partial surveillance keeps the current objective
+PASS Filing the last CCTV observation points to Vale
+PASS Playback advances the case clock without filing clues
+PASS telephone opens with the world interaction ray (got 'telephone')
+PASS The world receiver is held during the subtitle interview
+PASS Surveillance bookmarks unlock the follow-up
+PASS Explicit testimony confirmation is required
+PASS Asking Vale leaves the interview objective active until filing
+PASS The receiver lifts and a connected call carries line noise
+PASS Filing the admission points to the evidence wall
+PASS Filing the last clue awards no deductions
+PASS Replayed admission stays filed
+PASS evidence_board opens with the world interaction ray (got 'evidence_board')
+PASS Station card is present
+PASS evidence_board panel fits the viewport [P: (25.0, 19.0), S: (910.0, 502.0)]
+PASS Leaving the telephone stops line noise
+PASS Pinned material can be selected directly with the mouse
+PASS Wrong connection provides feedback and keeps the board usable
+PASS Partial deductions leave the evidence wall objective active
+PASS Three authored deductions confirmed
+PASS Established thread retains its submitted clue IDs
+PASS All three deductions advance to the final report
+PASS main_desk opens with the world interaction ray (got 'main_desk')
+PASS Station card is present
+PASS main_desk panel fits the viewport [P: (36.0, 19.0), S: (888.0, 502.0)]
+PASS Reopening the case folder leaves the report objective active
+PASS Report rejects duplicate sequence entries
+PASS Incorrect suspect receives actionable result
+PASS A returned report points to revision
+PASS Revised report solves the case
+PASS A solved report completes the investigation objective
+PASS Station card is present
+PASS Final report panel fits the viewport [P: (36.0, 19.0), S: (888.0, 502.0)]
+PASS main_desk opens with the world interaction ray (got 'main_desk')
+PASS Station card is present
+PASS main_desk panel fits the viewport [P: (36.0, 19.0), S: (888.0, 502.0)]
+PASS Desk can reopen latest result
+PASS archive opens with the world interaction ray (got 'archive')
+PASS Station card is present
+PASS archive panel fits the viewport [P: (36.0, 19.0), S: (888.0, 502.0)]
+PASS Case remains reviewable after submission
+PASS Exit button restores movement
+PASS Returning to the archive after submission keeps the case complete
+PASS main_desk opens with the world interaction ray (got 'main_desk')
+PASS Station card is present
+PASS main_desk panel fits the viewport [P: (36.0, 19.0), S: (888.0, 502.0)]
+PASS archive opens with the world interaction ray (got 'archive')
+PASS Station card is present
+PASS archive panel fits the viewport [P: (36.0, 19.0), S: (888.0, 502.0)]
+PASS cctv opens with the world interaction ray (got 'cctv')
+PASS Station card is present
+PASS cctv panel fits the viewport [P: (25.0, 19.0), S: (910.0, 502.0)]
+PASS telephone opens with the world interaction ray (got 'telephone')
+PASS The world receiver is held during the subtitle interview
+PASS evidence_board opens with the world interaction ray (got 'evidence_board')
+PASS Station card is present
+PASS evidence_board panel fits the viewport [P: (25.0, 19.0), S: (910.0, 502.0)]
+PERF viewport=(960.0, 540.0) adapter=Intel(R) UHD Graphics 620 seconds=60.02 frames=3600 average_fps=59.98 min_one_second_fps=59.74 p95_ms=17.15 p99_ms=17.40 late_frames=0 worst_ms=20.09
+PASS 960 x 540 sustained 30 FPS
+CASE UI failures=0

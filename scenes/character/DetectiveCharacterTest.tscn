@@ -1,0 +1,207 @@
+[gd_scene load_steps=20 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/character/DetectiveCharacter.tscn" id="1"]
+[ext_resource type="Script" path="res://scripts/character/detective_character_test.gd" id="2"]
+[ext_resource type="Texture2D" path="res://assets/textures/herringbone_parquet_diff_1k.jpg" id="3"]
+[ext_resource type="Texture2D" path="res://assets/textures/broken_display/client_latch.png" id="4"]
+
+[sub_resource type="Environment" id="RoomLight"]
+background_mode = 1
+background_color = Color(0.095, 0.12, 0.15, 1)
+ambient_light_source = 3
+ambient_light_color = Color(0.78, 0.81, 0.88, 1)
+ambient_light_energy = 0.72
+
+[sub_resource type="StandardMaterial3D" id="Parquet"]
+albedo_color = Color(0.57, 0.52, 0.46, 1)
+albedo_texture = ExtResource("3")
+roughness = 0.94
+uv1_scale = Vector3(5.0, 5.0, 5.0)
+
+[sub_resource type="StandardMaterial3D" id="Paint"]
+albedo_color = Color(0.07, 0.13, 0.14, 1)
+roughness = 0.94
+
+[sub_resource type="StandardMaterial3D" id="Walnut"]
+albedo_color = Color(0.23, 0.13, 0.087, 1)
+roughness = 0.8
+
+[sub_resource type="StandardMaterial3D" id="Paper"]
+albedo_color = Color(0.71, 0.57, 0.34, 1)
+roughness = 1.0
+
+[sub_resource type="StandardMaterial3D" id="Photo"]
+albedo_texture = ExtResource("4")
+roughness = 0.91
+
+[sub_resource type="BoxMesh" id="FloorMesh"]
+material = SubResource("Parquet")
+size = Vector3(12, 0.2, 13)
+
+[sub_resource type="BoxShape3D" id="FloorShape"]
+size = Vector3(12, 0.2, 13)
+
+[sub_resource type="BoxMesh" id="BackWallMesh"]
+material = SubResource("Paint")
+size = Vector3(12, 3.3, 0.24)
+
+[sub_resource type="BoxShape3D" id="BackWallShape"]
+size = Vector3(12, 3.3, 0.24)
+
+[sub_resource type="BoxMesh" id="SideWallMesh"]
+material = SubResource("Paint")
+size = Vector3(0.24, 3.3, 13)
+
+[sub_resource type="BoxShape3D" id="SideWallShape"]
+size = Vector3(0.24, 3.3, 13)
+
+[sub_resource type="BoxMesh" id="BenchTop"]
+material = SubResource("Walnut")
+size = Vector3(2.1, 0.075, 0.8)
+
+[sub_resource type="BoxMesh" id="BenchLeg"]
+material = SubResource("Walnut")
+size = Vector3(0.15, 0.82, 0.69)
+
+[sub_resource type="BoxShape3D" id="BenchShape"]
+size = Vector3(2.1, 0.89, 0.8)
+
+[sub_resource type="BoxMesh" id="EvidenceSleeve"]
+material = SubResource("Paper")
+size = Vector3(0.29, 0.022, 0.19)
+
+[sub_resource type="PlaneMesh" id="PhotoPrint"]
+material = SubResource("Photo")
+size = Vector2(0.28, 0.22)
+
+[node name="DetectiveCharacterTest" type="Node3D"]
+script = ExtResource("2")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("RoomLight")
+
+[node name="Key" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-0.83, -0.43, 0)
+light_color = Color(1, 0.85, 0.71, 1)
+light_energy = 0.95
+shadow_enabled = true
+
+[node name="Fill" type="OmniLight3D" parent="."]
+position = Vector3(1.9, 2.75, -1.9)
+light_color = Color(0.62, 0.79, 1, 1)
+light_energy = 0.38
+omni_range = 8.5
+
+[node name="Floor" type="StaticBody3D" parent="."]
+position = Vector3(0, -0.1, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="Floor"]
+mesh = SubResource("FloorMesh")
+
+[node name="Collider" type="CollisionShape3D" parent="Floor"]
+shape = SubResource("FloorShape")
+
+[node name="BackWall" type="StaticBody3D" parent="."]
+position = Vector3(0, 1.65, -6.38)
+
+[node name="Mesh" type="MeshInstance3D" parent="BackWall"]
+mesh = SubResource("BackWallMesh")
+
+[node name="Collider" type="CollisionShape3D" parent="BackWall"]
+shape = SubResource("BackWallShape")
+
+[node name="RearWall" type="StaticBody3D" parent="."]
+position = Vector3(0, 1.65, 6.38)
+
+[node name="Mesh" type="MeshInstance3D" parent="RearWall"]
+mesh = SubResource("BackWallMesh")
+
+[node name="Collider" type="CollisionShape3D" parent="RearWall"]
+shape = SubResource("BackWallShape")
+
+[node name="WestWall" type="StaticBody3D" parent="."]
+position = Vector3(-5.88, 1.65, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="WestWall"]
+mesh = SubResource("SideWallMesh")
+
+[node name="Collider" type="CollisionShape3D" parent="WestWall"]
+shape = SubResource("SideWallShape")
+
+[node name="EastWall" type="StaticBody3D" parent="."]
+position = Vector3(5.88, 1.65, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="EastWall"]
+mesh = SubResource("SideWallMesh")
+
+[node name="Collider" type="CollisionShape3D" parent="EastWall"]
+shape = SubResource("SideWallShape")
+
+[node name="Workbench" type="StaticBody3D" parent="."]
+position = Vector3(0, 0, -1.6)
+
+[node name="Top" type="MeshInstance3D" parent="Workbench"]
+position = Vector3(0, 0.84, 0)
+mesh = SubResource("BenchTop")
+
+[node name="WestSupport" type="MeshInstance3D" parent="Workbench"]
+position = Vector3(-0.84, 0.41, 0)
+mesh = SubResource("BenchLeg")
+
+[node name="EastSupport" type="MeshInstance3D" parent="Workbench"]
+position = Vector3(0.84, 0.41, 0)
+mesh = SubResource("BenchLeg")
+
+[node name="Collider" type="CollisionShape3D" parent="Workbench"]
+position = Vector3(0, 0.445, 0)
+shape = SubResource("BenchShape")
+
+[node name="Exhibit" type="MeshInstance3D" parent="Workbench"]
+position = Vector3(-0.52, 0.882, 0.29)
+rotation = Vector3(0, 0.11, 0)
+mesh = SubResource("PhotoPrint")
+
+[node name="Envelope" type="MeshInstance3D" parent="Workbench"]
+position = Vector3(0.52, 0.892, 0.29)
+rotation = Vector3(0, -0.18, 0)
+mesh = SubResource("EvidenceSleeve")
+
+[node name="DetectiveCharacter" parent="." instance=ExtResource("1")]
+position = Vector3(0, 0.02, 2.2)
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="Controls" type="Label" parent="HUD"]
+offset_left = 21.0
+offset_top = 18.0
+theme_override_colors/font_color = Color(0.94, 0.86, 0.72, 1)
+theme_override_colors/font_outline_color = Color(0.085, 0.065, 0.05, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 15
+text = "WASD  Move     Shift  Run     Mouse  Orbit     Esc  Pause"
+mouse_filter = 2
+
+[node name="Prompt" type="Label" parent="HUD"]
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -45.0
+offset_bottom = -18.0
+theme_override_colors/font_color = Color(0.94, 0.86, 0.72, 1)
+theme_override_colors/font_outline_color = Color(0.085, 0.065, 0.05, 1)
+theme_override_constants/outline_size = 6
+horizontal_alignment = 1
+mouse_filter = 2
+
+[node name="Pause" type="Label" parent="HUD"]
+visible = false
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+theme_override_colors/font_color = Color(0.94, 0.86, 0.72, 1)
+theme_override_colors/font_outline_color = Color(0.085, 0.065, 0.05, 1)
+theme_override_constants/outline_size = 10
+theme_override_font_sizes/font_size = 26
+text = "Paused  ·  Esc to resume"
+horizontal_alignment = 1
+mouse_filter = 2

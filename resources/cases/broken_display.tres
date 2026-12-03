@@ -1,0 +1,142 @@
+[gd_resource type="Resource" script_class="InvestigationCase" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/casework/investigation_case.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+case_number = "CASE 001"
+title = "The Broken Display"
+briefing = "A prototype marked BD-17 has vanished from a private workshop. Its caretaker reported an outside thief and a broken display bracket. The client wants the prototype located and the order of events established. The file, security exports and the caretaker are available from your office."
+clock_start = 1250
+clock_duration = 23
+evidence = {
+"incident_report": {
+"name": "Incident report", "station": "archive", "location": "Archive cabinet / security file", "source": "document", "time": 20,
+"description": "Filed by caretaker Rowan Vale at 21:10. Vale reports that an unknown intruder forced the display latch and removed prototype BD-17 after closing. The report cites a bent display bracket as evidence of entry.",
+"significance": "This is Vale's account. It establishes the time and means of the alleged theft for comparison with independent observations."
+},
+"repair_request": {
+"name": "Repair request BD-17", "station": "archive", "location": "Archive cabinet / maintenance file", "source": "document", "time": -5,
+"description": "20:45, same evening. Rowan Vale requests a quiet calibration adjustment to BD-17. The supervisor marks it DEFERRED until the morning. The handover note lists the W-3 trolley with white chevrons and the repair bench as the equipment to use once approved.",
+"significance": "The request identifies the object, the planned equipment and the caretaker's reason to consider moving it. Approval had been deferred."
+},
+"latch_photo": {
+"name": "Intact latch photograph", "station": "main_desk", "location": "Main desk / client enclosure", "source": "document",
+"frame": "res://assets/textures/broken_display/client_latch.png",
+"description": "The client photographed the cabinet after the report. Both latch halves are straight and seated. A continuous stripe of inspection paint crosses the latch and its fixings. The bent display bracket is a separate fitting inside the cabinet.",
+"significance": "The absence of damage at the reported entry point is independent of the damage to the internal bracket."
+},
+"display_access": {
+"name": "Keyed cabinet access", "station": "cctv", "location": "CCTV / Cam 01 / Display area", "source": "bookmark", "time": 2,
+"description": "At 20:52 Vale opens the occupied display with a key. The latch stays seated and the bracket is still straight.",
+"significance": "The person on camera had key access, and the prototype was still inside at this point."
+},
+"corridor_trolley": {
+"name": "White-chevron trolley", "station": "cctv", "location": "CCTV / Cam 02 / Service corridor", "source": "bookmark", "time": 5,
+"description": "At 20:55 Vale pushes trolley W-3 toward the repair bay. The load's BD-17 tag and the trolley's white chevrons are visible.",
+"significance": "The marked load can be matched across the corridor and repair-bay recordings."
+},
+"repair_bench": {
+"name": "Prototype on repair bench", "station": "cctv", "location": "CCTV / Cam 03 / Repair bay", "source": "bookmark", "time": 7,
+"description": "At 20:57 Vale unloads BD-17 from the same white-chevron trolley and sets it on the repair bench.",
+"significance": "The recording places the prototype inside the workshop thirteen minutes before the claimed theft."
+},
+"display_damage": {
+"name": "Damage to empty display", "station": "cctv", "location": "CCTV / Cam 01 / Display area", "source": "bookmark", "time": 14,
+"description": "At 21:04 Vale levers the internal bracket in the already-empty display. The cabinet door is open and the external latch is clear of the tool.",
+"significance": "The damage occurs after the move. The footage shows what Vale did, while the motive requires corroboration."
+},
+"witness_admission": {
+"name": "Vale's follow-up admission", "station": "telephone", "location": "Telephone / recorded follow-up", "source": "testimony",
+"description": "Vale admits moving BD-17 to the repair bench without approval, bending the empty bracket and filing the break-in story to conceal the move.",
+"significance": "The admission supplies intent and explains why the damage and the written account diverge from the recordings."
+}
+}
+feeds = {
+"display": {
+"name": "CAM 01", "location": "Display area",
+"coverage": "Usable export 20:50-20:54 and 21:02-21:06.",
+"events": [
+{"start": 0, "end": 2, "title": "Cabinet closed", "description": "BD-17 is inside the cabinet. The corridor outside this camera's field of view is unavailable.", "frame": "res://assets/textures/broken_display/display_closed.svg"},
+{"start": 2, "end": 3, "title": "Key at the latch", "description": "Vale turns a key in the latch and opens the occupied cabinet. The inner bracket remains straight.", "frame": "res://assets/textures/broken_display/display_key.svg", "evidence": "display_access"},
+{"start": 3, "end": 5, "title": "Display aisle clear", "description": "The door has been left ajar. The cabinet recess is obscured by the door from this angle.", "frame": "res://assets/textures/broken_display/display_ajar.svg"},
+{"start": 12, "end": 14, "title": "Empty display", "description": "The view into the cabinet is clear. The display is empty and its bracket is still straight.", "frame": "res://assets/textures/broken_display/display_empty.svg"},
+{"start": 14, "end": 15, "title": "Tool inside the cabinet", "description": "Vale levers the internal bracket. The fixture bends inside the already-empty display.", "frame": "res://assets/textures/broken_display/display_damage.svg", "evidence": "display_damage"},
+{"start": 15, "end": 17, "title": "After the damage", "description": "The aisle is empty. The interior bracket remains bent.", "frame": "res://assets/textures/broken_display/display_after.svg"}
+]},
+"corridor": {
+"name": "CAM 02", "location": "Service corridor",
+"coverage": "Usable export 20:53-20:57.",
+"events": [
+{"start": 3, "end": 5, "title": "Corridor clear", "description": "The view faces the marked repair-bay door. Nobody passes during this excerpt.", "frame": "res://assets/textures/broken_display/corridor_clear.svg"},
+{"start": 5, "end": 6, "title": "Marked trolley passes", "description": "Vale pushes white-chevron trolley W-3 toward the bay. The object on it carries the BD-17 tag.", "frame": "res://assets/textures/broken_display/corridor_move.svg", "evidence": "corridor_trolley"},
+{"start": 6, "end": 8, "title": "Repair door ajar", "description": "The rear door remains ajar after the trolley passes. The corridor is clear again.", "frame": "res://assets/textures/broken_display/corridor_after.svg"}
+]},
+"repair": {
+"name": "CAM 03", "location": "Repair bay",
+"coverage": "Usable export 20:55-21:01.",
+"events": [
+{"start": 5, "end": 7, "title": "Bench clear", "description": "The bench is clear. A vise and a loose wrench are visible along the back edge.", "frame": "res://assets/textures/broken_display/repair_clear.svg"},
+{"start": 7, "end": 8, "title": "Prototype on the bench", "description": "Vale sets the tagged BD-17 unit on the bench next to trolley W-3.", "frame": "res://assets/textures/broken_display/repair_place.svg", "evidence": "repair_bench"},
+{"start": 8, "end": 12, "title": "Prototype remains", "description": "Vale has left the shot. The same unit remains on the bench for the rest of the export.", "frame": "res://assets/textures/broken_display/repair_after.svg"}
+]}
+}
+witness = {
+"name": "Rowan Vale", "role": "Workshop caretaker",
+"intro": "The caretaker answers on the workshop line. Choose a question to interview Vale. You can call back whenever you find something new.",
+"questions": {
+"initial_account": {"prompt": "What did you report at 21:10?", "requires": [], "response": "I found the display empty. From the bracket I figured somebody forced the latch and got out before I filed the report. I didn't see anyone leave."},
+"ask_request": {"prompt": "Ask about the deferred repair request", "requires": ["repair_request"], "hint": "Read and file the repair request in the archive.", "response": "I wanted to adjust BD-17. The supervisor told me to wait until morning. I had a cabinet key for routine maintenance."},
+"ask_transfer": {"prompt": "Ask about the trolley and the bench", "requires": ["corridor_trolley", "repair_bench"], "hint": "Bookmark the corridor trolley and the repair-bay placement.", "response": "That's W-3, and yes, that's me at the bench. I can account for how it got there. The broken bracket is a separate thing."},
+"confront": {"prompt": "Confront Vale with the transfer and later damage", "requires": ["corridor_trolley", "repair_bench", "display_damage"], "hint": "Bookmark the transfer in the corridor and repair bay, then find when the empty display was damaged.", "response": "All right. I moved BD-17 to the bench for the adjustment even though permission was deferred. Later I bent the empty bracket with a tool and wrote the forced-latch story. I thought it would hide the move. The unit is still in the repair bay.", "evidence": "witness_admission"}
+}
+}
+relations = {
+"contradicts": "Contradicts a claim",
+"sequence": "Establishes an event sequence",
+"corroborates": "Corroborates a statement"
+}
+deductions = {
+"forced_entry_unsupported": {
+"name": "Forced entry account undermined", "relation": "contradicts",
+"recipes": [["incident_report", "latch_photo", "display_access"]],
+"reason": "The report names the latch as the point of force. The photo shows intact fixings, and the earlier recording shows Vale use a key. The bent inner bracket does not support the reported point of entry.",
+"hint": "Compare the written claim about entry with both the latch's condition and the footage showing how the door opened."
+},
+"relocation_confirmed": {
+"name": "Prototype relocated before the report", "relation": "sequence",
+"recipes": [["corridor_trolley", "repair_bench"], ["display_access", "corridor_trolley", "repair_bench"]],
+"reason": "The white-chevron trolley and BD-17 tag match across the 20:55 corridor and 20:57 bench recordings. That places the unit at the repair bench before the 21:10 claim.",
+"hint": "Match the identifying marks across the route and its destination."
+},
+"staging_confirmed": {
+"name": "Damage and report were staged", "relation": "corroborates",
+"recipes": [["display_damage", "witness_admission"], ["display_damage", "witness_admission", "incident_report"]],
+"reason": "The bracket was bent with the cabinet already empty. The footage corroborates Vale's admission that the damage and report were intended to conceal the unauthorized move.",
+"hint": "Pair the observed damage with testimony that explains why it happened."
+}
+}
+solution = {
+"summary": "Rowan Vale moved BD-17 to the workshop repair bench for a deferred adjustment. Vale later bent the empty cabinet's internal bracket and reported a forced-latch theft to hide the unauthorized move. The prototype remained in the repair bay.",
+"questions": {
+"outcome": {"label": "What happened to BD-17?", "correct": "relocated", "options": {"stolen": "An outsider took it from the workshop", "relocated": "It was moved to the workshop repair bench", "discarded": "It was discarded after breaking"}},
+"person": {"label": "Who was responsible?", "correct": "caretaker", "options": {"outsider": "An unidentified outside intruder", "supervisor": "The workshop supervisor", "caretaker": "Rowan Vale, the caretaker"}},
+"method": {"label": "How was the incident carried out?", "correct": "staged", "options": {"forced": "The latch was forced during a genuine break-in", "accident": "The bracket broke during an approved handover", "staged": "The empty bracket was bent to stage a theft"}}
+},
+"timeline_items": {
+"damage": {"label": "Empty display bracket was bent", "source": "display_damage"},
+"bench": {"label": "BD-17 was placed on the repair bench", "source": "repair_bench"},
+"access": {"label": "Vale opened the cabinet with a key", "source": "display_access"},
+"trolley": {"label": "Marked trolley passed the corridor", "source": "corridor_trolley"}
+},
+"timeline": ["access", "trolley", "bench", "damage"],
+"support": [
+{"question": "outcome", "label": "Trace the prototype to the bench", "sets": [["corridor_trolley", "repair_bench"]], "hint": "Cite the matching corridor and repair-bay footage."},
+{"question": "person", "label": "Connect Vale to the incident", "sets": [["witness_admission"], ["display_access", "repair_bench"]], "hint": "Cite the admission, or tie keyed access to the placement."},
+{"question": "method", "label": "Support the staging explanation", "sets": [["display_damage", "witness_admission"]], "hint": "Cite the empty-bracket damage alongside the admission."}
+]
+}
+scoring = {
+"evidence": 25, "deductions": 30, "timeline": 20, "person": 15, "support": 10,
+"outcome_answer": 2, "method_answer": 2, "support_each": 2
+}

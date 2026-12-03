@@ -1,0 +1,39 @@
+﻿Pass 10 character verification
+
+HY-3D task 1517414348984696832. One accepted submission. The API response returned no usage figures.
+Blender 5.2.4 LTS through MCP. Reopened source and evaluated Idle, Walk, Run, Inspect, and Pickup.
+One textured mesh, 29,998 triangles, 22 bones, zero unweighted vertices. Exported 2K texture and all five clips to GLB.
+CASE 001 rules: 92 checks passed, zero failures.
+
+Godot MCP scripted input and physical rendering checks
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+OpenGL API 3.3.0 - Build 27.20.100.8729 - Compatibility - Using Device: Intel - Intel(R) UHD Graphics 620
+PASS Capsule rests on the ground
+PASS All five Blender clips are available
+PASS AnimationTree drives the rig
+PASS Captured 02-third-person
+PASS W walks at the authored locomotion speed
+PASS The follow camera settles behind the character
+PASS Mouse motion orbits the follow camera
+PASS Shift and D reach the run blend
+PASS Captured 03-running
+PASS Spring arm retracts against the rear wall
+PASS Spring arm restores its length in clear space
+PASS E plays the photograph inspection
+PASS E plays the evidence pickup
+PASS The evidence sleeve follows the right hand
+PASS Captured 04-evidence-pickup
+PASS The pickup collects the scene's evidence sleeve
+PASS Esc pauses movement
+PASS Esc resumes movement and animation
+PASS Captured 01-detective-front
+PERF Intel(R) UHD Graphics 620 | (960.0, 540.0) | 60.11 FPS average, 17.89 ms worst frame
+PASS Character demo meets 30 FPS at 960 × 540
+DETECTIVE CHARACTER failures=0
+
+Blender viewport playback
+Idle reached frames 1 to 121 (117 distinct playback frames)
+Walk reached frames 1 to 36 (34 distinct playback frames)
+Run reached frames 1 to 22 (21 distinct playback frames)
+Inspect reached frames 1 to 79 (74 distinct playback frames)
+Pickup reached frames 1 to 64 (60 distinct playback frames)
