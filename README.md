@@ -11,7 +11,7 @@ Investigate four floors after hours. Find five anomalies, ride Lift 04 back to t
 ![Scala 3](https://img.shields.io/badge/Scala-3-584032?style=flat-square)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-B69862?style=flat-square&logoColor=black)
 
-![The telephone on the detective’s desk in the Detective Office](docs/readme/office.png)
+![The telephone on the detective’s desk in the Detective Office](docs/images/readme/office.png)
 
 **Detective Office · G** &nbsp; / &nbsp; The shift begins and ends here.
 
@@ -23,11 +23,11 @@ Read the briefing, learn the rooms, then look for the detail that changed. Switc
 
 | Yellow Halls · 01 | Maintenance · 02 |
 | --- | --- |
-| ![The corridors of Yellow Halls](docs/readme/halls.png) | ![The equipment room on the Maintenance floor](docs/readme/maintenance.png) |
+| ![The corridors of Yellow Halls](docs/images/readme/halls.png) | ![The equipment room on the Maintenance floor](docs/images/readme/maintenance.png) |
 | **Marrow Fen Station · Platform 0** | **Investigation · Wrong turn** |
-| ![Marrow Fen railway station](docs/readme/station.png) | ![First-person view of the wrong-turn anomaly in Yellow Halls](docs/readme/anomaly.png) |
+| ![Marrow Fen railway station](docs/images/readme/station.png) | ![First-person view of the wrong-turn anomaly in Yellow Halls](docs/images/readme/anomaly.png) |
 | **Lift 04 · Between floors** | **Shift results · Back at the desk** |
-| ![Inside the service lift](docs/readme/lift.png) | ![The filed shift report and final score](docs/readme/results.png) |
+| ![Inside the service lift](docs/images/readme/lift.png) | ![The filed shift report and final score](docs/images/readme/results.png) |
 
 The catalogue contains **27 anomalies**. Talk to staff, listen for the machinery in Maintenance and follow the train sounds across the platform. Spatial audio changes with your position. Switch between English and Simplified Chinese in Settings.
 
