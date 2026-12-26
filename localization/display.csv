@@ -1,0 +1,1098 @@
+keys,zh_CN,_context
+"
+After this close-up","
+离开当前特写后生效",scripts/detective_office.gd
+"
+Expected: ",  /  正确结论：,ui/investigation_report_view.gd
+"
+Sources  /  ","
+来源  /  ",UI and world
+"
+Your slot %d: %s",  /  你排在第 %d 位的是：%s,ui/investigation_report_view.gd
+    /    ASSIGNMENT,    /    委托书,ui/case_papers.gd
+   /    ,   /    ,UI and world
+  /  Active,  /  调查中,ui/passage_ledger.gd
+  /  Closed,  /  已结案,ui/passage_ledger.gd
+  /  Correct,  /  正确,ui/investigation_report_view.gd
+  /  Filed,  /  已归档,UI and world
+  /  Issued,  /  已发放,ui/office_casework.gd
+  /  Locked,  /  未解锁,ui/passage_ledger.gd
+  /  Observed,  /  已观察,UI and world
+  ·  Filed,  ·  已归档,UI and world
+  ·  Open,  ·  调查中,UI and world
+  ·  WORKSHOP LINE,  ·  工坊专线,ui/interview_view.gd
+ / Sources  /  , / 来源  /  ,UI and world
+ · Filed, · 已归档,UI and world
+ · Open, · 调查中,UI and world
+%d / %d clues filed    ·    %d / %d deductions established,已归档线索 %d / %d    ·    已成立推论 %d / %d,ui/passage_ledger.gd
+%d / %d deductions,推论 %d / %d,ui/passage_ledger.gd
+%d / %d records filed    ·    %d / %d deductions established,已归档记录 %d / %d    ·    已成立推论 %d / %d,ui/passage_ledger.gd
+%d / %d records filed   ·   %s,已归档记录 %d / %d  ·  %s,scripts/expedition/expedition_flow.gd
+%d / 3 observations   ·   %s,观察记录 %d / 3  ·  %s,scripts/expedition/expedition_flow.gd
+%d XP to %s,还需 %d 经验晋升为%s,ui/office_casework.gd
+%d cases filed,已归档 %d 起案件,ui/office_casework.gd
+%d of %d field copies filed · %d sleeved,现场资料已归档 %d / %d 份 · 已装套 %d 份,Preserve the three %d fields
+%d tied  ·  %d unresolved comparisons,已确认 %d 项关联  ·  %d 项待比对,ui/office_casework.gd
+%d. Choose an event,%d. 选择事件,ui/investigation_report_view.gd
+%d/%d clues   |   %d/%d deductions,线索 %d/%d   |   推论 %d/%d,ui/investigation_panel.gd
+%d/%d clues filed,已归档线索 %d/%d,ui/case_objective_hud.gd
+"%s
+LEVEL %d  /  %d XP","%s
+职级 %d  /  %d 经验",ui/passage_ledger.gd
+%s  ·  %d XP,%s  ·  %d 经验,ui/office_casework.gd
+0  /  OFFICE,G  /  办公室,UI and world
+01   /   SERVICE CORRIDOR,01  /  后勤走廊,scripts/expedition/field_dressing.gd
+01  /  YELLOW HALLS,01  /  黄厅,scripts/expedition/expedition_flow.gd
+"01:46     GOODS RELIEF         P. 2
+02:17     SPECIAL                  P. 0
+05:36     FIRST UP                  P. 1","01:46    加开货运    2 号站台
+02:17    特别班次    0 号站台
+05:36    首班上行    1 号站台",scripts/expedition/platform_zero.gd
+02  /  MAINTENANCE,02  /  维修区,scripts/expedition/expedition_flow.gd
+03 Nov · Key inventory,11 月 3 日 · 钥匙清册,ui/office_reader.gd
+04    /    S E R V I C E,04  /  勤务,UI and world
+04   /   OFFICE RETURN,04  /  返回办公室,scripts/expedition/platform_zero.gd
+04  /  LIFT,04  /  电梯,scripts/expedition/expedition_level.gd
+04  /  NO POWER,04  /  无电,scripts/expedition/expedition_level.gd
+04  /  POWER ON,04  /  已通电,scripts/expedition/expedition_level.gd
+04  /  RETURN,04  /  返程,scripts/expedition/expedition_level.gd
+08 Nov · Claim photographs,11 月 8 日 · 理赔照片,ui/office_reader.gd
+"1   UP LINE
+2   DOWN LINE","1  上行线
+2  下行线",scripts/expedition/platform_zero.gd
+12 Nov · Address confirmation,11 月 12 日 · 地址核实,ui/office_reader.gd
+1–3 Case cameras,1–3 选择案件摄像头,scripts/detective_office.gd
+"20:45, SAME EVENING. ROWAN VALE REQUESTS A QUIET CALIBRATION ADJUSTMENT TO BD-17. THE SUPERVISOR MARKS IT DEFERRED UNTIL THE MORNING. THE HANDOVER NOTE LISTS THE W-3 TROLLEY WITH WHITE CHEVRONS AND THE REPAIR BENCH AS THE EQUIPMENT TO USE ONCE APPROVED.",当晚 20:45，罗恩·韦尔申请在无人打扰时对 BD-17 进行校准。主管批注「暂缓」，要求等到早晨。交接单写明，获批后可使用带白色人字纹的 W-3 推车和维修台。,resources/cases/broken_display.tres
+"20:45, same evening. Rowan Vale requests a quiet calibration adjustment to BD-17. The supervisor marks it DEFERRED until the morning. The handover note lists the W-3 trolley with white chevrons and the repair bench as the equipment to use once approved.",当晚 20:45，罗恩·韦尔申请在无人打扰时对 BD-17 进行校准。主管批注「暂缓」，要求等到早晨。交接单写明，获批后可使用带白色人字纹的 W-3 推车和维修台。,resources/cases/broken_display.tres
+A / ←   Previous       D / →   Next       Esc   Put back,A / ←  上一页       D / →  下一页       Esc  放回,scripts/detective_office.gd
+"A DEPARTURE WAS STAMPED AT 02:17 IN THE STATION'S OWN BOOKS. THE RAILWAY HAS NO CORRESPONDING MOVEMENT. TAKE LIFT 04 TO PLATFORM 0 AND ESTABLISH WHICH RECORDS DESCRIBE A TRAIN, AND WHICH DESCRIBE ANOTHER KIND OF PASSAGE.",车站的账册给 02:17 的班次盖了出发章，铁路却没有相应的行车记录。乘 04 号电梯前往 0 号站台，辨明哪些记录说的是列车，哪些指向另一种通行方式。,resources/cases/last_departure.tres
+A GREEN CARD ON THE PLATFORM BENCH CARRIES A COUNTERFOIL AND A TRANSFER DOCKET IN TWO DIFFERENT INKS.,站台长凳上有张绿色卡片，存根和转运凭单用了两种不同的墨水。,resources/cases/last_departure.tres
+"A PROTOTYPE MARKED BD-17 HAS VANISHED FROM A PRIVATE WORKSHOP. ITS CARETAKER REPORTED AN OUTSIDE THIEF AND A BROKEN DISPLAY BRACKET. THE CLIENT WANTS THE PROTOTYPE LOCATED AND THE ORDER OF EVENTS ESTABLISHED. THE FILE, SECURITY EXPORTS AND THE CARETAKER ARE AVAILABLE FROM YOUR OFFICE.",一件编号为 BD-17 的原型从私人作坊的展柜里消失了。看管人声称有外人行窃，展柜托架也被弄弯。委托人要找回原型，并查明事件经过。你可以在办公室查阅档案和监控录像，也可以联系看管人。,resources/cases/broken_display.tres
+A RED DEPARTED STAMP IS SET OVER A HANDWRITTEN 02:17 SPECIAL. THE TRAIN-NUMBER COLUMN BESIDE IT IS BLANK.,手写的 02:17 特别班次上盖有红色「已出发」章，旁边的车次编号栏空着。,resources/cases/last_departure.tres
+"A departure was stamped at 02:17 in the station's own books. The railway has no corresponding movement. Take Lift 04 to Platform 0 and establish which records describe a train, and which describe another kind of passage.",车站的账册给 02:17 的班次盖了出发章，铁路却没有相应的行车记录。乘 04 号电梯前往 0 号站台，辨明哪些记录说的是列车，哪些指向另一种通行方式。,resources/cases/last_departure.tres
+A green card on the platform bench carries a counterfoil and a transfer docket in two different inks.,站台长凳上有张绿色卡片，存根和转运凭单用了两种不同的墨水。,resources/cases/last_departure.tres
+"A plate stamped 04 is bolted to a blind wall, with no shaft behind it.",一块刻着 04 的牌子用螺栓固定在一堵实墙上，墙后没有井道。,scripts/expedition/survey_records.gd
+"A prototype marked BD-17 has vanished from a private workshop. Its caretaker reported an outside thief and a broken display bracket. The client wants the prototype located and the order of events established. The file, security exports and the caretaker are available from your office.",一件编号为 BD-17 的原型从私人作坊的展柜里消失了。看管人声称有外人行窃，展柜托架也被弄弯。委托人要找回原型，并查明事件经过。你可以在办公室查阅档案和监控录像，也可以联系看管人。,resources/cases/broken_display.tres
+A red DEPARTED stamp is set over a handwritten 02:17 special. The train-number column beside it is blank.,手写的 02:17 特别班次上盖有红色「已出发」章，旁边的车次编号栏空着。,resources/cases/last_departure.tres
+A small key marked DISPATCH sits in the register’s spine.,登记簿的书脊里夹着一把小钥匙，上面标着 DISPATCH（调度）。,scripts/expedition/expedition_flow.gd
+"A workshop form carries a BD-17 impression on its reverse, beside a fresh lift inspection stamp.",一张工坊表格的背面留有 BD-17 的压痕，旁边盖着一枚新鲜的电梯检验章。,scripts/expedition/survey_records.gd
+A yellow corridor answers lift 04. Its floor is missing from the building plan.,04 号电梯能停靠一条泛黄的走廊。建筑平面图上却没有这一层。,scripts/expedition/destinations.gd
+AFTER THE DAMAGE,损坏之后,resources/cases/broken_display.tres
+ALL RIGHT. I MOVED BD-17 TO THE BENCH FOR THE ADJUSTMENT EVEN THOUGH PERMISSION WAS DEFERRED. LATER I BENT THE EMPTY BRACKET WITH A TOOL AND WROTE THE FORCED-LATCH STORY. I THOUGHT IT WOULD HIDE THE MOVE. THE UNIT IS STILL IN THE REPAIR BAY.,好吧。虽然批准暂缓了，我还是把 BD-17 搬到了维修台准备调校。后来我用工具弄弯了空柜里的托架，编了个撬闩行窃的说法。我以为这样就能掩盖搬移的事。原型还在维修工位。,resources/cases/broken_display.tres
+AN OUTSIDER TOOK IT FROM THE WORKSHOP,外人将它从工坊偷走,resources/cases/broken_display.tres
+AN UNIDENTIFIED OUTSIDE INTRUDER,身份不明的外来闯入者,resources/cases/broken_display.tres
+ARCHIVE,档案室,UI and world
+ARCHIVE  /  STAFF STORAGE,档案室  /  员工储藏区,scripts/office_architecture.gd
+ARCHIVE CABINET / MAINTENANCE FILE,档案柜 / 维修文件,resources/cases/broken_display.tres
+ARCHIVE CABINET / SECURITY FILE,档案柜 / 安保文件,resources/cases/broken_display.tres
+ASK ABOUT THE DEFERRED REPAIR REQUEST,询问被暂缓的维修申请,resources/cases/broken_display.tres
+ASK ABOUT THE TROLLEY AND THE BENCH,询问推车和维修台,resources/cases/broken_display.tres
+ASSIGNMENT,委托书,Release review
+AT 20:52 VALE OPENS THE OCCUPIED DISPLAY WITH A KEY. THE LATCH STAYS SEATED AND THE BRACKET IS STILL STRAIGHT.,20:52，韦尔用钥匙打开仍放有原型的展柜。柜闩未移位，托架也仍是直的。,resources/cases/broken_display.tres
+AT 20:55 VALE PUSHES TROLLEY W-3 TOWARD THE REPAIR BAY. THE LOAD'S BD-17 TAG AND THE TROLLEY'S WHITE CHEVRONS ARE VISIBLE.,20:55，韦尔将 W-3 推车推向维修工位。能看见货物上 BD-17 的标签和推车上的白色人字纹。,resources/cases/broken_display.tres
+AT 20:57 VALE UNLOADS BD-17 FROM THE SAME WHITE-CHEVRON TROLLEY AND SETS IT ON THE REPAIR BENCH.,20:57，韦尔从同一辆白色人字纹推车上卸下 BD-17，放到维修台上。,resources/cases/broken_display.tres
+AT 21:04 VALE LEVERS THE INTERNAL BRACKET IN THE ALREADY-EMPTY DISPLAY. THE CABINET DOOR IS OPEN AND THE EXTERNAL LATCH IS CLEAR OF THE TOOL.,21:04，韦尔撬动已经空了的展柜内的托架。柜门开着，工具没有碰到外侧的柜闩。,resources/cases/broken_display.tres
+Active casework,正在调查的案件,ui/office_casework.gd
+Actual sequence,实际顺序,ui/investigation_report_view.gd
+Admission filed,供认已归档,ui/interview_view.gd
+After the damage,损坏之后,resources/cases/broken_display.tres
+All evidence filed.,全部证据已归档。,ui/investigation_report_view.gd
+All right.,好吧。,CASE 001 interview confront / timed subtitle
+All right. I moved BD-17 to the bench for the adjustment even though permission was deferred. Later I bent the empty bracket with a tool and wrote the forced-latch story. I thought it would hide the move. The unit is still in the repair bay.,好吧。虽然批准暂缓了，我还是把 BD-17 搬到了维修台准备调校。后来我用工具弄弯了空柜里的托架，编了个撬闩行窃的说法。我以为这样就能掩盖搬移的事。原型还在维修工位。,resources/cases/broken_display.tres
+All three deductions are supported. File the findings and their cited records.,全部三项推论都有佐证。请归档结论及所引用的记录。,ui/passage_ledger.gd
+Ambience,环境音,Slider
+An outsider took it from the workshop,外人将它从工坊偷走,resources/cases/broken_display.tres
+An unidentified outside intruder,身份不明的外来闯入者,resources/cases/broken_display.tres
+Answer all three questions and use each event once to enable submission.,回答全部三个问题，并将每个事件各排一次，方可提交。,ui/investigation_report_view.gd
+Archive attendant,档案管理员,Release report and navigation
+Archive cabinet / maintenance file,档案柜 / 维修文件,resources/cases/broken_display.tres
+Archive cabinet / security file,档案柜 / 安保文件,resources/cases/broken_display.tres
+Arthur Bell · Archive attendant,阿瑟·贝尔 · 档案管理员,scripts/detective_office.gd
+Ask about the deferred repair request,询问被暂缓的维修申请,resources/cases/broken_display.tres
+Ask about the trolley and the bench,询问推车和维修台,resources/cases/broken_display.tres
+Assignment,委托内容,UI and world
+At 20:52 Vale opens the occupied display with a key. The latch stays seated and the bracket is still straight.,20:52，韦尔用钥匙打开仍放有原型的展柜。柜闩未移位，托架也仍是直的。,resources/cases/broken_display.tres
+At 20:55 Vale pushes trolley W-3 toward the repair bay. The load's BD-17 tag and the trolley's white chevrons are visible.,20:55，韦尔将 W-3 推车推向维修工位。能看见货物上 BD-17 的标签和推车上的白色人字纹。,resources/cases/broken_display.tres
+At 20:57 Vale unloads BD-17 from the same white-chevron trolley and sets it on the repair bench.,20:57，韦尔从同一辆白色人字纹推车上卸下 BD-17，放到维修台上。,resources/cases/broken_display.tres
+At 21:04 Vale levers the internal bracket in the already-empty display. The cabinet door is open and the external latch is clear of the tool.,21:04，韦尔撬动已经空了的展柜内的托架。柜门开着，工具没有碰到外侧的柜闩。,resources/cases/broken_display.tres
+"At Marrow Fen, the station stamped a departure at 02:17 while the signal register recorded the line blocked. The transfer ledger records a valise.",马罗芬站为 02:17 的班次盖了出发章，信号登记簿却记载线路封锁。转运账簿登记了一只手提箱。,ui/office_casework.gd
+At the archive counter,档案柜台,scripts/detective_office.gd
+Available,可前往,UI and world
+B R A K E   /   T H I R D,制动室  /  三等车厢,UI and world
+BD-17 IS INSIDE THE CABINET. THE CORRIDOR OUTSIDE THIS CAMERA'S FIELD OF VIEW IS UNAVAILABLE.,BD-17 还在柜内。走廊在这台摄像头的视野之外。,resources/cases/broken_display.tres
+BD-17 WAS PLACED ON THE REPAIR BENCH,BD-17 被放到维修台上,resources/cases/broken_display.tres
+"BD-17 identifies the same workshop prototype on the repair request and the carbon found in Yellow Halls. Who copied the paperwork, and how did it reach the landing?",维修申请单和黄厅里找到的复写件，都以 BD-17 指代工坊的同一件原型。是谁复写了资料？它又是怎么到达停靠层的？,scripts/casework/passage_file.gd
+BD-17 is inside the cabinet. The corridor outside this camera's field of view is unavailable.,BD-17 还在柜内。走廊在这台摄像头的视野之外。,resources/cases/broken_display.tres
+BD-17 is the workshop prototype in the office file. The stamp puts a familiar record inside the lift survey.,BD-17 是办公室档案中那件工坊原型的编号。检验章把这份眼熟的记录和电梯勘察联系了起来。,scripts/expedition/survey_records.gd
+BD-17 was placed on the repair bench,BD-17 被放到维修台上,resources/cases/broken_display.tres
+BENCH CLEAR,空维修台,resources/cases/broken_display.tres
+BOOKING OFFICE,售票处,scripts/expedition/platform_zero.gd
+"BOOKING OFFICE
+CLOSING NOTICE","售票处
+闭门告示",scripts/expedition/field_dressing.gd
+BOOKMARK THE CORRIDOR TROLLEY AND THE REPAIR-BAY PLACEMENT.,标记录到走廊推车和原型放上维修台的片段。,resources/cases/broken_display.tres
+"BOOKMARK THE TRANSFER IN THE CORRIDOR AND REPAIR BAY, THEN FIND WHEN THE EMPTY DISPLAY WAS DAMAGED.",标记走廊和维修工位的搬移画面，再找出空展柜受损的时刻。,resources/cases/broken_display.tres
+Back to notes,返回笔记,ui/passage_ledger.gd
+Back to records,返回记录,ui/passage_ledger.gd
+Bell: A station label in the building files. I’ve left the railway prints beside your field copies.,贝尔：建筑档案里竟然有张车站标签。我把铁路照片放在你的现场资料旁边了。,scripts/detective_office.gd
+"Bell: I leave the reading lamp on late. Leave original photographs in their envelopes, if you would.",贝尔：阅览灯我常常开到很晚。劳驾，照片原件请留在信封里。,scripts/detective_office.gd
+Bell: Marrow Fen was never on the building’s directory. I’ve set aside an envelope for whatever prints come back.,贝尔：楼宇名录上从来没有马罗芬。我已经腾出一个信封，等你带照片回来。,scripts/detective_office.gd
+Bell: The Atlas brackets are solid. Bring back a survey note if the lift gives you anywhere to put it.,贝尔：图册的支架很牢。要是电梯又带你去什么地方，记得捎张勘察笔记回来。,scripts/detective_office.gd
+Bell: The accepted workshop report has its own folder. I put the latch photograph with it so the next reader can see what you saw.,贝尔：工坊的结案报告单独装了一个文件夹。门闩照片也在里面，下一个人翻档案时，就能看到你当时看到的东西。,scripts/detective_office.gd
+Bell: The return bell sounds the same from every stop. That’s the part I can’t get used to.,贝尔：每层的返程铃声都一样。我怎么也习惯不了这一点。,scripts/detective_office.gd
+Bench clear,空维修台,resources/cases/broken_display.tres
+Booking office closing notice,售票处闭门告示,scripts/casework/field_collection.gd
+Bookmark,标记,UI and world
+Bookmark the corridor trolley and the repair-bay placement.,标记录到走廊推车和原型放上维修台的片段。,resources/cases/broken_display.tres
+"Bookmark the transfer in the corridor and repair bay, then find when the empty display was damaged.",标记走廊和维修工位的搬移画面，再找出空展柜受损的时刻。,resources/cases/broken_display.tres
+Both landings surveyed,已勘察两个停靠层,scripts/casework/detective_profile.gd
+Briefing,案件简报,UI and world
+Bring the cup back to the coffee table.,请把杯子拿回茶几。,UI and world
+CABINET CLOSED,展柜关闭,resources/cases/broken_display.tres
+"CAM %02d  %s
+%s","摄像头 %02d  %s
+%s",scripts/office_live_monitors.gd
+CAM 01,摄像头 01,resources/cases/broken_display.tres
+CAM 02,摄像头 02,resources/cases/broken_display.tres
+CAM 03,摄像头 03,resources/cases/broken_display.tres
+CAR 04     /     FLOOR G,04 号轿厢  /  G 层,scripts/expedition/expedition_flow.gd
+CASE,案件,UI and world
+CASE %03d,案件 %03d,scripts/office_progress.gd
+CASE 001,案件 001,scripts/office_progress.gd
+CASE 001 solved,案件 001 已结案,Release review
+CASE 002,案件 002,scripts/expedition/destinations.gd
+CASE 002 solved,案件 002 已结案,Release review
+CASE 002 · Compare findings and file the report at the desk,案件 002 · 到办公桌比对发现并归档报告,scripts/expedition/expedition_flow.gd
+CASE 002 · File your field notes at the desk,案件 002 · 到办公桌归档现场笔记,scripts/expedition/expedition_flow.gd
+CASE 002 · Read the lift survey in the case ledger,案件 002 · 在案件登记簿里查阅电梯勘察记录,scripts/expedition/expedition_flow.gd
+CASE 002 · Return to Yellow Halls for the remaining observations,案件 002 · 返回黄厅，补齐剩余观察记录,scripts/expedition/expedition_flow.gd
+CASE 002 · Take lift 04 to Maintenance,案件 002 · 搭乘 04 号电梯前往维修区,scripts/expedition/expedition_flow.gd
+CASE 003,案件 003,scripts/expedition/destinations.gd
+CASE 003 complete · Report archived,案件 003 已结案 · 报告已归档,scripts/expedition/expedition_flow.gd
+CASE 003 filed · The Passage File is open at the Atlas.,案件 003 已归档 · 可在通道图册查看通道档案。,UI and world
+CASE 003 solved,案件 003 已结案,Release review
+CASE 003 · Compare the station records in the case ledger,案件 003 · 在案件登记簿里比对车站记录,scripts/expedition/expedition_flow.gd
+CASE 003 · Platform 0 is now listed in Lift 04,案件 003 · 04 号电梯现可前往 0 号站台,scripts/expedition/expedition_flow.gd
+CASE ILLUSTRATIONS,案件图示,Release report and navigation
+CASE RECORDS,案件记录,ui/office_casework.gd
+"CASEWORK
+> FILES READY","案件终端
+> 档案就绪",scripts/cozy_office_finishes.gd
+"CASEWORK · Version 1.0.0
+Built with Godot. Selected environment assets from Poly Haven and Kenney. See the included asset credits for licence details.","《侦探档案》· 版本 1.0.0
+使用 Godot 制作。部分场景素材来自 Poly Haven 与 Kenney。授权详情见随附的素材鸣谢。",UI and world
+CCTV / CAM 01 / DISPLAY AREA,监控 / 摄像头 01 / 展示区,resources/cases/broken_display.tres
+CCTV / CAM 02 / SERVICE CORRIDOR,监控 / 摄像头 02 / 后勤走廊,resources/cases/broken_display.tres
+CCTV / CAM 03 / REPAIR BAY,监控 / 摄像头 03 / 维修工位,resources/cases/broken_display.tres
+CCTV / Cam 01 / Display area,监控 / 摄像头 01 / 展示区,resources/cases/broken_display.tres
+CCTV / Cam 02 / Service corridor,监控 / 摄像头 02 / 后勤走廊,resources/cases/broken_display.tres
+CCTV / Cam 03 / Repair bay,监控 / 摄像头 03 / 维修工位,resources/cases/broken_display.tres
+CH %02d  ·  STANDBY,通道 %02d  ·  待机,scripts/office_live_monitors.gd
+"CITE THE ADMISSION, OR TIE KEYED ACCESS TO THE PLACEMENT.",引用供认，或者将用钥匙开柜的记录和放置原型的记录联系起来。,resources/cases/broken_display.tres
+CITE THE EMPTY-BRACKET DAMAGE ALONGSIDE THE ADMISSION.,将空柜托架受损的记录与供认一并引用。,resources/cases/broken_display.tres
+CITE THE MATCHING CORRIDOR AND REPAIR-BAY FOOTAGE.,引用细节吻合的走廊及维修工位录像。,resources/cases/broken_display.tres
+"CLEANING ROUND
+SERVICE CORRIDOR","清扫巡查
+后勤走廊",scripts/expedition/field_dressing.gd
+CLIENT ENCLOSURE,委托人随附材料,ui/case_papers.gd
+"COMPARE THE LOCAL STAMP, THE STOPPED TIME AND THE INDEPENDENT MOVEMENT RECORD.",将车站的印章、停住的时间与独立的行车记录比对。,resources/cases/last_departure.tres
+"COMPARE THE OFFICIAL PLAN, THE PHYSICAL PLATFORM MARKING AND THE ISSUED TICKET.",将官方站场图、实地站台标记和已签发的车票比对。,resources/cases/last_departure.tres
+COMPARE THE PLAN TO THE PLATFORM’S PHYSICAL SIGN AND THE TICKET ISSUED FOR IT.,将站场图与现场站台标牌及签发的车票比对。,resources/cases/last_departure.tres
+COMPARE THE WRITTEN CLAIM ABOUT ENTRY WITH BOTH THE LATCH'S CONDITION AND THE FOOTAGE SHOWING HOW THE DOOR OPENED.,将书面闯入说法与柜闩状况、柜门开启的录像分别比对。,resources/cases/broken_display.tres
+CONFRONT VALE WITH THE TRANSFER AND LATER DAMAGE,拿搬移和后续损坏的录像向韦尔追问,resources/cases/broken_display.tres
+CONNECT VALE TO THE INCIDENT,把韦尔和事件联系起来,resources/cases/broken_display.tres
+CONTRADICTS A CLAIM,与说法相矛盾,resources/cases/broken_display.tres
+CORRIDOR CLEAR,走廊无人,resources/cases/broken_display.tres
+CORROBORATES A STATEMENT,佐证陈述,resources/cases/broken_display.tres
+CROSS-CASE FINDINGS,跨案发现,ui/office_casework.gd
+CURRENT OFFICE,当前办公室,Release report and navigation
+Cabinet closed,展柜关闭,resources/cases/broken_display.tres
+"Call Rowan Vale, press him on the recordings, and file his admission.",致电罗恩·韦尔，拿录像向他追问，并归档他的供认。,ui/case_objective_hud.gd
+Call the service lift,呼叫工作电梯,Interaction prompt
+Camera coverage,摄像头覆盖范围,ui/office_reader.gd
+Case folder,案件文件夹,ui/investigation_panel.gd
+Case illustrations,案件图示,ui/surveillance_review.gd
+Case ledger,案件登记簿,Office navigation
+Case notes,案件笔记,ui/investigation_panel.gd
+Case notes updated,案件笔记已更新,ui/case_objective_hud.gd
+Casework terminal,案件终端,ui/office_reader.gd
+Changing the circuit changed the lift's behavior. The return route can be tested and used again.,改变电路确实影响了电梯。现在可以再次测试并使用返程线路。,scripts/expedition/survey_records.gd
+Check connection,检验关联,ui/passage_ledger.gd
+Check deduction,检验推论,ui/passage_ledger.gd
+Check lift power,检查电梯供电,scripts/expedition/expedition_flow.gd
+Check return relay R–04,检查返程继电器 R–04,scripts/expedition/expedition_level.gd
+Check the blind lift plate against the office records.,把封墙上的电梯编号牌与办公室记录比对。,scripts/expedition/destinations.gd
+Check the dispatch cabinet,检查调度柜,scripts/expedition/platform_zero.gd
+"Check the hall’s departure sheet and plan, and the clock under the platform canopy, for any records still missing.",若还有缺失的记录，请检查候车厅的发车表、站场图和站台雨棚下的时钟。,ui/passage_ledger.gd
+Chief Investigator,首席调查员,scripts/casework/detective_profile.gd
+Chief Investigator’s field binders,首席调查员的现场档案夹,scripts/casework/detective_profile.gd
+Choose a collected record from the index.,从索引中选一份已收集的记录。,ui/office_casework.gd
+Choose a conclusion,选择结论,ui/passage_ledger.gd
+"Choose a record from another case, then transcribe the marking shared by both.",从另一案件选一份记录，再抄录两份记录共有的标记。,ui/office_casework.gd
+Choose a relationship,选择关联类型,ui/passage_ledger.gd
+Choose an answer,选择答案,ui/investigation_report_view.gd
+Choose records from two case files. Use the case ledger or original board for deductions within a case.,请选择来自两个案件的记录。同一案件的推论请在案件登记簿或原证据墙上完成。,scripts/casework/passage_file.gd
+Citation annotations in the Atlas,通道图册的证据引注,scripts/casework/detective_profile.gd
+"Cite the admission, or tie keyed access to the placement.",引用供认，或者将用钥匙开柜的记录和放置原型的记录联系起来。,resources/cases/broken_display.tres
+Cite the empty-bracket damage alongside the admission.,将空柜托架受损的记录与供认一并引用。,resources/cases/broken_display.tres
+"Cite the false shaft, the workshop record, the matching office drawer and the working return circuit.",请引用假井道、工坊记录、相同的办公室抽屉和能够工作的返程电路。,scripts/expedition/survey_records.gd
+Cite the filed clues that support your answers.,引用已归档的线索来支持你的结论。,ui/investigation_report_view.gd
+Cite the matching corridor and repair-bay footage.,引用细节吻合的走廊及维修工位录像。,resources/cases/broken_display.tres
+"Cite the shaft marking, the workshop record, the matching office drawer and the return circuit.",引用井道标记、工坊记录、相同的办公室抽屉以及返程电路。,ui/passage_ledger.gd
+Cleaning round card,清扫巡查卡,scripts/casework/field_collection.gd
+Click to sip · Q at coffee table,单击小啜 · 在茶几旁按 Q 放回,scripts/detective_office.gd
+Client contact print,委托人提供的接触印样,scripts/detective_office.gd
+Close desk drawer,关闭办公桌抽屉,scripts/detective_office.gd
+Close ledger · Esc,合上登记簿 · Esc,ui/passage_ledger.gd
+Close return relay R–04,合上返程继电器 R–04,scripts/expedition/expedition_level.gd
+Close · Esc,关闭 · Esc,Office navigation
+Closed correspondence,已结往来函件,ui/office_reader.gd
+Collection register,收藏登记表,Optional archive
+Compare case records  ›,比对跨案记录 ›,ui/investigation_panel.gd
+Compare findings,比对调查发现,ui/passage_ledger.gd
+Compare records,比对记录,ui/case_papers.gd
+Compare station records,比对车站记录,ui/passage_ledger.gd
+Compare the filed records to establish what happened at 02:17.,比对已归档的记录，查清 02:17 究竟发生了什么。,ui/passage_ledger.gd
+"Compare the local stamp, the stopped time and the independent movement record.",将车站的印章、停住的时间与独立的行车记录比对。,resources/cases/last_departure.tres
+"Compare the official plan, the physical platform marking and the issued ticket.",将官方站场图、实地站台标记和已签发的车票比对。,resources/cases/last_departure.tres
+Compare the original records before tying a thread.,确认关联前，先比对两份原始记录。,ui/office_casework.gd
+Compare the plan to the platform’s physical sign and the ticket issued for it.,将站场图与现场站台标牌及签发的车票比对。,resources/cases/last_departure.tres
+Compare the records with the physical route. Explain what Lift 04 links and cite the evidence that proves it.,将记录与实际走过的路线比对。说明 04 号电梯通往哪里，并引用足以证明结论的证据。,ui/passage_ledger.gd
+Compare the source records  ›,比对原始记录 ›,ui/office_casework.gd
+Compare the written claim about entry with both the latch's condition and the footage showing how the door opened.,将书面闯入说法与柜闩状况、柜门开启的录像分别比对。,resources/cases/broken_display.tres
+Compare these sources  ›,比对这两份记录 ›,ui/office_casework.gd
+Completed,已完成,UI and world
+Confirmed,已确认,Atlas legend
+Confront Vale with the transfer and later damage,拿搬移和后续损坏的录像向韦尔追问,resources/cases/broken_display.tres
+Connect Vale to the incident,把韦尔和事件联系起来,resources/cases/broken_display.tres
+Connect the filed clues,串联已归档的线索,ui/case_objective_hud.gd
+Connect the filed clues at the evidence wall.,在证据墙上串联已归档的线索。,ui/case_objective_hud.gd
+Connecting…,正在接通……,ui/interview_view.gd
+Contradicts a claim,与说法相矛盾,resources/cases/broken_display.tres
+Controls,操作指南,UI and world
+Controls & credits,操作与制作名单,UI and world
+Correct.,正确。,Release report and navigation
+Corridor clear,走廊无人,resources/cases/broken_display.tres
+Corroborates a statement,佐证陈述,resources/cases/broken_display.tres
+Credits,制作名单,UI and world
+Cross-case findings appear here after you tie a thread on the evidence wall.,在证据墙上确认关联后，跨案发现会出现在这里。,ui/office_casework.gd
+Current objective,当前目标,ui/passage_ledger.gd
+Current objective: ,当前目标：,ui/case_objective_hud.gd
+D I S P A T C H,调度,UI and world
+DAMAGE AND REPORT WERE STAGED,破坏与报告都是伪造的假象,resources/cases/broken_display.tres
+DAMAGE TO EMPTY DISPLAY,空展柜受损,resources/cases/broken_display.tres
+DEPARTED,已出发,UI and world
+DESK,办公区,Release review
+DETECTIVE,侦探,UI and world
+DETECTIVE OFFICE,侦探办公室,scripts/expedition/destinations.gd
+DETECTIVE SERVICE RECORD,侦探履历,ui/office_casework.gd
+DETECTIVE: CASEWORK,侦探档案,scripts/detective_office.gd
+DISCOVERED EVIDENCE,已发现的证据,ui/office_casework.gd
+DISPLAY AISLE CLEAR,展柜过道无人,resources/cases/broken_display.tres
+DISPLAY AREA,展示区,resources/cases/broken_display.tres
+Damage and report were staged,破坏与报告都是伪造的假象,resources/cases/broken_display.tres
+Damage to empty display,空展柜受损,resources/cases/broken_display.tres
+Deductions established,已成立的推论,scripts/casework/investigation_scoring.gd
+Detective Office,侦探办公室,scripts/expedition/destinations.gd
+Detective progression,侦探履历,Office navigation
+Detective progression  ›,侦探履历 ›,ui/passage_ledger.gd
+Discovered,已发现,UI and world
+Display aisle clear,展柜过道无人,resources/cases/broken_display.tres
+Display area,展示区,resources/cases/broken_display.tres
+Duplicate lift plate,重复出现的电梯编号牌,scripts/expedition/survey_records.gd
+"EASTERN DISTRICT  /  BLOCK REGISTER
+01:46   GOODS RELIEF CLEAR OF BLOCK
+02:00–02:40   DOWN LINE BLOCKED FOR WORKS
+02:17   STARTER AT DANGER. NO AUTHORITY ISSUED.
+LEVER SEAL 113 INTACT AT HANDOVER.","东区  /  闭塞登记簿
+01:46    加开货运已驶离闭塞区间
+02:00–02:40    下行线封锁施工
+02:17    出站信号禁止通行。未发出行车许可。
+交班时操纵杆铅封 113 完好。",resources/cases/last_departure.tres
+"EASTERN DISTRICT  /  BLOCK REGISTER
+01:46   Goods relief clear of block
+02:00–02:40   Down line blocked for works
+02:17   Starter at danger. No authority issued.
+Lever seal 113 intact at handover.","东区  /  闭塞登记簿
+01:46    加开货运已驶离闭塞区间
+02:00–02:40    下行线封锁施工
+02:17    出站信号禁止通行。未发出行车许可。
+交班时操纵杆铅封 113 完好。",resources/cases/last_departure.tres
+"EASTERN DISTRICT  /  PUBLIC PLAN 1956
+TICKET OFFICE → PLATFORM 1 (UP)
+FOOTBRIDGE   → PLATFORM 2 (DOWN)
+RED HATCHED AREA   /   SOLID RETAINING WALL","东区  /  1956 年公示图
+售票处 → 1 号站台（上行）
+天桥 → 2 号站台（下行）
+红色斜线区  /  实心挡土墙",resources/cases/last_departure.tres
+"EASTERN DISTRICT  /  PUBLIC PLAN 1956
+Ticket office → Platform 1 (Up)
+Footbridge   → Platform 2 (Down)
+Red hatched area   /   Solid retaining wall","东区  /  1956 年公示图
+售票处 → 1 号站台（上行）
+天桥 → 2 号站台（下行）
+红色斜线区  /  实心挡土墙",resources/cases/last_departure.tres
+EMPTY DISPLAY,空展柜,resources/cases/broken_display.tres
+EMPTY DISPLAY BRACKET WAS BENT,空展柜的托架被弄弯,resources/cases/broken_display.tres
+ENERGIZED,已通电,UI and world
+ENTRANCE,入口,UI and world
+ESTABLISHES AN EVENT SEQUENCE,确立事件先后,resources/cases/broken_display.tres
+EVIDENCE,证据,UI and world
+EXPORT INDEX,录像索引,ui/surveillance_review.gd
+Effects,音效,Slider
+Electrical stores inventory,电料库房清册,scripts/casework/field_collection.gd
+Empty display,空展柜,resources/cases/broken_display.tres
+Empty display bracket was bent,空展柜的托架被弄弯,resources/cases/broken_display.tres
+Enter ,进入,scripts/expedition/expedition_flow.gd
+Esc to stand,Esc 起身,scripts/detective_office.gd
+Established deductions,已成立的推论,ui/office_casework.gd
+Establishes an event sequence,确立事件先后,resources/cases/broken_display.tres
+"Evening round · service corridor
+
+Vent grilles brushed. Skirting lifted for treatment. Keep the trolley off the carpet until dry.
+
+The last three boxes were initialled in the same hand. The location box was left blank.","晚间巡查 · 后勤走廊
+
+通风格栅已清理。踢脚板已拆下，待处理。地毯干透前，不要把推车推进来。
+
+最后三格的签名出自同一人，地点一栏却空着。",scripts/casework/field_collection.gd
+Evidence collected,已收集的证据,scripts/casework/investigation_scoring.gd
+Evidence support,证据支持情况,ui/investigation_report_view.gd
+Evidence wall,证据墙,Office navigation
+Examine,查看,Release report and navigation
+Examine and file the photograph in the case folder.,查看案件文件夹里的照片，并将其归档。,ui/case_objective_hud.gd
+Examine evidence wall,查看证据墙,Interaction prompt
+Examine the case photograph,查看案件照片,ui/case_objective_hud.gd
+Examine the desk photograph and the workshop records.,查看桌上的照片和工坊记录。,ui/case_objective_hud.gd
+Examine the duplicate lift plate,检查重复出现的电梯编号牌,scripts/expedition/expedition_level.gd
+Examine the familiar drawer,查看眼熟的抽屉,scripts/expedition/expedition_level.gd
+Examine the workshop plan,查看工坊平面图,Interaction prompt
+Expected: ,正确结论：,Release report and navigation
+Explanation and citations,解释与引证,scripts/casework/investigation_scoring.gd
+FIELD COLLECTED,现场资料已收录,UI and world
+FIELD COLLECTION,现场资料,Optional field inspection
+FIELD COLLECTION   /   %d FILED · %d SLEEVED,现场资料集  /  已归档 %d · 已装套 %d,scripts/office_amenities.gd
+FIELD SURVEY KIT  ·  LIFT 04,现场勘察工具  ·  04 号电梯,scripts/office_progress.gd
+FILED BY CARETAKER ROWAN VALE AT 21:10. VALE REPORTS THAT AN UNKNOWN INTRUDER FORCED THE DISPLAY LATCH AND REMOVED PROTOTYPE BD-17 AFTER CLOSING. THE REPORT CITES A BENT DISPLAY BRACKET AS EVIDENCE OF ENTRY.,看管人罗恩·韦尔于 21:10 提交。据韦尔称，一名身份不明的闯入者在关门后撬开柜闩，取走了原型 BD-17。他以弯曲的展柜托架作为闯入的证据。,resources/cases/broken_display.tres
+FIRST PERSON,第一人称,scripts/detective_office.gd
+FIRST RECORD,第一份记录,ui/office_casework.gd
+FORCED ENTRY ACCOUNT UNDERMINED,强行闯入的说法站不住脚,resources/cases/broken_display.tres
+Familiar drawer,眼熟的抽屉,scripts/expedition/survey_records.gd
+Field Investigator,外勤调查员,scripts/casework/detective_profile.gd
+Field collection,现场资料集,Optional archive
+Field copies,现场资料副本,Notice board
+Field note,现场笔记,ui/passage_ledger.gd
+Field notes,现场笔记,ui/passage_ledger.gd
+Field notes   /   ,现场笔记   /   ,ui/investigation_panel.gd
+File admission · B,归档供认 · B,ui/interview_view.gd
+File all three Yellow Halls observations to identify this landing.,归档黄厅的三条观察记录，找出这处停靠层。,scripts/expedition/destinations.gd
+File as evidence,作为证据归档,ui/case_papers.gd
+File evidence,归档证据,scripts/expedition/expedition_flow.gd
+File evidence to pin it here.,将证据归档后，即可把它钉在这里。,ui/thread_board.gd
+File investigation report,归档调查报告,ui/passage_ledger.gd
+File observation · B,归档观察 · B,ui/surveillance_review.gd
+File return notes,归档返程笔记,ui/passage_ledger.gd
+File the completed CASE 002 report to open the next landing.,归档案件 002 的最终报告，即可前往下一处停靠层。,ui/passage_ledger.gd
+File the completed CASE 002 report to open this route.,归档案件 002 的最终报告后，这条路线才会开启。,scripts/expedition/destinations.gd
+Filed,已归档,UI and world
+Filed by caretaker Rowan Vale at 21:10. Vale reports that an unknown intruder forced the display latch and removed prototype BD-17 after closing. The report cites a bent display bracket as evidence of entry.,看管人罗恩·韦尔于 21:10 提交。据韦尔称，一名身份不明的闯入者在关门后撬开柜闩，取走了原型 BD-17。他以弯曲的展柜托架作为闯入的证据。,resources/cases/broken_display.tres
+Filed evidence,已归档证据,ui/office_reader.gd
+Filed in a sleeve,已装入文件套,Optional archive status
+Filed in case notes,已收入案件笔记,ui/case_papers.gd
+Filed moments,已归档的时间点,ui/surveillance_review.gd
+Filed observations,已归档的观察记录,ui/investigation_panel.gd
+Filed report,已归档报告,ui/passage_ledger.gd
+Filed report  /  %d of 100,已归档报告  /  %d 分（满分 100）,ui/passage_ledger.gd
+Findings,调查发现,UI and world
+First evidence logged,已登记第一份证据,scripts/casework/detective_profile.gd
+Floor,楼层,UI and world
+Folder,文件夹,Release report and navigation
+Follow the conduit to return relay R–04.,沿管线找到返程继电器 R–04。,scripts/expedition/expedition_flow.gd
+Follow the overhead conduit to the return circuit.,沿头顶的管线找到返程电路。,scripts/expedition/destinations.gd
+Follow the return markings to lift 04.,沿返程标记回到 04 号电梯。,scripts/expedition/expedition_flow.gd
+Follow the right-hand wall of the platform to the signal room and read its night register.,沿站台右侧墙壁前往信号室，查阅夜班登记簿。,ui/passage_ledger.gd
+Forced entry account undermined,强行闯入的说法站不住脚,resources/cases/broken_display.tres
+From the bracket I figured somebody forced the latch and got out before I filed the report.,看托架那样子，我就以为有人撬开柜闩，赶在我报案前跑了。,CASE 001 interview initial_account / timed subtitle
+Further stops are added as you visit them.,到过新的停靠层后，图册会将它记入。,ui/office_casework.gd
+"GENERAL CORRESPONDENCE
+
+Address verified against the directory and confirmed in writing. Copy filed, inquiry closed.
+
+Retention note
+File the source document alongside the follow-up rather than copying only the conclusion.","一般往来函件
+
+已据名录核对地址，并取得书面确认。副本存档，调查结案。
+
+存档说明
+原始文件应与后续记录一并保存，不能只抄下结论。",ui/office_reader.gd
+HOW WAS THE INCIDENT CARRIED OUT?,事件是如何发生的？,resources/cases/broken_display.tres
+HUB,办公室,UI and world
+Hang up · Esc,挂断 · Esc,ui/interview_view.gd
+Heat the kettle,烧水,scripts/detective_office.gd
+Here,当前所在,UI and world
+Highest office rank attained,已达到最高职级,ui/office_casework.gd
+How are these clues linked?,这些线索有何关联？,ui/thread_board.gd
+How does Lift 04 reach a landing outside the building plan?,04 号电梯怎样到达平面图上没有的停靠层？,scripts/expedition/destinations.gd
+How was the incident carried out?,事件是如何发生的？,resources/cases/broken_display.tres
+I  /  The Anomaly,一  /  异常,ui/passage_ledger.gd
+I  /  The Record,一  /  记录,ui/passage_ledger.gd
+I FOUND THE DISPLAY EMPTY. FROM THE BRACKET I FIGURED SOMEBODY FORCED THE LATCH AND GOT OUT BEFORE I FILED THE REPORT. I DIDN'T SEE ANYONE LEAVE.,我发现展柜空了。看托架那样子，我就以为有人撬开柜闩，赶在我报案前跑了。我没看见有人离开。,resources/cases/broken_display.tres
+I WANTED TO ADJUST BD-17. THE SUPERVISOR TOLD ME TO WAIT UNTIL MORNING. I HAD A CABINET KEY FOR ROUTINE MAINTENANCE.,我想调校 BD-17。主管让我等到早上。日常维护时，我有一把展柜钥匙。,resources/cases/broken_display.tres
+I can account for how it got there.,我能解释东西怎么到那儿的。,CASE 001 interview ask_transfer / timed subtitle
+I didn't see anyone leave.,我没看见有人离开。,CASE 001 interview initial_account / timed subtitle
+I found the display empty.,我发现展柜空了。,CASE 001 interview initial_account / timed subtitle
+I found the display empty. From the bracket I figured somebody forced the latch and got out before I filed the report. I didn't see anyone leave.,我发现展柜空了。看托架那样子，我就以为有人撬开柜闩，赶在我报案前跑了。我没看见有人离开。,resources/cases/broken_display.tres
+I had a cabinet key for routine maintenance.,日常维护时，我有一把展柜钥匙。,CASE 001 interview ask_request / timed subtitle
+I moved BD-17 to the bench for the adjustment even though permission was deferred.,虽然批准暂缓了，我还是把 BD-17 搬到了维修台准备调校。,CASE 001 interview confront / timed subtitle
+I thought it would hide the move.,我以为这样就能掩盖搬移的事。,CASE 001 interview confront / timed subtitle
+I wanted to adjust BD-17.,我想调校 BD-17。,CASE 001 interview ask_request / timed subtitle
+I wanted to adjust BD-17. The supervisor told me to wait until morning. I had a cabinet key for routine maintenance.,我想调校 BD-17。主管让我等到早上。日常维护时，我有一把展柜钥匙。,resources/cases/broken_display.tres
+II  /  The Connection,二  /  关联,ui/passage_ledger.gd
+II  /  The Signal,二  /  信号,ui/passage_ledger.gd
+III  /  The Deduction,三  /  推论,ui/passage_ledger.gd
+III  /  The Missing Route,三  /  消失的线路,ui/passage_ledger.gd
+INCIDENT REPORT,事件报告,resources/cases/broken_display.tres
+"INSURANCE CORRESPONDENCE
+
+Original negatives returned by hand. The contact sheet stays with the signed receipt.
+
+Retention note
+Describe what each angle actually shows. A wide shot can place an object without showing the damage.","保险往来函件
+
+原始底片已经当面归还。接触印样与签收回执一并存档。
+
+存档说明
+如实写下每张照片拍到了什么。远景能交代物件的位置，却未必能拍清损坏处。",ui/office_reader.gd
+INTACT LATCH PHOTOGRAPH,完好的柜闩照片,resources/cases/broken_display.tres
+ISOLATED,已断电,UI and world
+IT WAS DISCARDED AFTER BREAKING,损坏后被丢弃,resources/cases/broken_display.tres
+IT WAS MOVED TO THE WORKSHOP REPAIR BENCH,它被搬到了工坊的维修台,resources/cases/broken_display.tres
+IV  /  The Report,四  /  报告,ui/passage_ledger.gd
+Impossible carbon copy,不该出现的复写件,scripts/expedition/survey_records.gd
+Incident report,事件报告,resources/cases/broken_display.tres
+Incorrect.,有误。,Release report and navigation
+Inspect the Platform 0 ticket,查看 0 号站台车票,scripts/expedition/platform_zero.gd
+Inspect the official station plan,查看官方站场图,scripts/expedition/platform_zero.gd
+Inspect the stopped clock,检查停走的时钟,scripts/expedition/platform_zero.gd
+Intact latch photograph,完好的柜闩照片,resources/cases/broken_display.tres
+Investigation complete,调查已完成,ui/office_casework.gd
+Investigation complete. Review the filed report in the case ledger.,调查结束。可在案件登记簿中查阅已归档的报告。,ui/case_objective_hud.gd
+Investigation open,调查进行中,ui/office_casework.gd
+Investigation progress,调查进度,ui/passage_ledger.gd
+Investigation report   /   ,调查报告   /   ,ui/investigation_panel.gd
+Issued,已发放,Release review
+It was discarded after breaking,损坏后被丢弃,resources/cases/broken_display.tres
+It was moved to the workshop repair bench,它被搬到了工坊的维修台,resources/cases/broken_display.tres
+Junior Investigator,初级调查员,scripts/casework/detective_profile.gd
+KEY AT THE LATCH,钥匙插进柜闩,resources/cases/broken_display.tres
+KEYED CABINET ACCESS,用钥匙打开的展柜,resources/cases/broken_display.tres
+KNOWN CONNECTIONS,已知关联,ui/office_casework.gd
+Keep a copy,保留副本,Optional field inspection action
+Keep a copy of interesting notices when you revisit a landing. At the archive counter you can read and sleeve the copies you bring back.,重访各楼层时可保留一份有意思的公告副本。回到档案柜台后可以阅读副本并装入文件套。,Notice board
+Kettle is warming,正在烧水,scripts/office_amenities.gd
+Key at the latch,钥匙插进柜闩,resources/cases/broken_display.tres
+Keyed cabinet access,用钥匙打开的展柜,resources/cases/broken_display.tres
+LANDING,停靠层,UI and world
+"LANDLORD CORRESPONDENCE
+
+The landlord signed for the duplicate keys. The inventory and signatures went into the same envelope.
+
+Retention note
+Keep access records by date. A person named in a register may have received a key without using it.","房东往来函件
+
+房东已签收备用钥匙。清册和签收单已装入同一个信封。
+
+存档说明
+按日期保存出入记录。登记簿上的人可能领过钥匙，但未必用过。",ui/office_reader.gd
+"LATE SHIFT
+
+Return keys to
+the brass hook.","夜班提醒
+
+请将钥匙挂回
+黄铜挂钩。",scripts/office_architecture.gd
+LIFT 04,04 号电梯,scripts/expedition/destinations.gd
+"LIFT 04
+FIELD SURVEY
+Return tested","04 号电梯
+现场勘察
+返程已测试",scripts/office_progress.gd
+LIFT 04 / PRIVATE INVESTIGATIONS,04 号电梯 / 私人调查事务所,Release review
+LIFT SURVEY,电梯勘察,Release report and navigation
+LIVE %02d  %s,实时 %02d  %s,scripts/office_live_monitors.gd
+LOOK FOR THE TICKET NUMBER AND TRANSFER DOCKET ON ANOTHER RECORD.,在另一份记录中找出车票编号和转运凭单。,resources/cases/last_departure.tres
+"LUGGAGE
+Please keep your receipt","行李托运
+请保留收据",scripts/expedition/field_dressing.gd
+LUGGAGE TRANSFER LEDGER,行李转运账簿,resources/cases/last_departure.tres
+Language,语言,Language selector
+Last result,上次评阅结果,ui/case_papers.gd
+Late shift,夜班提醒,Notice board
+Later I bent the empty bracket with a tool and wrote the forced-latch story.,后来我用工具弄弯了空柜里的托架，编了个撬闩行窃的说法。,CASE 001 interview confront / timed subtitle
+Lift 04,04 号电梯,scripts/detective_office.gd
+"Lift 04 has started stopping on a floor outside the building plan. Compare the landing with the office and workshop records, then trace the circuit that brings it home.",04 号电梯开始停在建筑平面图之外的一层。将这处停靠层与办公室及工坊记录比对，再追查让电梯返回的电路。,scripts/expedition/survey_records.gd
+Lift 04 links an unmapped landing,04 号电梯通往图上没有的停靠层,scripts/expedition/survey_records.gd
+Lift 04 reaches a repeatable landing outside the building plan. The blind 04 plate rules out a conventional shaft at the marked point. %s Closing R–04 restored the return circuit from Maintenance. Record both landings in the passage ledger and leave the origin of the copies open.,04 号电梯可以重复到达建筑平面图上没有的停靠层。实墙上的 04 号牌排除了该处有普通井道的可能。%s合上 R–04 后，维修区的返程电路恢复了工作。将两个停靠层记入通道登记簿，复写件的来源暂留待查。,scripts/expedition/survey_records.gd
+Lift 04 reaches landings outside the building plan. Closing the Maintenance relay restored its return circuit.,04 号电梯能到达建筑平面图上没有的停靠层。合上维修区的继电器后，电梯恢复了返程。,ui/office_casework.gd
+Lift print  →,拿起照片 →,ui/case_papers.gd
+Lift receiver,拿起听筒,Interaction prompt
+Lift the receiver to call Vale,拿起听筒致电韦尔,ui/case_objective_hud.gd
+Live · Esc,返回实时画面 · Esc,ui/surveillance_review.gd
+Locked,未解锁,UI and world
+"Look for a shared object, a conflicting claim, or a statement about the same event.",留意共同的物件、相互矛盾的说法，或指向同一事件的陈述。,scripts/casework/investigation_session.gd
+Look for the ticket number and transfer docket on another record.,在另一份记录中找出车票编号和转运凭单。,resources/cases/last_departure.tres
+Look for traces of the office and workshop.,寻找办公室和工坊的痕迹。,scripts/expedition/expedition_flow.gd
+Lounge,休息区,UI and world
+Luggage transfer ledger,行李转运账簿,resources/cases/last_departure.tres
+MAIN DESK,主办公桌,scripts/office_live_monitors.gd
+MAIN DESK / CLIENT ENCLOSURE,主办公桌 / 委托人随附材料,resources/cases/broken_display.tres
+MAINTENANCE,维修区,UI and world
+MARKED TROLLEY PASSED THE CORRIDOR,带标记的推车经过走廊,resources/cases/broken_display.tres
+MARKED TROLLEY PASSES,带标记的推车经过,resources/cases/broken_display.tres
+MARROW FEN,马罗芬,scripts/expedition/platform_zero.gd
+"MARROW FEN
+Market day services","马罗芬
+集市日班次",scripts/expedition/field_dressing.gd
+"MARROW FEN  /  PLATFORM 0
+17 NOV 56     02:17
+COUNTERFOIL MF-217     ONE PASSENGER
+TRANSFER DOCKET   L04 / R-04","马罗芬  /  0 号站台
+1956 年 11 月 17 日    02:17
+存根 MF-217    乘客一名
+转运凭单  L04 / R-04",resources/cases/last_departure.tres
+"MARROW FEN  /  PLATFORM 0
+17 NOV 56     02:17
+Counterfoil MF-217     One passenger
+Transfer docket   L04 / R-04","马罗芬  /  0 号站台
+1956 年 11 月 17 日    02:17
+存根 MF-217    乘客一名
+转运凭单  L04 / R-04",resources/cases/last_departure.tres
+"MARROW FEN  /  STATION COPY
+17 NOVEMBER 1956
+01:46    GOODS RELIEF    P. 2
+02:17    SPECIAL          P. 0    DEPARTED
+05:36    FIRST UP          P. 1","马罗芬  /  车站存档
+1956 年 11 月 17 日
+01:46    加开货运    2 号站台
+02:17    特别班次    0 号站台    已出发
+05:36    首班上行    1 号站台",resources/cases/last_departure.tres
+"MARROW FEN  /  STATION COPY
+17 NOVEMBER 1956
+01:46    Goods relief    P. 2
+02:17    Special          P. 0    DEPARTED
+05:36    First up          P. 1","马罗芬  /  车站存档
+1956 年 11 月 17 日
+01:46    加开货运    2 号站台
+02:17    特别班次    0 号站台    已出发
+05:36    首班上行    1 号站台",resources/cases/last_departure.tres
+"MARROW FEN  /  TRANSFERS
+17 NOV 56     02:17
+MF-217   BROWN VALISE   1 PIECE
+SENT BY SERVICE LIFT 04. RETURN CIRCUIT R-04.
+RECEIVING SHELF MARKED PRIVATE OFFICE.","马罗芬  /  转运记录
+1956 年 11 月 17 日    02:17
+MF-217    棕色手提箱    一件
+经 04 号勤务电梯转运。返程电路 R-04。
+接收架标注「私人办公室」。",resources/cases/last_departure.tres
+"MARROW FEN  /  TRANSFERS
+17 NOV 56     02:17
+MF-217   Brown valise   1 piece
+Sent by service lift 04. Return circuit R-04.
+Receiving shelf marked PRIVATE OFFICE.","马罗芬  /  转运记录
+1956 年 11 月 17 日    02:17
+MF-217    棕色手提箱    一件
+经 04 号勤务电梯转运。返程电路 R-04。
+接收架标注「私人办公室」。",resources/cases/last_departure.tres
+"MARROW FEN STAMPED A DEPARTURE AT 02:17. THE STOPPED CLOCK CANNOT CORROBORATE IT, AND THE SEALED STARTER AND BLOCKED LINE ESTABLISH NO AUTHORIZED RAILWAY MOVEMENT. THE ISSUED TICKET AND THE PHYSICAL PLATFORM 0 MARKING CONTRADICT THE PUBLIC PLAN. TICKET AND LUGGAGE COUNTERFOIL MF-217 NAME LIFT 04 AND R–04, MATCHING THE EARLIER PASSAGE SURVEY. A VALISE WAS RECORDED AS TRANSFERRED. THE PASSENGER’S FATE REMAINS OPEN.",马罗芬给 02:17 的班次盖了出发章。停走的钟不足以佐证，出站信号操纵杆的铅封完好，线路也已封锁，因此没有列车获准通行。签发的车票和实地的 0 号站台标记与公示图矛盾。车票和行李记录的存根同为 MF-217，都指向 04 号电梯和 R–04，与先前的通道勘察相符。记录显示一只手提箱已转运，乘客去向仍然不明。,resources/cases/last_departure.tres
+"MARROW FEN · P0
+17 NOV 1956
+02:17  /  TRANSFER","马罗芬 · P0
+1956 年 11 月 17 日
+02:17  /  转运",scripts/office_progress.gd
+MATCH THE IDENTIFYING MARKS ACROSS THE ROUTE AND ITS DESTINATION.,沿路线比对起点与目的地的识别标记。,resources/cases/broken_display.tres
+"MF-217, LIFT 04 AND R–04 MATCH ACROSS THE TICKET AND THE LUGGAGE LEDGER. THE RECORDED TRANSFER GOES THROUGH THE PASSAGE NETWORK.",车票和行李账簿上的 MF-217、04 号电梯及 R–04 互相吻合。记录中的转运是经通道网络完成的。,resources/cases/last_departure.tres
+"MF-217, Lift 04 and R–04 match across the ticket and the luggage ledger. The recorded transfer goes through the passage network.",车票和行李账簿上的 MF-217、04 号电梯及 R–04 互相吻合。记录中的转运是经通道网络完成的。,resources/cases/last_departure.tres
+Main desk / client enclosure,主办公桌 / 委托人随附材料,resources/cases/broken_display.tres
+Maintenance,维修区,UI and world
+Maintenance / return circuit,维修区 / 返程电路,scripts/casework/passage_file.gd
+Mark detail,标记细节,ui/case_papers.gd
+Marked trolley passed the corridor,带标记的推车经过走廊,resources/cases/broken_display.tres
+Marked trolley passes,带标记的推车经过,resources/cases/broken_display.tres
+Marrow Fen,马罗芬,scripts/expedition/destinations.gd
+"Marrow Fen stamped a departure at 02:17. The stopped clock cannot corroborate it, and the sealed starter and blocked line establish no authorized railway movement. The issued ticket and the physical Platform 0 marking contradict the public plan. Ticket and luggage counterfoil MF-217 name Lift 04 and R–04, matching the earlier passage survey. A valise was recorded as transferred. The passenger’s fate remains open.",马罗芬给 02:17 的班次盖了出发章。停走的钟不足以佐证，出站信号操纵杆的铅封完好，线路也已封锁，因此没有列车获准通行。签发的车票和实地的 0 号站台标记与公示图矛盾。车票和行李记录的存根同为 MF-217，都指向 04 号电梯和 R–04，与先前的通道勘察相符。记录显示一只手提箱已转运，乘客去向仍然不明。,resources/cases/last_departure.tres
+Marrow Fen station. A departure was stamped at 02:17.,马罗芬站。有一班 02:17 的车次盖了出发章。,scripts/expedition/destinations.gd
+"Marrow Fen · Booking office
+
+After the last advertised train, secure the ticket drawer and leave the platform lamp on until the line is clear. Forward unclaimed luggage to the station clerk against a receipt.","马罗芬 · 售票处
+
+末班公告列车驶离后，请锁好车票抽屉。线路清空前，站台灯保持点亮。无人认领的行李须凭收据交给站务员。",scripts/casework/field_collection.gd
+Marrow Fen · Platform,马罗芬 · 站台,scripts/detective_office.gd
+Marrow Fen · Signal room,马罗芬 · 信号室,scripts/detective_office.gd
+"Marsh: I count the parts twice. The stock card and the hardware ought to agree, even when nothing else does.",马什：零件我都数两遍。别的再怎么不对劲，卡片上的数也该和手里的东西对上。,scripts/detective_office.gd
+"Marsh: The contact holds now. I’ve put the spare fuses back in their tin. If you’re returning to the office, use the lift before you start looking for another staircase.",马什：触点现在接稳了。备用保险丝我已经放回铁盒。要回办公室就走电梯，省得再找楼梯。,scripts/detective_office.gd
+Master,总音量,Slider
+Match the identifying marks across the route and its destination.,沿路线比对起点与目的地的识别标记。,resources/cases/broken_display.tres
+Mr. Marsh · Maintenance porter,马什先生 · 维修勤杂工,scripts/detective_office.gd
+Music,音乐,Slider
+N I G H T   D E P A R T U R E S,夜间发车表,UI and world
+NIGHT DEPARTURES SHEET,夜间发车表,resources/cases/last_departure.tres
+NIGHT SIGNAL REGISTER,夜班信号登记簿,resources/cases/last_departure.tres
+NO EXPORT,无录像,scripts/office_live_monitors.gd
+NO RECORDING,无录像,Release report and navigation
+Needs support.,缺少佐证。,ui/investigation_report_view.gd
+Night departures sheet,夜间发车表,resources/cases/last_departure.tres
+Night signal register,夜班信号登记簿,resources/cases/last_departure.tres
+No observations filed yet.,尚无已归档的观察记录。,ui/office_reader.gd
+No observations logged. Lift 04 is beside the office entrance.,尚无观察记录。04 号电梯就在办公室入口旁。,ui/passage_ledger.gd
+No recording at this time.,此时刻无录像。,ui/surveillance_review.gd
+No records collected,尚无已收集的记录,Release review
+No records collected here yet.,尚未在这里收集到记录。,ui/office_casework.gd
+"OFFICE
+NOTICES","办公室
+公告",scripts/office_architecture.gd
+OFFICE DIRECTORY,楼宇名录,Release review
+OFFICIAL PLAN,官方站场图,scripts/expedition/platform_zero.gd
+OFFICIAL STATION PLAN,官方站场图,resources/cases/last_departure.tres
+ON THE RECORD,已查明,ui/office_casework.gd
+Objective updated,目标已更新,ui/case_objective_hud.gd
+Observation filed,观察已归档,ui/surveillance_review.gd
+Office and case archive,办公室及案件档案,scripts/casework/detective_profile.gd
+Office casework filed,办公室案件均已归档,ui/office_casework.gd
+Office notices,办公室公告,Notice board
+Office privileges,职级待遇,ui/office_casework.gd
+Office settings,办公室设置,Pause panel heading
+Official station plan,官方站场图,resources/cases/last_departure.tres
+Open,调查中,UI and world
+Open case folder,打开案件文件夹,Interaction prompt
+Open closed records,打开已结档案,Interaction prompt
+Open desk drawer,打开办公桌抽屉,Interaction prompt
+Open the Passage Atlas,展开通道图册,Interaction prompt
+Open the case folder to revise your report,打开案件文件夹修订报告,ui/case_objective_hud.gd
+Open the case folder to write your report,打开案件文件夹撰写报告,ui/case_objective_hud.gd
+Open the field collection,打开现场资料集,Interaction prompt
+Open workshop files,打开工坊档案,Interaction prompt
+Opens after CASE 003 is filed,归档案件 003 后开启,ui/office_casework.gd
+P0  /  MARROW FEN,P0  /  马罗芬,scripts/expedition/expedition_flow.gd
+PAIR THE OBSERVED DAMAGE WITH TESTIMONY THAT EXPLAINS WHY IT HAPPENED.,将目击的损坏与说明其动机的证词配对。,resources/cases/broken_display.tres
+PASSAGE ATLAS   /   LIFT 04,通道图册   /   04 号电梯,ui/passage_atlas.gd
+PAUSE,暂停,UI and world
+PLAN OMITS A PLACE,平面图遗漏了一处地点,resources/cases/last_departure.tres
+PLATFORM 0,0 号站台,scripts/expedition/destinations.gd
+"PLATFORM 0  /  EAST CLOCK
+HANDS FIXED AT 02:17.
+CLOCK CIRCUIT ISOLATED. 17 NOV 1956.
+DO NOT RESET UNTIL TESTED.","0 号站台  /  东侧时钟
+指针停在 02:17。
+时钟电路已隔离。1956 年 11 月 17 日。
+测试前请勿复位。",resources/cases/last_departure.tres
+"PLATFORM 0  /  EAST CLOCK
+Hands fixed at 02:17.
+Clock circuit isolated. 17 NOV 1956.
+Do not reset until tested.","0 号站台  /  东侧时钟
+指针停在 02:17。
+时钟电路已隔离。1956 年 11 月 17 日。
+测试前请勿复位。",resources/cases/last_departure.tres
+PLATFORM 0 / BENCH BY THE CARRIAGE,0 号站台 / 车厢旁的长凳,resources/cases/last_departure.tres
+PLATFORM 0 / CANOPY CLOCK,0 号站台 / 雨棚下的时钟,resources/cases/last_departure.tres
+PLATFORM 0 IS MISSING FROM THE OFFICIAL PLAN,官方站场图缺少 0 号站台,resources/cases/last_departure.tres
+PLATFORM 0 TICKET,0 号站台车票,resources/cases/last_departure.tres
+PLAY,播放,UI and world
+"PRIVATE
+INVESTIGATIONS
+
+By appointment","私人
+调查事务所
+
+请预约",scripts/office_architecture.gd
+PRIVATE ARCHIVE,私人档案室,Release review
+PRIVATE ARCHIVE / CLOSED CORRESPONDENCE,私人档案室 / 已结往来函件,Release review
+PRIVATE INVESTIGATION  /  OPEN,私人调查  /  进行中,ui/office_casework.gd
+PRIVATE INVESTIGATIONS,私人调查事务所,scripts/office_architecture.gd
+PROTOTYPE ON REPAIR BENCH,维修台上的原型,resources/cases/broken_display.tres
+PROTOTYPE ON THE BENCH,原型放上维修台,resources/cases/broken_display.tres
+PROTOTYPE RELOCATED BEFORE THE REPORT,原型在报告提交前已经被搬走,resources/cases/broken_display.tres
+PROTOTYPE REMAINS,原型仍在维修台,resources/cases/broken_display.tres
+Pair the observed damage with testimony that explains why it happened.,将目击的损坏与说明其动机的证词配对。,resources/cases/broken_display.tres
+Passage Atlas,通道图册,Office navigation
+Passage locked,通道未解锁,scripts/expedition/expedition_flow.gd
+Passage record,通道记录,ui/passage_ledger.gd
+Pause,暂停,UI and world
+Paused,已暂停,UI and world
+Pick up ,拿起,scripts/detective_office.gd
+Pick up Private Case Records,拿起《私人案件记录》,scripts/detective_office.gd
+Pick up coffee,拿起咖啡,scripts/detective_office.gd
+Pick up fresh tea,拿起热茶,scripts/detective_office.gd
+Pin a record,钉上一份记录,ui/office_casework.gd
+Pin two different collected records.,钉上两份不同的已收集记录。,scripts/casework/passage_file.gd
+Pinned records,已钉在墙上的记录,ui/office_casework.gd
+Plan omits a place,平面图遗漏了一处地点,resources/cases/last_departure.tres
+Platform 0,0 号站台,scripts/expedition/destinations.gd
+Platform 0 / bench by the carriage,0 号站台 / 车厢旁的长凳,resources/cases/last_departure.tres
+Platform 0 / canopy clock,0 号站台 / 雨棚下的时钟,resources/cases/last_departure.tres
+Platform 0 is missing from the official plan,官方站场图缺少 0 号站台,resources/cases/last_departure.tres
+Platform 0 ticket,0 号站台车票,resources/cases/last_departure.tres
+Platform 0 · Locked,0 号站台 · 未解锁,ui/passage_ledger.gd
+Play,播放,UI and world
+Playback,播放中,UI and world
+Power restored   ·   Return to lift 04.,供电已恢复 · 返回 04 号电梯。,scripts/expedition/expedition_flow.gd
+Practical notes,实务笔记,UI and world
+Private Investigation,《私人调查手册》,scripts/detective_office.gd
+Profile could not be read. This session is running without saves.,无法读取档案。本次游戏不会保存。,scripts/casework/detective_profile.gd
+Profile could not be saved. Progress is still available in this session.,无法保存档案。当前进度仍保留在本次游戏中。,scripts/casework/detective_profile.gd
+Prototype on repair bench,维修台上的原型,resources/cases/broken_display.tres
+Prototype on the bench,原型放上维修台,resources/cases/broken_display.tres
+Prototype relocated before the report,原型在报告提交前已经被搬走,resources/cases/broken_display.tres
+Prototype remains,原型仍在维修台,resources/cases/broken_display.tres
+Pull a folder by its tab.,选择标签，抽出对应的文件夹。,ui/case_papers.gd
+Put away  ·  Esc,收起  ·  Esc,Document viewer navigation
+Put away · Esc,收起 · Esc,scripts/expedition/expedition_flow.gd
+R-04   /   RETURN FEED,R-04  /  返程供电,scripts/expedition/field_dressing.gd
+R-04 is both the working Maintenance relay and part of the printed transfer docket at Marrow Fen. The repeated designation ties the paperwork to the return circuit.,R-04 既是维修区正常工作的继电器编号，也是马罗芬转运凭单上的一部分。重复出现的编号把这份凭单与返程电路联系起来。,scripts/casework/passage_file.gd
+RANK %d  /  %d XP,职级 %d  /  %d 经验,ui/office_casework.gd
+READ AND FILE THE REPAIR REQUEST IN THE ARCHIVE.,阅读并归档档案室里的维修申请。,resources/cases/broken_display.tres
+RECORDS CONFLICT,记录互相矛盾,resources/cases/last_departure.tres
+RELAY BANK   /   NORTH,继电器组  /  北侧,scripts/expedition/expedition_level.gd
+RELAY R-04,继电器 R-04,scripts/expedition/destinations.gd
+REPAIR BAY,维修工位,resources/cases/broken_display.tres
+REPAIR DOOR AJAR,维修间的门虚掩,resources/cases/broken_display.tres
+REPAIR REQUEST BD-17,BD-17 维修申请,resources/cases/broken_display.tres
+RETURN TO 04   →,返回 04 号电梯   →,scripts/expedition/expedition_level.gd
+REVIEWED  /  CASE RECORD,评阅完毕  /  案件记录,ui/investigation_report_view.gd
+ROWAN VALE,罗恩·韦尔,resources/cases/broken_display.tres
+ROWAN VALE MOVED BD-17 TO THE WORKSHOP REPAIR BENCH FOR A DEFERRED ADJUSTMENT. VALE LATER BENT THE EMPTY CABINET'S INTERNAL BRACKET AND REPORTED A FORCED-LATCH THEFT TO HIDE THE UNAUTHORIZED MOVE. THE PROTOTYPE REMAINED IN THE REPAIR BAY.,罗恩·韦尔为了进行暂缓的调校，将 BD-17 搬到了工坊的维修台上。随后，他弄弯了空展柜内的托架，谎报有人撬闩盗窃，以掩盖未经批准的搬移。原型始终留在维修工位。,resources/cases/broken_display.tres
+"ROWAN VALE, THE CARETAKER",看管人罗恩·韦尔,resources/cases/broken_display.tres
+Read and file the repair request in the archive.,阅读并归档档案室里的维修申请。,resources/cases/broken_display.tres
+Read both sources again and transcribe the shared identifier.,请重新阅读两份原始记录，抄录相同的编号。,scripts/casework/passage_file.gd
+Read office notices,阅读办公室公告,Interaction prompt
+Read reference books,阅览参考书,scripts/detective_office.gd
+Read the booking office notice,阅读售票处告示,scripts/expedition/field_dressing.gd
+Read the case briefing,阅读案件简报,ui/case_objective_hud.gd
+Read the case folder on your desk.,阅读办公桌上的案件文件夹。,ui/case_objective_hud.gd
+Read the cleaning round card,阅读清扫巡查卡,scripts/expedition/field_dressing.gd
+Read the departure sheet,阅读发车表,scripts/expedition/platform_zero.gd
+Read the detective service record,查看侦探履历,Interaction prompt
+Read the dispatch ledger,阅读调度账簿,scripts/expedition/platform_zero.gd
+Read the electrical stores inventory,阅读电料库房清册,scripts/expedition/field_dressing.gd
+"Read the hall’s records, then look along the platform for the clock and passenger ticket.",先读候车厅里的资料，再到站台上查看时钟和车票。,ui/passage_ledger.gd
+Read the signal register,查阅信号登记簿,scripts/expedition/platform_zero.gd
+Read the workshop carbon copy,阅读工坊复写件,scripts/expedition/expedition_level.gd
+Recheck the plate against the building plan and the copy against the workshop file.,请用建筑平面图重新核对编号牌，再把复写件与工坊档案比对。,scripts/expedition/survey_records.gd
+Reconstruct the sequence from earliest to latest,按时间先后还原事件经过,ui/investigation_report_view.gd
+Reconstructed timeline,还原的时间线,ui/passage_ledger.gd
+Record,记录,UI and world
+Records,档案,UI and world
+Records conflict,记录互相矛盾,resources/cases/last_departure.tres
+Reference volumes on the desk,办公桌上的参考书,scripts/casework/detective_profile.gd
+Relay,继电器,UI and world
+Repair bay,维修工位,resources/cases/broken_display.tres
+Repair door ajar,维修间的门虚掩,resources/cases/broken_display.tres
+Repair request BD-17,BD-17 维修申请,resources/cases/broken_display.tres
+Report draft,报告草稿,ui/passage_ledger.gd
+Report returned,报告已退回,ui/passage_ledger.gd
+Report returned   /   ,报告已退回   /   ,ui/investigation_panel.gd
+Responsible person,责任人,scripts/casework/investigation_scoring.gd
+Resume  ·  Esc,继续  ·  Esc,Pause panel navigation
+Return relay R–04,返程继电器 R–04,scripts/expedition/survey_records.gd
+Return the keys to the brass hook. The reading lamp can stay on until the last file is put away.,请将钥匙挂回黄铜挂钩。最后一份文件归位前可以开着阅览灯。,Notice board
+Return to ,返回,scripts/expedition/expedition_flow.gd
+Return to office  ·  Esc,返回办公室 · Esc,ui/investigation_panel.gd
+Return to station,返回工作台,ui/investigation_panel.gd
+Return via Lift 04.,搭乘 04 号电梯返回。,scripts/expedition/expedition_flow.gd
+Review case camera %02d,查阅案件摄像头 %02d,scripts/detective_office.gd
+Review deductions,查阅推论,ui/office_casework.gd
+Review filed evidence,查看已归档的证据,Interaction prompt
+Review surveillance,查阅监控录像,scripts/detective_office.gd
+Review the illustrated CCTV records.,查阅监控案件图示。,Release report and navigation
+Review the returned report and revise it at your desk.,查阅退回的报告，并在办公桌上修订。,ui/case_objective_hud.gd
+Review the three CCTV feeds and file significant observations.,查阅三路监控录像，归档有价值的发现。,ui/case_objective_hud.gd
+Review the workshop records in the archive.,查阅档案室里的工坊记录。,ui/case_objective_hud.gd
+Review workshop records,查阅工坊记录,ui/case_objective_hud.gd
+Revise report,修订报告,ui/investigation_panel.gd
+Rowan Vale,罗恩·韦尔,resources/cases/broken_display.tres
+Rowan Vale moved BD-17 to the workshop repair bench for a deferred adjustment. Vale later bent the empty cabinet's internal bracket and reported a forced-latch theft to hide the unauthorized move. The prototype remained in the repair bay.,罗恩·韦尔为了进行暂缓的调校，将 BD-17 搬到了工坊的维修台上。随后，他弄弯了空展柜内的托架，谎报有人撬闩盗窃，以掩盖未经批准的搬移。原型始终留在维修工位。,resources/cases/broken_display.tres
+"Rowan Vale, the caretaker",看管人罗恩·韦尔,resources/cases/broken_display.tres
+R–04    /    LIFT CIRCUIT,R–04    /    电梯电路,scripts/expedition/expedition_level.gd
+R–04 restored the return lift. File that observation to finish tracing the route.,R–04 恢复了电梯返程。将这项观察归档，完成路线调查。,ui/passage_ledger.gd
+SECOND RECORD,第二份记录,ui/office_casework.gd
+SERVICE CORRIDOR,后勤走廊,resources/cases/broken_display.tres
+SERVICE LIFT   /   04,勤务电梯  /  04,scripts/expedition/expedition_flow.gd
+SERVICE RECORD,侦探履历,scripts/office_amenities.gd
+SIGNAL ROOM   →,信号室  →,scripts/expedition/platform_zero.gd
+SIGNAL ROOM / LOCKED DISPATCH CABINET,信号室 / 上锁的调度柜,resources/cases/last_departure.tres
+SIGNAL ROOM / WRITING DESK,信号室 / 写字桌,resources/cases/last_departure.tres
+STAFF WORK POINT,员工工作点,scripts/expedition/field_dressing.gd
+STAIR / SERVICE,楼梯  /  后勤,UI and world
+STARTER  /  DANGER,出站信号  /  禁止通行,scripts/expedition/platform_zero.gd
+STATION NOTICES,车站公告,scripts/expedition/platform_zero.gd
+STOPPED PLATFORM CLOCK,停走的站台时钟,resources/cases/last_departure.tres
+"STORES ISSUE
+FUSES  /  INSULATED WIRE","库房发料
+保险丝  /  绝缘电线",scripts/expedition/field_dressing.gd
+SUPPORT THE STAGING EXPLANATION,为伪造失窃的解释提供佐证,resources/cases/broken_display.tres
+Score %d of 100. Reopen the report at the desk to revise it.,得分 %d（满分 100）。请回到办公桌重开报告并修订。,ui/passage_ledger.gd
+Security export locations,监控录像机位,ui/office_reader.gd
+Select at least two filed clues and choose a relationship.,请选至少两条已归档的线索，并判断它们的关联。,scripts/casework/investigation_session.gd
+Select the filed records that establish the relationship.,选择足以证明这项关联的已归档记录。,ui/passage_ledger.gd
+"Select two or more pinned clues, then choose what connects them.",选择至少两份已钉好的线索，再判断它们的关联。,ui/thread_board.gd
+Senior Detective,资深侦探,scripts/casework/detective_profile.gd
+Service corridor,后勤走廊,resources/cases/broken_display.tres
+Service lift,勤务电梯,scripts/expedition/expedition_flow.gd
+Set down coffee,放下咖啡,scripts/detective_office.gd
+Set print down,放下照片,ui/case_papers.gd
+Signal room / locked dispatch cabinet,信号室 / 上锁的调度柜,resources/cases/last_departure.tres
+Signal room / writing desk,信号室 / 写字桌,resources/cases/last_departure.tres
+Single record,查看单份记录,ui/case_papers.gd
+Sit at the desk,在办公桌前坐下,Interaction prompt
+Sit at the monitors,在监视器前坐下,Interaction prompt
+Sit at the reading table,在阅览桌前坐下,Interaction prompt
+Sit down to review the recordings,坐下查阅录像,ui/case_objective_hud.gd
+Sit on the sofa,在沙发上坐下,Interaction prompt
+Sleeve this copy,装入文件套,Optional archive action
+Source,来源,Release report and navigation
+Sources,来源,Release review
+Space  Advance subtitle,空格  播放下一句,ui/interview_view.gd
+Step away · Esc,退开 · Esc,scripts/expedition/expedition_flow.gd
+Still open,尚待查明,ui/office_casework.gd
+Stopped platform clock,停走的站台时钟,resources/cases/last_departure.tres
+"Stores issue · return circuit
+
+Two porcelain fuses, one coil of insulated wire and an oil pencil. Place spent fuses in the marked tin for collection.
+
+A second count in the margin corrects the quantity. The entry has no issue date.","库房发料 · 返程电路
+
+瓷保险丝两只、绝缘电线一卷、油性铅笔一支。用过的保险丝请放入有标记的铁盒，等候回收。
+
+页边有第二次数点后的数量更正。这条记录没有发料日期。",scripts/casework/field_collection.gd
+Submit investigation report,提交调查报告,ui/investigation_report_view.gd
+Submitted conclusions,提交的结论,ui/investigation_report_view.gd
+Submitting reveals the solution. You can review and revise your report.,提交后将揭晓案情。你仍可以查阅和修订报告。,ui/investigation_report_view.gd
+Support the staging explanation,为伪造失窃的解释提供佐证,resources/cases/broken_display.tres
+Supported.,有佐证。,Release report and navigation
+Supporting evidence,佐证,ui/investigation_report_view.gd
+Surveillance,监控,UI and world
+Surveillance case illustrations,监控案件图示,ui/investigation_panel.gd
+Surveillance designation,监控区,Release review
+Survey kit at the Atlas,通道图册旁的勘察工具,scripts/casework/detective_profile.gd
+Switch off the desk lamp,关闭台灯,scripts/detective_office.gd
+Switch on the desk lamp,打开台灯,scripts/detective_office.gd
+Switch the desk lamp,切换台灯,scripts/detective_office.gd
+TELEPHONE / RECORDED FOLLOW-UP,电话 / 追问录音,resources/cases/broken_display.tres
+"THAT'S W-3, AND YES, THAT'S ME AT THE BENCH. I CAN ACCOUNT FOR HOW IT GOT THERE. THE BROKEN BRACKET IS A SEPARATE THING.",那是 W-3，对，维修台边的人也是我。我能解释东西怎么到那儿的。托架断了是另一回事。,resources/cases/broken_display.tres
+THE ABSENCE OF DAMAGE AT THE REPORTED ENTRY POINT IS INDEPENDENT OF THE DAMAGE TO THE INTERNAL BRACKET.,所称闯入口没有受损，与柜内托架的损坏是两回事。,resources/cases/broken_display.tres
+THE ADMISSION SUPPLIES INTENT AND EXPLAINS WHY THE DAMAGE AND THE WRITTEN ACCOUNT DIVERGE FROM THE RECORDINGS.,供认说明了动机，也解释了损坏情况和书面说法为何与录像不符。,resources/cases/broken_display.tres
+THE AISLE IS EMPTY. THE INTERIOR BRACKET REMAINS BENT.,过道无人。内侧托架仍然弯着。,resources/cases/broken_display.tres
+THE BENCH IS CLEAR. A VISE AND A LOOSE WRENCH ARE VISIBLE ALONG THE BACK EDGE.,维修台上没有货物。后沿能看到一台虎钳和一把散放的扳手。,resources/cases/broken_display.tres
+THE BLOCK REGISTER RECORDS THE LINE CLOSED AT 02:17 AND THE STARTER AT DANGER. THE CONTROL LEVER CARRIES THE MATCHING SEAL NUMBER.,闭塞登记簿记载，02:17 线路封锁，出站信号禁止通行。操纵杆上的铅封编号也相符。,resources/cases/last_departure.tres
+THE BRACKET BROKE DURING AN APPROVED HANDOVER,托架在获批的交接中折断,resources/cases/broken_display.tres
+THE BRACKET WAS BENT WITH THE CABINET ALREADY EMPTY. THE FOOTAGE CORROBORATES VALE'S ADMISSION THAT THE DAMAGE AND REPORT WERE INTENDED TO CONCEAL THE UNAUTHORIZED MOVE.,托架被弄弯时，展柜已经空了。录像佐证了韦尔的供认：他制造损坏并写下虚假报告，是为了掩盖未经批准的搬移。,resources/cases/broken_display.tres
+THE BROKEN DISPLAY,破损的展柜,resources/cases/broken_display.tres
+THE CARETAKER ANSWERS ON THE WORKSHOP LINE. CHOOSE A QUESTION TO INTERVIEW VALE. YOU CAN CALL BACK WHENEVER YOU FIND SOMETHING NEW.,看管人接听工坊专线。请选择一个问题访问韦尔。找到新的线索后可以再打过来。,resources/cases/broken_display.tres
+THE CLIENT PHOTOGRAPHED THE CABINET AFTER THE REPORT. BOTH LATCH HALVES ARE STRAIGHT AND SEATED. A CONTINUOUS STRIPE OF INSPECTION PAINT CROSSES THE LATCH AND ITS FIXINGS. THE BENT DISPLAY BRACKET IS A SEPARATE FITTING INSIDE THE CABINET.,委托人在报告提交后拍下了展柜。柜闩的两半笔直，均固定到位。一道完整的检验漆线横跨柜闩及固定件。弯曲的托架是展柜内另一件独立的部件。,resources/cases/broken_display.tres
+THE CLOCK IS PHYSICAL EVIDENCE OF THE PLATFORM. A STOPPED CLOCK CANNOT INDEPENDENTLY TIME A DEPARTURE.,这座钟是站台存在的实物证据。停走的钟不能独立证明发车时间。,resources/cases/last_departure.tres
+"THE DAMAGE OCCURS AFTER THE MOVE. THE FOOTAGE SHOWS WHAT VALE DID, WHILE THE MOTIVE REQUIRES CORROBORATION.",损坏发生在搬移以后。录像能看出韦尔做了什么，他的动机还需要佐证。,resources/cases/broken_display.tres
+THE DOOR HAS BEEN LEFT AJAR. THE CABINET RECESS IS OBSCURED BY THE DOOR FROM THIS ANGLE.,柜门虚掩。从这个角度，柜门遮住了里面。,resources/cases/broken_display.tres
+THE EMPTY BRACKET WAS BENT TO STAGE A THEFT,空柜托架被弄弯以伪造失窃,resources/cases/broken_display.tres
+THE HANDS ARE STOPPED AT 02:17. A DATED ISOLATION TAG IS WIRED THROUGH THE MOVEMENT HOUSING BELOW THE ENAMEL PLATFORM 0 SIGN.,指针停在 02:17。搪瓷的 0 号站台标牌下，机芯外壳上用铁丝系着一张注明日期的隔离标签。,resources/cases/last_departure.tres
+THE LAST DEPARTURE,最后一班车,resources/cases/last_departure.tres
+THE LATCH WAS FORCED DURING A GENUINE BREAK-IN,确实有人闯入并撬开柜闩,resources/cases/broken_display.tres
+"THE LOCAL SHEET WAS STAMPED AT 02:17. THE STOPPED CLOCK CANNOT VERIFY THE TIME, AND THE SEALED STARTER AND BLOCKED LINE RULE OUT AN AUTHORIZED MOVEMENT ON THAT LINE.",车站在 02:17 的班次上盖了章。停走的时钟不能核实这个时间，完好的信号杆铅封和线路封锁记录排除了经此线获准行车的可能。,resources/cases/last_departure.tres
+THE LUGGAGE LINE REPEATS THE PASSENGER’S COUNTERFOIL. IT NAMES LIFT 04 AND THE RETURN RELAY FROM THE EARLIER SURVEY.,行李记录再次出现乘客的存根编号，并写明了之前勘察时见过的 04 号电梯及返程继电器。,resources/cases/last_departure.tres
+THE MARKED LOAD CAN BE MATCHED ACROSS THE CORRIDOR AND REPAIR-BAY RECORDINGS.,凭标记可以在走廊和维修工位的录像中辨认出同一件货物。,resources/cases/broken_display.tres
+"THE MATCHING TRANSFER LINKS THE PASSENGER’S DOCKET TO THE PASSAGE NETWORK. IT RECORDS A VALISE, WITHOUT SAYING WHAT HAPPENED TO THE PASSENGER.",匹配的转运记录将乘客的凭单与通道网络联系起来。账簿记录了一只手提箱，却没有交代乘客的去向。,resources/cases/last_departure.tres
+THE NUMBERED PLATFORM AND ISSUED TICKET ESTABLISH A PLACE THAT THE RAILWAY’S PUBLIC PLAN DEPICTS AS A WALL.,站台编号和已签发的车票证明这个地方确实存在，铁路公示图却将这里画成了一堵墙。,resources/cases/last_departure.tres
+"THE PERSON ON CAMERA HAD KEY ACCESS, AND THE PROTOTYPE WAS STILL INSIDE AT THIS POINT.",录像里的人持有钥匙，当时原型还在柜中。,resources/cases/broken_display.tres
+"THE PUBLIC MAP LISTS PLATFORMS 1 AND 2. WHERE THE DOORWAY AHEAD LEADS TO THE EDGE OF PLATFORM 0, THE PLAN SHOWS A RETAINING WALL.",公示图列出了 1、2 号站台。正前方的门明明通往 0 号站台边缘，图上却画着一堵挡土墙。,resources/cases/last_departure.tres
+THE RAILWAY CANNOT VERIFY THE DEPARTURE,铁路记录无法证实出发,resources/cases/last_departure.tres
+THE REAR DOOR REMAINS AJAR AFTER THE TROLLEY PASSES. THE CORRIDOR IS CLEAR AGAIN.,推车经过后，后门仍虚掩着。走廊再次空了下来。,resources/cases/broken_display.tres
+THE RECORDING PLACES THE PROTOTYPE INSIDE THE WORKSHOP THIRTEEN MINUTES BEFORE THE CLAIMED THEFT.,录像表明，在所谓盗窃发生前十三分钟，原型就在工坊里。,resources/cases/broken_display.tres
+"THE REPORT NAMES THE LATCH AS THE POINT OF FORCE. THE PHOTO SHOWS INTACT FIXINGS, AND THE EARLIER RECORDING SHOWS VALE USE A KEY. THE BENT INNER BRACKET DOES NOT SUPPORT THE REPORTED POINT OF ENTRY.",报告说撬动的是柜闩。照片里固定件完好，较早的录像也显示韦尔用的是钥匙。弯曲的内托架无法证明有人从柜闩处撬入。,resources/cases/broken_display.tres
+"THE REQUEST IDENTIFIES THE OBJECT, THE PLANNED EQUIPMENT AND THE CARETAKER'S REASON TO CONSIDER MOVING IT. APPROVAL HAD BEEN DEFERRED.",申请单说明了物件、原定使用的工具，以及看管人为何想移动它。批准此前已被暂缓。,resources/cases/broken_display.tres
+THE SAME COUNTERFOIL NUMBER SHOULD APPEAR ON ANY LUGGAGE SENT WITH THIS PASSENGER.,与这位乘客同行的行李记录上，应当也有相同的存根编号。,resources/cases/last_departure.tres
+THE STAMP ATTESTS TO A LOCAL ENTRY. A MOVEMENT RECORD FROM THE SIGNALMAN WOULD INDEPENDENTLY VERIFY A TRAIN.,印章只能证明车站录入了这一笔。若有列车开出，信号员的行车记录可独立核实。,resources/cases/last_departure.tres
+THE STATION DEPARTURE STAMP HAS NO AUTHORIZED RAILWAY MOVEMENT BEHIND IT.,车站盖了出发章，却没有对应的列车获得行车许可。,resources/cases/last_departure.tres
+THE TRANSFER BELONGS TO THE PASSAGE NETWORK,这次转运走的是通道网络,resources/cases/last_departure.tres
+THE VIEW FACES THE MARKED REPAIR-BAY DOOR. NOBODY PASSES DURING THIS EXCERPT.,画面朝向有标记的维修工位门。这一段无人经过。,resources/cases/broken_display.tres
+THE VIEW INTO THE CABINET IS CLEAR. THE DISPLAY IS EMPTY AND ITS BRACKET IS STILL STRAIGHT.,可以清楚看见柜内。展柜空了，托架仍然笔直。,resources/cases/broken_display.tres
+THE WHITE-CHEVRON TROLLEY AND BD-17 TAG MATCH ACROSS THE 20:55 CORRIDOR AND 20:57 BENCH RECORDINGS. THAT PLACES THE UNIT AT THE REPAIR BENCH BEFORE THE 21:10 CLAIM.,20:55 的走廊录像与 20:57 的维修台录像，拍到了相同的白色人字纹推车和 BD-17 标签。这说明在 21:10 的报告之前，原型就到了维修台。,resources/cases/broken_display.tres
+THE WORKSHOP SUPERVISOR,工坊主管,resources/cases/broken_display.tres
+THIRD PERSON,第三人称,scripts/detective_office.gd
+THIS IS VALE'S ACCOUNT. IT ESTABLISHES THE TIME AND MEANS OF THE ALLEGED THEFT FOR COMPARISON WITH INDEPENDENT OBSERVATIONS.,这是韦尔的说法。报告列出了所谓失窃的时间和手法，可与独立观察相互核对。,resources/cases/broken_display.tres
+THREAD TIED  ·  ,已确认关联  ·  ,ui/office_casework.gd
+TICKET HALL / DEPARTURE BOARD,候车厅 / 发车牌,resources/cases/last_departure.tres
+TICKET HALL / NOTICEBOARD,候车厅 / 公告板,resources/cases/last_departure.tres
+TOOL INSIDE THE CABINET,柜内的工具,resources/cases/broken_display.tres
+TRACE THE PROTOTYPE TO THE BENCH,追查原型如何到了维修台,resources/cases/broken_display.tres
+TRANSFER IDENTIFIERS MATCH,转运编号相符,resources/cases/last_departure.tres
+Talk to staff,与工作人员交谈,scripts/detective_office.gd
+Talk to the archive attendant,与档案管理员交谈,UI and world
+Talk to the maintenance porter,与维修勤杂工交谈,scripts/expedition/expedition_flow.gd
+Telephone / recorded follow-up,电话 / 追问录音,resources/cases/broken_display.tres
+That combination is incomplete or includes an unrelated clue. ,这组线索不完整，或混入了无关的线索。,scripts/casework/investigation_session.gd
+"That's W-3, and yes, that's me at the bench.",那是 W-3，对，维修台边的人也是我。,CASE 001 interview ask_transfer / timed subtitle
+"That's W-3, and yes, that's me at the bench. I can account for how it got there. The broken bracket is a separate thing.",那是 W-3，对，维修台边的人也是我。我能解释东西怎么到那儿的。托架断了是另一回事。,resources/cases/broken_display.tres
+The BD-17 carbon copy and the matching drawer tie the landing to the workshop and the office.,带有 BD-17 的复写件和相同的抽屉，将停靠层与工坊及办公室联系起来。,scripts/expedition/survey_records.gd
+The BD-17 carbon copy ties the landing to the workshop.,带有 BD-17 的复写件将停靠层与工坊联系起来。,scripts/expedition/survey_records.gd
+The Broken Display,破损的展柜,resources/cases/broken_display.tres
+The Floor That Wasn’t There,不存在的楼层,scripts/expedition/survey_records.gd
+The Last Departure,最后一班车,resources/cases/last_departure.tres
+The Passage File,通道档案,Office navigation
+The absence of damage at the reported entry point is independent of the damage to the internal bracket.,所称闯入口没有受损，与柜内托架的损坏是两回事。,resources/cases/broken_display.tres
+The admission supplies intent and explains why the damage and the written account diverge from the recordings.,供认说明了动机，也解释了损坏情况和书面说法为何与录像不符。,resources/cases/broken_display.tres
+The aisle is empty. The interior bracket remains bent.,过道无人。内侧托架仍然弯着。,resources/cases/broken_display.tres
+The bench is clear. A vise and a loose wrench are visible along the back edge.,维修台上没有货物。后沿能看到一台虎钳和一把散放的扳手。,resources/cases/broken_display.tres
+The block register records the line closed at 02:17 and the starter at danger. The control lever carries the matching seal number.,闭塞登记簿记载，02:17 线路封锁，出站信号禁止通行。操纵杆上的铅封编号也相符。,resources/cases/last_departure.tres
+The bracket broke during an approved handover,托架在获批的交接中折断,resources/cases/broken_display.tres
+The bracket was bent with the cabinet already empty. The footage corroborates Vale's admission that the damage and report were intended to conceal the unauthorized move.,托架被弄弯时，展柜已经空了。录像佐证了韦尔的供认：他制造损坏并写下虚假报告，是为了掩盖未经批准的搬移。,resources/cases/broken_display.tres
+The broken bracket is a separate thing.,托架断了是另一回事。,CASE 001 interview ask_transfer / timed subtitle
+The caretaker answers on the workshop line. Choose a question to interview Vale. You can call back whenever you find something new.,看管人接听工坊专线。请选择一个问题访问韦尔。找到新的线索后可以再打过来。,resources/cases/broken_display.tres
+The client photographed the cabinet after the report. Both latch halves are straight and seated. A continuous stripe of inspection paint crosses the latch and its fixings. The bent display bracket is a separate fitting inside the cabinet.,委托人在报告提交后拍下了展柜。柜闩的两半笔直，均固定到位。一道完整的检验漆线横跨柜闩及固定件。弯曲的托架是展柜内另一件独立的部件。,resources/cases/broken_display.tres
+The clock is physical evidence of the platform. A stopped clock cannot independently time a departure.,这座钟是站台存在的实物证据。停走的钟不能独立证明发车时间。,resources/cases/last_departure.tres
+"The damage occurs after the move. The footage shows what Vale did, while the motive requires corroboration.",损坏发生在搬移以后。录像能看出韦尔做了什么，他的动机还需要佐证。,resources/cases/broken_display.tres
+The dispatch cabinet is locked. Check the signal register for the key.,调度柜锁着。检查信号登记簿，找一找钥匙。,scripts/expedition/expedition_flow.gd
+The door has been left ajar. The cabinet recess is obscured by the door from this angle.,柜门虚掩。从这个角度，柜门遮住了里面。,resources/cases/broken_display.tres
+The empty bracket was bent to stage a theft,空柜托架被弄弯以伪造失窃,resources/cases/broken_display.tres
+The evidence supports your conclusion. File the report to close the case.,证据已经支持你的结论。归档报告即可结案。,ui/passage_ledger.gd
+The foyer light is always on. Review and file your findings here.,门厅常亮着灯。可以在这里整理并归档调查发现。,scripts/expedition/destinations.gd
+The hands are stopped at 02:17. A dated isolation tag is wired through the movement housing below the enamel Platform 0 sign.,指针停在 02:17。搪瓷的 0 号站台标牌下，机芯外壳上用铁丝系着一张注明日期的隔离标签。,resources/cases/last_departure.tres
+The latch was forced during a genuine break-in,确实有人闯入并撬开柜闩,resources/cases/broken_display.tres
+"The local sheet was stamped at 02:17. The stopped clock cannot verify the time, and the sealed starter and blocked line rule out an authorized movement on that line.",车站在 02:17 的班次上盖了章。停走的时钟不能核实这个时间，完好的信号杆铅封和线路封锁记录排除了经此线获准行车的可能。,resources/cases/last_departure.tres
+The luggage line repeats the passenger’s counterfoil. It names Lift 04 and the return relay from the earlier survey.,行李记录再次出现乘客的存根编号，并写明了之前勘察时见过的 04 号电梯及返程继电器。,resources/cases/last_departure.tres
+The maintenance relay was open. Closing it energized the return lift from the utility floor.,维修区的继电器原本断开。合上之后，维修层的返程电梯恢复了供电。,scripts/expedition/survey_records.gd
+The marked load can be matched across the corridor and repair-bay recordings.,凭标记可以在走廊和维修工位的录像中辨认出同一件货物。,resources/cases/broken_display.tres
+"The matching chip gives you a second point of comparison, independent of the workshop paperwork.",相同的缺口提供了第二项对照，独立于工坊的书面记录。,scripts/expedition/survey_records.gd
+"The matching transfer links the passenger’s docket to the passage network. It records a valise, without saying what happened to the passenger.",匹配的转运记录将乘客的凭单与通道网络联系起来。账簿记录了一只手提箱，却没有交代乘客的去向。,resources/cases/last_departure.tres
+The night register was kept at this desk.,夜班登记簿就放在这张桌子上。,scripts/detective_office.gd
+The number appears where a conventional lift could never stop. The marking alone can't identify a shaft.,这个号码出现在普通电梯根本无法停靠的位置。仅凭标牌不能认定那里有井道。,scripts/expedition/survey_records.gd
+The numbered platform and issued ticket establish a place that the railway’s public plan depicts as a wall.,站台编号和已签发的车票证明这个地方确实存在，铁路公示图却将这里画成了一堵墙。,resources/cases/last_departure.tres
+The only desk in the hall has the same chipped brass drawer pull as the one in your office.,走廊里仅有的一张桌子，抽屉的黄铜拉手和办公室那张一样，缺了同一个角。,scripts/expedition/survey_records.gd
+The original CASE 001 enclosure.,案件 001 的原始随附材料。,scripts/detective_office.gd
+"The person on camera had key access, and the prototype was still inside at this point.",录像里的人持有钥匙，当时原型还在柜中。,resources/cases/broken_display.tres
+The profile was restored from its last readable copy.,已从上一个可读副本恢复档案。,scripts/casework/detective_profile.gd
+"The public map lists platforms 1 and 2. Where the doorway ahead leads to the edge of Platform 0, the plan shows a retaining wall.",公示图列出了 1、2 号站台。正前方的门明明通往 0 号站台边缘，图上却画着一堵挡土墙。,resources/cases/last_departure.tres
+The railway cannot verify the departure,铁路记录无法证实出发,resources/cases/last_departure.tres
+The rear door remains ajar after the trolley passes. The corridor is clear again.,推车经过后，后门仍虚掩着。走廊再次空了下来。,resources/cases/broken_display.tres
+The recording places the prototype inside the workshop thirteen minutes before the claimed theft.,录像表明，在所谓盗窃发生前十三分钟，原型就在工坊里。,resources/cases/broken_display.tres
+"The report names the latch as the point of force. The photo shows intact fixings, and the earlier recording shows Vale use a key. The bent inner bracket does not support the reported point of entry.",报告说撬动的是柜闩。照片里固定件完好，较早的录像也显示韦尔用的是钥匙。弯曲的内托架无法证明有人从柜闩处撬入。,resources/cases/broken_display.tres
+"The request identifies the object, the planned equipment and the caretaker's reason to consider moving it. Approval had been deferred.",申请单说明了物件、原定使用的工具，以及看管人为何想移动它。批准此前已被暂缓。,resources/cases/broken_display.tres
+The return circuit still needs a field test.,返程电路仍需现场测试。,scripts/expedition/destinations.gd
+The return docket,返程转运凭单,scripts/casework/passage_file.gd
+The return lift has no power. Follow the conduit to relay R–04.,返程电梯还没电。沿管线去找继电器 R–04。,scripts/expedition/expedition_flow.gd
+The return relay,返程继电器,scripts/detective_office.gd
+The same counterfoil number should appear on any luggage sent with this passenger.,与这位乘客同行的行李记录上，应当也有相同的存根编号。,resources/cases/last_departure.tres
+The stamp attests to a local entry. A movement record from the signalman would independently verify a train.,印章只能证明车站录入了这一笔。若有列车开出，信号员的行车记录可独立核实。,resources/cases/last_departure.tres
+The station departure stamp has no authorized railway movement behind it.,车站盖了出发章，却没有对应的列车获得行车许可。,resources/cases/last_departure.tres
+The station records still need to be reconciled.,车站记录还有待相互核对。,scripts/expedition/destinations.gd
+The stores inventory,库房清册,scripts/detective_office.gd
+The supervisor told me to wait until morning.,主管让我等到早上。,CASE 001 interview ask_request / timed subtitle
+"The three field notes identify Maintenance. Take lift 04, trace the conduit to R–04, and file the relay observation when you return.",三份现场笔记已指明维修区的位置。搭乘 04 号电梯前往，沿管线找到 R–04，回来后归档继电器记录。,ui/passage_ledger.gd
+The transfer belongs to the passage network,这次转运走的是通道网络,resources/cases/last_departure.tres
+The unit is still in the repair bay.,原型还在维修工位。,CASE 001 interview confront / timed subtitle
+The unmapped landing,图上没有的停靠层,scripts/casework/passage_file.gd
+The view faces the marked repair-bay door. Nobody passes during this excerpt.,画面朝向有标记的维修工位门。这一段无人经过。,resources/cases/broken_display.tres
+The view into the cabinet is clear. The display is empty and its bracket is still straight.,可以清楚看见柜内。展柜空了，托架仍然笔直。,resources/cases/broken_display.tres
+The white-chevron trolley and BD-17 tag match across the 20:55 corridor and 20:57 bench recordings. That places the unit at the repair bench before the 21:10 claim.,20:55 的走廊录像与 20:57 的维修台录像，拍到了相同的白色人字纹推车和 BD-17 标签。这说明在 21:10 的报告之前，原型就到了维修台。,resources/cases/broken_display.tres
+The workshop built a concealed annex,工坊修建了秘密附楼,scripts/expedition/survey_records.gd
+The workshop copy,工坊复写件,scripts/casework/passage_file.gd
+The workshop supervisor,工坊主管,resources/cases/broken_display.tres
+These clues belong together. Reconsider what kind of relationship they establish.,这些线索确有联系。再想一想，它们证明的是哪种关联。,scripts/casework/investigation_session.gd
+These two records do not establish a cross-case link. Look for a shared identifier in the source text.,这两份记录无法建立跨案关联。请在原文里找一找共有的编号。,scripts/casework/passage_file.gd
+This drawer is empty.,这个抽屉是空的。,ui/case_papers.gd
+This is Vale's account. It establishes the time and means of the alleged theft for comparison with independent observations.,这是韦尔的说法。报告列出了所谓失窃的时间和手法，可与独立观察相互核对。,resources/cases/broken_display.tres
+This minute falls outside the usable export.,此时段超出可用录像的范围。,ui/surveillance_review.gd
+This passage is unavailable.,这条通道无法通行。,scripts/expedition/expedition_flow.gd
+This profile was written by a newer version. Saving is paused.,此档案由较新版本写入，已暂停保存。,scripts/casework/detective_profile.gd
+This release uses the illustrated CCTV records.,本版本使用监控图示记录。,UI and world
+Thread  /  ,关联  /  ,ui/investigation_panel.gd
+Ticket hall / departure board,候车厅 / 发车牌,resources/cases/last_departure.tres
+Ticket hall / noticeboard,候车厅 / 公告板,resources/cases/last_departure.tres
+Tie thread,确认关联,ui/office_casework.gd
+Tied threads will leave a note here.,已确认的关联会在这里留下笔记。,ui/thread_board.gd
+Timeline reconstruction,事件顺序还原,scripts/casework/investigation_scoring.gd
+Tool inside the cabinet,柜内的工具,resources/cases/broken_display.tres
+Trace the 02:17 departure.,调查 02:17 的班次。,scripts/expedition/expedition_flow.gd
+Trace the prototype to the bench,追查原型如何到了维修台,resources/cases/broken_display.tres
+Trackside under the canopy.,雨棚下的站台一侧。,scripts/detective_office.gd
+Trainee Detective,见习侦探,scripts/casework/detective_profile.gd
+Transcribe the shared marking,抄录共有的标记,ui/office_casework.gd
+Transfer identifiers match,转运编号相符,resources/cases/last_departure.tres
+Turn off the radio,关闭收音机,scripts/detective_office.gd
+Turn on the radio,打开收音机,scripts/detective_office.gd
+USABLE EXPORT 20:50-20:54 AND 21:02-21:06.,可用录像：20:50–20:54、21:02–21:06。,resources/cases/broken_display.tres
+USABLE EXPORT 20:53-20:57.,可用录像：20:53–20:57。,resources/cases/broken_display.tres
+USABLE EXPORT 20:55-21:01.,可用录像：20:55–21:01。,resources/cases/broken_display.tres
+Unanswered,尚未回答,UI and world
+Unfiled,未归档,Release report and navigation
+Unfiled evidence,尚未归档的证据,ui/investigation_report_view.gd
+Unresolved,待查证,Atlas legend
+Usable export 20:50-20:54 and 21:02-21:06.,可用录像：20:50–20:54、21:02–21:06。,resources/cases/broken_display.tres
+Usable export 20:53-20:57.,可用录像：20:53–20:57。,resources/cases/broken_display.tres
+Usable export 20:55-21:01.,可用录像：20:55–21:01。,resources/cases/broken_display.tres
+Use casework terminal,使用案件终端,Interaction prompt
+Use distinct clues from your evidence file.,请在证据档案中选择彼此不同的线索。,scripts/casework/investigation_session.gd
+Use the camera numbers to orient the three workshop exports.,请按摄像头编号辨认工坊的三路录像。,ui/office_reader.gd
+Use the key from the night register to open the dispatch cabinet.,用夜班登记簿里的钥匙打开调度柜。,ui/passage_ledger.gd
+"VALE ADMITS MOVING BD-17 TO THE REPAIR BENCH WITHOUT APPROVAL, BENDING THE EMPTY BRACKET AND FILING THE BREAK-IN STORY TO CONCEAL THE MOVE.",韦尔承认未经批准将 BD-17 移到维修台，之后弄弯空展柜的托架，再谎报有人破门行窃，以掩盖擅自搬移的事实。,resources/cases/broken_display.tres
+VALE HAS LEFT THE SHOT. THE SAME UNIT REMAINS ON THE BENCH FOR THE REST OF THE EXPORT.,韦尔已离开画面。余下的录像里，同一件原型一直留在维修台上。,resources/cases/broken_display.tres
+VALE LEVERS THE INTERNAL BRACKET. THE FIXTURE BENDS INSIDE THE ALREADY-EMPTY DISPLAY.,韦尔用工具撬动内侧托架。托架在已经空了的展柜内弯折。,resources/cases/broken_display.tres
+VALE OPENED THE CABINET WITH A KEY,韦尔用钥匙打开了展柜,resources/cases/broken_display.tres
+VALE PUSHES WHITE-CHEVRON TROLLEY W-3 TOWARD THE BAY. THE OBJECT ON IT CARRIES THE BD-17 TAG.,韦尔推着带白色人字纹的 W-3 向维修工位走去。车上的物件挂着 BD-17 的标签。,resources/cases/broken_display.tres
+VALE SETS THE TAGGED BD-17 UNIT ON THE BENCH NEXT TO TROLLEY W-3.,韦尔把带标签的 BD-17 放到维修台上，旁边就是 W-3 推车。,resources/cases/broken_display.tres
+VALE TURNS A KEY IN THE LATCH AND OPENS THE OCCUPIED CABINET. THE INNER BRACKET REMAINS STRAIGHT.,韦尔转动柜闩里的钥匙，打开仍放有原型的展柜。柜内托架仍然笔直。,resources/cases/broken_display.tres
+VALE'S FOLLOW-UP ADMISSION,韦尔在追问中的供认,resources/cases/broken_display.tres
+"Vale admits moving BD-17 to the repair bench without approval, bending the empty bracket and filing the break-in story to conceal the move.",韦尔承认未经批准将 BD-17 移到维修台，之后弄弯空展柜的托架，再谎报有人破门行窃，以掩盖擅自搬移的事实。,resources/cases/broken_display.tres
+Vale has left the shot. The same unit remains on the bench for the rest of the export.,韦尔已离开画面。余下的录像里，同一件原型一直留在维修台上。,resources/cases/broken_display.tres
+Vale levers the internal bracket. The fixture bends inside the already-empty display.,韦尔用工具撬动内侧托架。托架在已经空了的展柜内弯折。,resources/cases/broken_display.tres
+Vale opened the cabinet with a key,韦尔用钥匙打开了展柜,resources/cases/broken_display.tres
+Vale pushes white-chevron trolley W-3 toward the bay. The object on it carries the BD-17 tag.,韦尔推着带白色人字纹的 W-3 向维修工位走去。车上的物件挂着 BD-17 的标签。,resources/cases/broken_display.tres
+Vale sets the tagged BD-17 unit on the bench next to trolley W-3.,韦尔把带标签的 BD-17 放到维修台上，旁边就是 W-3 推车。,resources/cases/broken_display.tres
+Vale turns a key in the latch and opens the occupied cabinet. The inner bracket remains straight.,韦尔转动柜闩里的钥匙，打开仍放有原型的展柜。柜内托架仍然笔直。,resources/cases/broken_display.tres
+Vale's follow-up admission,韦尔在追问中的供认,resources/cases/broken_display.tres
+"WASD move · Shift run · Mouse look
+E interact · V change perspective · Esc back/settings","WASD 移动 · Shift 奔跑 · 鼠标转动视角
+E 互动 · V 切换视角 · Esc 返回或打开设置",UI and world
+WHAT DID YOU REPORT AT 21:10?,你在 21:10 报告了什么？,resources/cases/broken_display.tres
+WHAT HAPPENED TO BD-17?,BD-17 怎么了？,resources/cases/broken_display.tres
+WHITE-CHEVRON TROLLEY,白色人字纹推车,resources/cases/broken_display.tres
+WHO WAS RESPONSIBLE?,谁负有责任？,resources/cases/broken_display.tres
+WITNESS,证人,UI and world
+"WORKSHOP
+BD-17","工坊
+BD-17",scripts/expedition/expedition_level.gd
+WORKSHOP CARETAKER,工坊看管人,resources/cases/broken_display.tres
+WORKSHOP FILES,工坊档案,ui/case_papers.gd
+WORKSHOP LINE,工坊专线,ui/interview_view.gd
+Water is ready · Take the cup,水烧好了 · 拿起杯子,scripts/office_amenities.gd
+What did you report at 21:10?,你在 21:10 报告了什么？,resources/cases/broken_display.tres
+What happened to BD-17?,BD-17 怎么了？,resources/cases/broken_display.tres
+What happened to the passengers and objects in transit?,经由通道转运的乘客和物件最后去了哪里？,ui/office_casework.gd
+Wheel zoom · Drag to pan,滚轮缩放 · 拖动查看,ui/case_papers.gd
+Where did the passenger and the recorded luggage end up?,乘客和账簿里记载的行李最后去了哪里？,scripts/expedition/destinations.gd
+White-chevron trolley,白色人字纹推车,resources/cases/broken_display.tres
+"Who copied the maintenance records, and why do route marks recur?",是谁复写了维修记录？为何相同的线路编号反复出现？,ui/office_casework.gd
+Who designed the network?,是谁设计了这套通道网络？,ui/office_casework.gd
+Who installed the return circuit?,是谁安装了返程电路？,scripts/expedition/destinations.gd
+Who was responsible?,谁负有责任？,resources/cases/broken_display.tres
+Why does Lift 04 reach rooms outside the building plan?,04 号电梯为何能到达建筑平面图上没有的房间？,ui/office_casework.gd
+Working deductions,推论工作区,ui/thread_board.gd
+Working evidence folio,工作证据册,ui/office_reader.gd
+Workshop Maintenance,《工坊维护手册》,scripts/detective_office.gd
+Workshop archive,工坊档案,ui/investigation_panel.gd
+Workshop caretaker,工坊看管人,resources/cases/broken_display.tres
+Workshop export missing,缺少工坊录像,ui/surveillance_review.gd
+Workshop export missing. Open Case illustrations to continue.,缺少工坊录像。打开「案件图示」即可继续。,Release review
+Workshop plan,工坊平面图,ui/office_reader.gd
+Workshop. Rowan Vale speaking.,这里是工坊，我是罗恩·韦尔。,ui/interview_view.gd
+Write and submit the investigation report at your desk.,回到办公桌，撰写并提交调查报告。,ui/case_objective_hud.gd
+Write report,撰写报告,ui/case_papers.gd
+YELLOW HALLS,黄厅,scripts/expedition/destinations.gd
+Yellow Halls,黄厅,scripts/expedition/destinations.gd
+Yellow Halls / lift survey,黄厅 / 电梯勘察,scripts/casework/passage_file.gd
+Yellow Halls is a renumbered floor,黄厅是重新编号的一层,scripts/expedition/survey_records.gd
+Your evidence file is empty.,证据档案还是空的。,ui/investigation_report_view.gd
+Your notebook is empty. File an observation to keep it here.,笔记本还是空的。将现场发现归档，就能在这里查阅。,ui/investigation_panel.gd
+—   NO RECORDING   —,—   无录像   —,ui/surveillance_review.gd
+←   RETURN TO 04,←   返回 04 号电梯,scripts/expedition/expedition_level.gd
+←/→  Choose question    E  Ask,←/→  选择问题    E  提问,ui/interview_view.gd
+◆   Observation filed,◆   观察已归档,ui/surveillance_review.gd
+◇   Bookmark observation,◇   标记观察,ui/surveillance_review.gd
+◇   No observation to file,◇   此处无可归档的观察,ui/surveillance_review.gd

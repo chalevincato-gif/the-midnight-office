@@ -1,0 +1,48 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://scripts/character/detective_character.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/characters/detective/detective-rigged.glb" id="2"]
+[ext_resource type="AudioStream" path="res://assets/audio/footstep.wav" id="3"]
+
+[sub_resource type="CapsuleShape3D" id="PlayerCapsule"]
+radius = 0.31
+height = 1.78
+
+[sub_resource type="SphereShape3D" id="CameraSphere"]
+radius = 0.18
+
+[node name="DetectiveCharacter" type="CharacterBody3D"]
+floor_snap_length = 0.22
+collision_layer = 2
+collision_mask = 1
+script = ExtResource("1")
+
+[node name="Body" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.89, 0)
+shape = SubResource("PlayerCapsule")
+
+[node name="Model" parent="." instance=ExtResource("2")]
+rotation = Vector3(0, 3.1415927, 0)
+
+[node name="Orbit" type="Node3D" parent="."]
+top_level = true
+
+[node name="SpringArm3D" type="SpringArm3D" parent="Orbit"]
+collision_mask = 1
+shape = SubResource("CameraSphere")
+spring_length = 3.45
+margin = 0.12
+
+[node name="Camera3D" type="Camera3D" parent="Orbit/SpringArm3D"]
+current = true
+fov = 57.0
+near = 0.08
+
+[node name="AnimationTree" type="AnimationTree" parent="."]
+active = false
+
+[node name="Footsteps" type="AudioStreamPlayer3D" parent="."]
+position = Vector3(0, 0.09, 0)
+stream = ExtResource("3")
+volume_db = -14.0
+max_distance = 9.0

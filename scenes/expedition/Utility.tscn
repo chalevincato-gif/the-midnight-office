@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/expedition/expedition_level.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/expedition/utility_kit.glb" id="2"]
+
+[sub_resource type="Environment" id="UtilityEnvironment"]
+background_mode = 1
+background_color = Color(0.053, 0.064, 0.067, 1)
+ambient_light_source = 3
+ambient_light_color = Color(0.68, 0.73, 0.8, 1)
+ambient_light_energy = 0.42
+reflected_light_source = 2
+
+[node name="Maintenance" type="Node3D"]
+script = ExtResource("1")
+kit = ExtResource("2")
+plan = PackedStringArray("########", "####R..#", "##...###", "##..####", "###..###", "###.####", "###L####", "########")
+industrial = true
+atmosphere = SubResource("UtilityEnvironment")

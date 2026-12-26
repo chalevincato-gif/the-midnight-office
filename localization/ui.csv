@@ -1,0 +1,47 @@
+keys,en,zh_CN,_context
+SETTINGS_TITLE,Office settings,办公室设置,Pause panel heading
+SETTINGS_MASTER,Master,总音量,Slider
+SETTINGS_RAIN,Ambience,环境音,Slider
+SETTINGS_EFFECTS,Effects,音效,Slider
+SETTINGS_MUSIC,Music,音乐,Slider
+SETTINGS_LANGUAGE,Language,语言,Language selector
+SETTINGS_RESUME,Resume  ·  Esc,继续  ·  Esc,Pause panel navigation
+UI_ATLAS,Passage Atlas,通道图册,Office navigation
+UI_BOARD,Evidence wall,证据墙,Office navigation
+UI_FILE,The Passage File,通道档案,Office navigation
+UI_CAREER,Detective progression,侦探履历,Office navigation
+UI_CLOSE,Close · Esc,关闭 · Esc,Office navigation
+UI_LEDGER,Case ledger,案件登记簿,Office navigation
+UI_READER_PUT_AWAY,Put away  ·  Esc,收起  ·  Esc,Document viewer navigation
+UI_LOCATION_CONFIRMED,Confirmed,已确认,Atlas legend
+UI_LOCATION_UNRESOLVED,Unresolved,待查证,Atlas legend
+PROMPT_MAIN_DESK,Open case folder,打开案件文件夹,Interaction prompt
+PROMPT_ARCHIVE,Open workshop files,打开工坊档案,Interaction prompt
+PROMPT_TELEPHONE,Lift receiver,拿起听筒,Interaction prompt
+PROMPT_EVIDENCE_BOARD,Examine evidence wall,查看证据墙,Interaction prompt
+PROMPT_PASSAGE_ATLAS,Open the Passage Atlas,展开通道图册,Interaction prompt
+PROMPT_DESK_SEAT,Sit at the desk,在办公桌前坐下,Interaction prompt
+PROMPT_CCTV_SEAT,Sit at the monitors,在监视器前坐下,Interaction prompt
+PROMPT_LOUNGE_SEAT,Sit on the sofa,在沙发上坐下,Interaction prompt
+PROMPT_ARCHIVE_SEAT,Sit at the reading table,在阅览桌前坐下,Interaction prompt
+PROMPT_COMPUTER,Use casework terminal,使用案件终端,Interaction prompt
+PROMPT_DESK_DRAWER,Open desk drawer,打开办公桌抽屉,Interaction prompt
+PROMPT_WORKSHOP_PLAN,Examine the workshop plan,查看工坊平面图,Interaction prompt
+PROMPT_TABLE_EVIDENCE,Review filed evidence,查看已归档的证据,Interaction prompt
+PROMPT_OLD_FILES,Open closed records,打开已结档案,Interaction prompt
+PROMPT_OFFICE_NOTICES,Read office notices,阅读办公室公告,Interaction prompt
+PROMPT_FIELD_ARCHIVE,Open the field collection,打开现场资料集,Interaction prompt
+PROMPT_RANK_RECORD,Read the detective service record,查看侦探履历,Interaction prompt
+PROMPT_SERVICE_LIFT,Call the service lift,呼叫工作电梯,Interaction prompt
+NOTICE_TITLE,Office notices,办公室公告,Notice board
+NOTICE_LATE_SHIFT,Late shift,夜班提醒,Notice board
+NOTICE_SHIFT_BODY,Return the keys to the brass hook. The reading lamp can stay on until the last file is put away.,请将钥匙挂回黄铜挂钩。最后一份文件归位前可以开着阅览灯。,Notice board
+NOTICE_FIELD_COPIES,Field copies,现场资料副本,Notice board
+NOTICE_COPIES_BODY,Keep a copy of interesting notices when you revisit a landing. At the archive counter you can read and sleeve the copies you bring back.,重访各楼层时可保留一份有意思的公告副本。回到档案柜台后可以阅读副本并装入文件套。,Notice board
+COLLECTION_TITLE,Field collection,现场资料集,Optional archive
+COLLECTION_REGISTER,Collection register,收藏登记表,Optional archive
+COLLECTION_COUNT,%d of %d field copies filed · %d sleeved,现场资料已归档 %d / %d 份 · 已装套 %d 份,Preserve the three %d fields
+COLLECTION_SLEEVE,Sleeve this copy,装入文件套,Optional archive action
+COLLECTION_SLEEVED,Filed in a sleeve,已装入文件套,Optional archive status
+COLLECTION_FIELD,FIELD COLLECTION,现场资料,Optional field inspection
+COLLECTION_KEEP,Keep a copy,保留副本,Optional field inspection action

@@ -1,0 +1,302 @@
+keys,zh_CN
+THE MIDNIGHT,午夜
+OFFICE,事务所
+The office is open. It should be empty.,事务所还开着门。按理说里面应该没人。
+Start Shift,开始值班
+Review shift briefing,查看值班须知
+Spot a change. Aim at it and press E to report.,发现变化后对准目标并按 E 报告。
+Aim at Lift 04 and press E to choose a floor.,对准 04 号电梯并按 E 选择楼层。
+Return to G after the fifth report.,提交第五份报告后返回 G 层。
+←   04  /  RETURN,←   04 号电梯
+Statistics,统计
+Settings,设置
+Exit,退出
+Night shift briefing,夜班须知
+WASD to move  ·  Mouse to look,WASD 移动  ·  鼠标观察
+Shift to walk faster  ·  Esc to pause,Shift 快走  ·  Esc 暂停
+Aim at an unusual object and press E.,对准异常物品并按 E 上报。
+"F uses the radio, kettle and handover note.",按 F 使用收音机、水壶或查看交班便笺。
+File five reports before the clock runs out.,在时间结束前上报五处异常。
+Three false reports end the shift.,误报三次即结束值班。
+Practice filed. The coffee has landed.,练习报告已归档。咖啡已安全着陆。
+Try the practice report,练习上报
+Main menu,主菜单
+On a break,休息中
+Resume,继续值班
+Master volume,主音量
+Mouse sensitivity,鼠标灵敏度
+Account,账号
+Sign in to sync your completed shifts.,登录后可同步已结束的值班记录。
+Synced shifts,已同步班次
+Back,返回
+Shift cleared,夜班完成
+Too many false reports,误报次数过多
+Time ran out,值班时间已到
+Score,得分
+Reports,正确上报
+Strikes,误报
+Best streak,最高连报
+Time,用时
+Shift level,夜班等级
+Seed,随机种子
+This device could not save your progress.,此设备无法保存进度。
+Start another shift,再值一班
+Shift statistics,值班统计
+This device,本机记录
+Shifts,值班次数
+High score,最高分
+Last played,上次值班
+Practice report,上报练习
+Aim at the floating mug and press E.,对准漂浮的咖啡杯并按 E。
+Remaining,待上报
+Observe the office,观察事务所
+Something has changed,有东西变了
+Check,请查看
+E  File report,E  上报
+Detective’s desk,侦探办公桌
+Lounge,休息区
+Surveillance bay,监控区
+Archive,档案室
+The chair has turned around.,椅子转了个身。
+The supply drawer opened itself.,文具抽屉自己打开了。
+The coffee has achieved lift-off.,咖啡正式起飞了。
+The coffee crossed the table.,咖啡杯溜到了桌子另一边。
+A case file is hovering.,一份案卷悬在半空。
+The archive drawer is filing itself.,档案抽屉在自行归档。
+The green handbook is missing.,绿色手册不见了。
+The handbook brought a copy.,手册带来了一本分身。
+The monitors are requesting leave.,监视器正在请假。
+The receiver answered itself.,听筒自己接了电话。
+The lounge lamp is breathing.,休息区的灯在呼吸。
+The board posted a very unusual memo.,公告板贴出了一份奇怪的通知。
+The review chair got a promotion.,监控椅升职了，块头也变大了。
+The clerk is working upside down.,档案员正倒挂着办公。
+MEMO,通知
+The building has requested,本楼申请
+its own office.,一间专属办公室。
+OUT TO LUNCH,午休中
+— Monitor 02,—— 02 号监视器
+Aim at a nearby office object to file a report.,请对准附近的办公物品再上报。
+−30  ·  Object is behaving normally.,−30  ·  该物品一切正常。
+Switch on the radio,打开收音机
+Switch off the radio,关闭收音机
+Read the handover note,查看交班便笺
+Heat the kettle,烧水
+Kettle is warming,水壶正在烧水
+Water is ready · Take the cup,水烧好了 · 倒杯热水
+The late broadcast is on.,深夜节目开始了。
+The radio is quiet.,收音机已关闭。
+A cup for the night shift.,给夜班倒杯热水。
+Spare key on the hook. I left the kettle full.,备用钥匙在挂钩上，水壶已经加满了。
+NIGHT HANDOVER,夜班交接
+DECEMBER,十二月
+NIGHT OFFICE,夜间事务所
+RING ONCE,请按铃一次
+NIGHT WATCH,夜间监控
+EAST HALL,东侧走廊
+SHOWROOM,陈列室
+WORKSHOP,工坊
+City window,临街窗户
+The archive clock is giving time back.,档案室的时钟把时间倒回去了。
+Channel 02 is broadcasting upside down.,02 号监视器的画面倒过来了。
+The rain is falling into the sky.,雨滴正往天上落。
+The city has put its windows in formation.,城里的窗灯排起了队形。
+Office Shift,仅巡查事务所
+Aim at Lift 04 and press E to pick a floor.,对准 04 号电梯并按 E 选择楼层。
+Return to G after filing all five reports.,上报五处异常后，返回 G 层交班。
+Review your assignment and take Lift 04.,查看巡查任务，乘坐 04 号电梯。
+Aim at a nearby object to file a report.,请对准附近的物品再上报。
+Marrow Fen Station,马罗芬站
+Assigned,需巡查
+Inspected,已巡查
+Hub,总部
+Arrived at %s.,已到达%s。
+E  Open Lift 04,E  打开 04 号电梯
+To inspect: %s,待巡查：%s
+Return to G,返回 G 层
+Take Lift 04 back to the office to file the shift.,乘 04 号电梯返回事务所交班。
+Inspect this floor,巡查本层
+Take Lift 04 to an assigned floor,乘 04 号电梯前往指定楼层
+The corridor sign points below the building.,走廊指示牌指向了大楼下方。
+A second Lift 04 has appeared in a solid wall.,实墙上出现了第二部 04 号电梯。
+A fluorescent fixture is breathing violet.,日光灯正一明一暗地泛着紫光。
+The return feed is carrying power backwards.,回程供电管线正在逆向输送电力。
+The isolated relay is throwing itself.,断电的继电器拨杆自己跳动了。
+The stores trolley has left the floor.,物料推车离开了地面。
+Every train is now arriving yesterday.,每趟列车都改为昨天到站。
+The platform ticket is floating above the bench.,站台票漂浮在长椅上方。
+The locked dispatch cabinet is opening itself.,上锁的调度柜自己打开了。
+B1   ↓   BELOW THIS FLOOR,B1   ↓   本层下方
+LIVE / BREAKER OPEN,带电 / 断路器已断开
+ALL TRAINS ARRIVE,所有列车均于
+YESTERDAY,昨日到站
+Press E at Lift 04 to visit your assigned floors.,对准 04 号电梯按 E，前往指定楼层。
+Lift 04,04 号电梯
+Floor clear · Take Lift 04,本层巡查完毕 · 请乘 04 号电梯
+Five reports filed. Return to G via Lift 04.,五处异常已上报。请乘 04 号电梯返回 G 层。
+All five reports filed at the office.,五份报告均已在事务所归档。
+04  /  RETURN   →,04 号电梯   →
+↓   04  /  RETURN,↓   04 号电梯
+HANDBOOK,工作手册
+LIVE,带电
+BREAKER OPEN,断路器已断开
+Reports to file,上报目标
+Time limit,值班时限
+Strike limit,误报上限
+%d to file,需上报 %d 处
+Use Lift 04 for the assigned floors. File the shift at G.,乘坐 04 号电梯巡查指定楼层，回到 G 层交班。
+WASD move  ·  Mouse look  ·  V change view,WASD 移动  ·  鼠标观察  ·  V 切换视角
+Shift walk faster  ·  Esc pause,Shift 快走  ·  Esc 暂停
+Shift report,值班报告
+Final score,最终得分
+False reports,误报次数
+Strikes left,剩余容错
+Floors visited,到访楼层
+Return to office,返回事务所
+Time left,剩余时间
+Next floor,下一楼层
+Floor clear,本层巡查完毕
+%d open on this floor,本层还有 %d 处待上报
+Report filed,异常已上报
+Strike recorded,已记一次误报
+Streak ×%d,连续正确 ×%d
+This anomaly was already filed.,这处异常已上报过。
+Already filed,已上报
+Object is behaving normally.,这个物品没有异常。
+E  Return to G,E  返回 G 层
+%d open,待上报 %d 处
+Cleared,已巡查完毕
+Filing desk,交班处
+File shift here,在此交班
+Choose a floor with open reports.,请选择仍有异常待上报的楼层。
+A false or repeat report costs one strike.,误报或重复上报都会消耗一次容错。
+Patrol by Lift 04. Return to G after the fifth report.,乘 04 号电梯巡查。上报第五处异常后返回 G 层。
+Strike limit reached,已达误报上限
+All five reports filed.,五处异常均已上报。
+The clock expired before the fifth report.,值班时间已到，未能完成五处上报。
+Correct reports,正确上报
+Duty time,值班用时
+Off assignment,未安排巡查
+Select G to file the shift.,请选择 G 层交班。
+Choose a destination. The shift clock is paused.,请选择楼层。值班计时已暂停。
+ARCHIVE  /  NIGHT DESK,档案室  /  夜班台
+Arthur Bell,亚瑟·贝尔
+Mr. Marsh,马什先生
+Waiting passenger,候车乘客
+Talk to %s,与%s交谈
+Leave your reports with me. I'll see that they're filed.,报告交给我吧。我会把它们归档。
+"The kettle should still be full. You've earned a cup.","水壶里应该还有水。忙了一晚，喝杯茶吧。"
+Back on rounds? I'll keep the desk lamp on.,又要去巡查了？我给你留着台灯。
+Last shift filed everything under M. I'm still sorting it out.,上一班把文件全归在字母 M 底下了。我还在重新整理。
+I put the old ledgers by the shelves. They go back further than I do.,旧登记簿放在书架旁了。它们比我来得还早。
+I check the contacts before I touch the cabinet.,动柜子之前，我会先检查触点。
+I keep a spare pencil in the stores. The checklist always outlasts the first one.,库房里备了支铅笔。每次清单还没填完，第一支就用完了。
+You can hear the fan settle once it's up to speed.,风扇转稳了，声音就平顺了。
+That's the through service. Mine stops here a little later.,那是直通车。我要等的那班晚些才停这里。
+I thought that was mine for a moment. I can wait.,刚才还以为是我那班呢。我再等等。
+I'm waiting for the stopping service. It takes its time this late.,我在等站站停的那班。这么晚了，车开得慢。
+I used to wait inside. Out here you can hear the trains coming.,以前我在屋里等。在这儿，车还没进站就能听见。
+"I'll stay here a while. The booking hall's warmer, if you need it.","我再在这儿站一会儿。要是冷，售票厅里暖和些。"
+PA  ·  Stand clear of the platform edge. A train is approaching.,广播  ·  列车即将进站，请远离站台边缘。
+PA  ·  The through service is departing.,广播  ·  直通列车即将驶离。
+Put the latest sheets on top. I'll sort them by floor.,把最新的报告放在最上面吧。我会按楼层归档。
+"Rain again. At least it's quiet enough to hear the pages turn.","又下雨了。好在这儿够安静，连翻页声都听得见。"
+Lift 04 has a separate feed. I'll finish my checks here.,04 号电梯有独立供电。我还得把这儿检查完。
+That's the extractor winding up. It settles in a moment.,排风机刚启动。一会儿声音就稳了。
+You can feel it through the paving as it pulls away.,车开走时，脚下的站台都会跟着震。
+"After midnight, I tell the time by which train I can hear.",过了午夜，听到哪班车经过，我就知道大概几点了。
+That one's gone. Mine's still due.,这班走了。我要等的那班还没来。
+Standard Shift,标准值班
+Full Circuit,全楼巡查
+Precision Shift,精准值班
+Extended Shift,延长值班
+Daily Challenge,每日挑战
+File reports on all four floors.,巡查四个楼层并提交报告。
+Two strikes end the shift. Accurate reports pay more.,误报两次即结束值班。正确报告可获更高分数。
+Seven minutes to explore. Standard scoring.,七分钟自由巡查，采用标准计分。
+Local challenge date,挑战日期（本地）
+The same date gives the same route. First clear earns credit.,同一天的巡查安排相同。首次完成计入进度。
+The date changed. Review the new assignment.,日期已变更。请查看新的值班安排。
+100 pts per report · −30 for a mistake,正确报告 +100 分 · 误报 −30 分
+120 pts per report · −45 for a mistake,正确报告 +120 分 · 误报 −45 分
+Up to +30 for speed. +15 per prior report in a streak.,及时上报最多加 30 分，连对期间每份先前的正确报告再加 15 分。
+E report · F interact · V view · WASD move · Esc pause,E 上报 · F 互动 · V 切换视角 · WASD 移动 · Esc 暂停
+SHIFT LEDGER,值班登记簿
+Shift ledger,值班登记簿
+Open the shift ledger,打开值班登记簿
+Accuracy,准确率
+Milestones earned,达成的里程碑
+Daily replay recorded. Completion credit already filed.,本次重玩已记录。今日完成进度已入档。
+Recent shifts,近期值班记录
+Personal bests,个人最佳
+Daily records,每日挑战记录
+Milestones,里程碑
+Earned,已达成
+In progress,进行中
+Close ledger,合上登记簿
+No shifts filed in this section yet.,本页暂无值班记录。
+None this shift,本班未达成
+Previous,上一页
+Next,下一页
+First Watch,初次值班
+Complete a shift.,完成一次值班。
+Clean Sheet,零误报
+Complete a shift without a false report.,完成一次值班且没有误报。
+Steady Run,连胜五班
+Complete five consecutive shifts.,连续完成五次值班。
+All Floors,走遍全楼
+Visit all four floors across your shifts.,在值班期间到访全部四个楼层。
+Circuit Filed,全楼归档
+Complete a Full Circuit.,完成一次全楼巡查。
+Daily Watch,今日值班
+Complete a Daily Challenge.,完成一次每日挑战。
+Catalogue Complete,异常全录
+Correctly report all 27 anomalies.,正确上报全部 27 种异常。
+Two strikes end the shift. Correct reports pay more.,误报两次即结束值班。正确报告可获更高分数。
+Only false reports cost a strike. Filed reports are safe to recheck.,只有误报才消耗容错。重复核对已归档的异常不会扣分。
+Already filed. No strike added.,已归档。本次复核不消耗容错。
+Two false reports ended this shift.,本次值班因两次误报而结束。
+Shift score is separate from investigation XP.,值班得分与调查经验值分别计算。
+Unique findings and closed cases earn XP.,首次记录调查发现和结案时可获得经验值。
+Base %d · speed +%d · streak +%d · strikes −%d,基础 %d · 速度 +%d · 连对 +%d · 误报 −%d
+New contract best,刷新合约最佳
+Daily completion credited,今日首次完成已入档
+Daily best updated,刷新今日最佳
+Daily credit already filed,今日完成进度已入档
+New display in the archive,档案室新增陈列
+Jump to a shift record,跳转至值班记录
+Ambience volume,环境音量
+Effects volume,音效音量
+Music volume,音乐音量
+Display mode,显示模式
+Windowed,窗口
+Fullscreen,全屏
+Reduce UI motion,减少界面动画
+Keep lift travel and camera controls. Reduce interface movement.,减少界面动画。电梯运行和镜头控制照常。
+←   R-04 RELAY BAY,←   R-04 继电器区
+WAITING AREA,候车区
+Audio,音频
+Controls and display,操作与显示
+Shift contract,值班合约
+The desk lamp is on.,台灯已打开。
+The desk lamp is off.,台灯已关掉。
+NIGHT CLEANING,夜间清洁
+SIGN AFTER ROUND,巡查完毕后签字
+NIGHT SERVICES,夜间车次
+02:17  SPECIAL,02:17  专列
+05:36  FIRST UP,05:36  首班上行车
+Call the night desk,拨打夜班值班室
+Hang up,挂断电话
+Night desk. Arthur Bell speaking. Did the station send its copy?,夜班值班室。我是亚瑟·贝尔。车站把他们那份送来了吗？
+Their copy is here. I'll bring it back with the shift ledger.,车站的那份在这里。我会连同值班登记簿一起带回来。
+Put it on top of the morning papers. I'll be here until the rain lets up.,把它放在交班文件的最上面。我会等到雨小一点再走。
+COURTYARD SURVEY,中庭勘察
+RELAY FEED,继电器供电
+Read the courtyard survey,查看中庭勘察记录
+Survey file 04. The courtyard photograph is a reference for normal window lights.,勘察档案 04。请以中庭照片为参照辨认正常的窗户灯光。
+SERVICE CAMERAS,勤务监控
+MARROW FEN,马罗芬
+04 / NIGHT SERVICE,04 / 夜间勤务
+KEEP THE PLATFORM CLEAR,请保持站台畅通
+EXTRACT,排风
+E at Lift 04 selects a floor. After 5 reports return to G.,在 04 号电梯按 E 选层。提交 5 份报告后返回 G 层。

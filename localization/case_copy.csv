@@ -1,0 +1,112 @@
+keys,en,zh_CN,_context
+CASE_001_EVIDENCE_INCIDENT_REPORT_NAME,Incident report,事件报告,CASE 001 source incident_report / name
+CASE_001_EVIDENCE_INCIDENT_REPORT_DESCRIPTION,Filed by caretaker Rowan Vale at 21:10. Vale reports that an unknown intruder forced the display latch and removed prototype BD-17 after closing. The report cites a bent display bracket as evidence of entry.,看管人罗恩·韦尔于 21:10 提交。据韦尔称，一名身份不明的闯入者在关门后撬开柜闩，取走了原型 BD-17。他以弯曲的展柜托架作为闯入的证据。,CASE 001 source incident_report / description
+CASE_001_EVIDENCE_INCIDENT_REPORT_SIGNIFICANCE,This is Vale's account. It establishes the time and means of the alleged theft for comparison with independent observations.,这是韦尔的说法。报告列出了所谓失窃的时间和手法，可与独立观察相互核对。,CASE 001 source incident_report / significance
+CASE_001_EVIDENCE_REPAIR_REQUEST_NAME,Repair request BD-17,BD-17 维修申请,CASE 001 source repair_request / name
+CASE_001_EVIDENCE_REPAIR_REQUEST_DESCRIPTION,"20:45, same evening. Rowan Vale requests a quiet calibration adjustment to BD-17. The supervisor marks it DEFERRED until the morning. The handover note lists the W-3 trolley with white chevrons and the repair bench as the equipment to use once approved.",当晚 20:45，罗恩·韦尔申请在无人打扰时对 BD-17 进行校准。主管批注「暂缓」，要求等到早晨。交接单写明，获批后可使用带白色人字纹的 W-3 推车和维修台。,CASE 001 source repair_request / description
+CASE_001_EVIDENCE_REPAIR_REQUEST_SIGNIFICANCE,"The request identifies the object, the planned equipment and the caretaker's reason to consider moving it. Approval had been deferred.",申请单说明了物件、原定使用的工具，以及看管人为何想移动它。批准此前已被暂缓。,CASE 001 source repair_request / significance
+CASE_001_EVIDENCE_LATCH_PHOTO_NAME,Intact latch photograph,完好的柜闩照片,CASE 001 source latch_photo / name
+CASE_001_EVIDENCE_LATCH_PHOTO_DESCRIPTION,The client photographed the cabinet after the report. Both latch halves are straight and seated. A continuous stripe of inspection paint crosses the latch and its fixings. The bent display bracket is a separate fitting inside the cabinet.,委托人在报告提交后拍下了展柜。柜闩的两半笔直，均固定到位。一道完整的检验漆线横跨柜闩及固定件。弯曲的托架是展柜内另一件独立的部件。,CASE 001 source latch_photo / description
+CASE_001_EVIDENCE_LATCH_PHOTO_SIGNIFICANCE,The absence of damage at the reported entry point is independent of the damage to the internal bracket.,所称闯入口没有受损，与柜内托架的损坏是两回事。,CASE 001 source latch_photo / significance
+CASE_001_EVIDENCE_DISPLAY_ACCESS_NAME,Keyed cabinet access,用钥匙打开的展柜,CASE 001 source display_access / name
+CASE_001_EVIDENCE_DISPLAY_ACCESS_DESCRIPTION,At 20:52 Vale opens the occupied display with a key. The latch stays seated and the bracket is still straight.,20:52，韦尔用钥匙打开仍放有原型的展柜。柜闩未移位，托架也仍是直的。,CASE 001 source display_access / description
+CASE_001_EVIDENCE_DISPLAY_ACCESS_SIGNIFICANCE,"The person on camera had key access, and the prototype was still inside at this point.",录像里的人持有钥匙，当时原型还在柜中。,CASE 001 source display_access / significance
+CASE_001_EVIDENCE_CORRIDOR_TROLLEY_NAME,White-chevron trolley,白色人字纹推车,CASE 001 source corridor_trolley / name
+CASE_001_EVIDENCE_CORRIDOR_TROLLEY_DESCRIPTION,At 20:55 Vale pushes trolley W-3 toward the repair bay. The load's BD-17 tag and the trolley's white chevrons are visible.,20:55，韦尔将 W-3 推车推向维修工位。能看见货物上 BD-17 的标签和推车上的白色人字纹。,CASE 001 source corridor_trolley / description
+CASE_001_EVIDENCE_CORRIDOR_TROLLEY_SIGNIFICANCE,The marked load can be matched across the corridor and repair-bay recordings.,凭标记可以在走廊和维修工位的录像中辨认出同一件货物。,CASE 001 source corridor_trolley / significance
+CASE_001_EVIDENCE_REPAIR_BENCH_NAME,Prototype on repair bench,维修台上的原型,CASE 001 source repair_bench / name
+CASE_001_EVIDENCE_REPAIR_BENCH_DESCRIPTION,At 20:57 Vale unloads BD-17 from the same white-chevron trolley and sets it on the repair bench.,20:57，韦尔从同一辆白色人字纹推车上卸下 BD-17，放到维修台上。,CASE 001 source repair_bench / description
+CASE_001_EVIDENCE_REPAIR_BENCH_SIGNIFICANCE,The recording places the prototype inside the workshop thirteen minutes before the claimed theft.,录像表明，在所谓盗窃发生前十三分钟，原型就在工坊里。,CASE 001 source repair_bench / significance
+CASE_001_EVIDENCE_DISPLAY_DAMAGE_NAME,Damage to empty display,空展柜受损,CASE 001 source display_damage / name
+CASE_001_EVIDENCE_DISPLAY_DAMAGE_DESCRIPTION,At 21:04 Vale levers the internal bracket in the already-empty display. The cabinet door is open and the external latch is clear of the tool.,21:04，韦尔撬动已经空了的展柜内的托架。柜门开着，工具没有碰到外侧的柜闩。,CASE 001 source display_damage / description
+CASE_001_EVIDENCE_DISPLAY_DAMAGE_SIGNIFICANCE,"The damage occurs after the move. The footage shows what Vale did, while the motive requires corroboration.",损坏发生在搬移以后。录像能看出韦尔做了什么，他的动机还需要佐证。,CASE 001 source display_damage / significance
+CASE_001_EVIDENCE_WITNESS_ADMISSION_NAME,Vale's follow-up admission,韦尔在追问中的供认,CASE 001 source witness_admission / name
+CASE_001_EVIDENCE_WITNESS_ADMISSION_DESCRIPTION,"Vale admits moving BD-17 to the repair bench without approval, bending the empty bracket and filing the break-in story to conceal the move.",韦尔承认未经批准将 BD-17 移到维修台，之后弄弯空展柜的托架，再谎报有人破门行窃，以掩盖擅自搬移的事实。,CASE 001 source witness_admission / description
+CASE_001_EVIDENCE_WITNESS_ADMISSION_SIGNIFICANCE,The admission supplies intent and explains why the damage and the written account diverge from the recordings.,供认说明了动机，也解释了损坏情况和书面说法为何与录像不符。,CASE 001 source witness_admission / significance
+CASE_001_WITNESS_INITIAL_ACCOUNT_PROMPT,What did you report at 21:10?,你在 21:10 报告了什么？,CASE 001 interview initial_account / prompt
+CASE_001_WITNESS_INITIAL_ACCOUNT_BEAT_0,I found the display empty.,我发现展柜空了。,CASE 001 interview initial_account / timed subtitle
+CASE_001_WITNESS_INITIAL_ACCOUNT_BEAT_1,From the bracket I figured somebody forced the latch and got out before I filed the report.,看托架那样子，我就以为有人撬开柜闩，赶在我报案前跑了。,CASE 001 interview initial_account / timed subtitle
+CASE_001_WITNESS_INITIAL_ACCOUNT_BEAT_2,I didn't see anyone leave.,我没看见有人离开。,CASE 001 interview initial_account / timed subtitle
+CASE_001_WITNESS_ASK_REQUEST_PROMPT,Ask about the deferred repair request,询问被暂缓的维修申请,CASE 001 interview ask_request / prompt
+CASE_001_WITNESS_ASK_REQUEST_HINT,Read and file the repair request in the archive.,阅读并归档档案室里的维修申请。,CASE 001 interview ask_request / hint
+CASE_001_WITNESS_ASK_REQUEST_BEAT_0,I wanted to adjust BD-17.,我想调校 BD-17。,CASE 001 interview ask_request / timed subtitle
+CASE_001_WITNESS_ASK_REQUEST_BEAT_1,The supervisor told me to wait until morning.,主管让我等到早上。,CASE 001 interview ask_request / timed subtitle
+CASE_001_WITNESS_ASK_REQUEST_BEAT_2,I had a cabinet key for routine maintenance.,日常维护时，我有一把展柜钥匙。,CASE 001 interview ask_request / timed subtitle
+CASE_001_WITNESS_ASK_TRANSFER_PROMPT,Ask about the trolley and the bench,询问推车和维修台,CASE 001 interview ask_transfer / prompt
+CASE_001_WITNESS_ASK_TRANSFER_HINT,Bookmark the corridor trolley and the repair-bay placement.,标记录到走廊推车和原型放上维修台的片段。,CASE 001 interview ask_transfer / hint
+CASE_001_WITNESS_ASK_TRANSFER_BEAT_0,"That's W-3, and yes, that's me at the bench.",那是 W-3，对，维修台边的人也是我。,CASE 001 interview ask_transfer / timed subtitle
+CASE_001_WITNESS_ASK_TRANSFER_BEAT_1,I can account for how it got there.,我能解释东西怎么到那儿的。,CASE 001 interview ask_transfer / timed subtitle
+CASE_001_WITNESS_ASK_TRANSFER_BEAT_2,The broken bracket is a separate thing.,托架断了是另一回事。,CASE 001 interview ask_transfer / timed subtitle
+CASE_001_WITNESS_CONFRONT_PROMPT,Confront Vale with the transfer and later damage,拿搬移和后续损坏的录像向韦尔追问,CASE 001 interview confront / prompt
+CASE_001_WITNESS_CONFRONT_HINT,"Bookmark the transfer in the corridor and repair bay, then find when the empty display was damaged.",标记走廊和维修工位的搬移画面，再找出空展柜受损的时刻。,CASE 001 interview confront / hint
+CASE_001_WITNESS_CONFRONT_BEAT_0,All right.,好吧。,CASE 001 interview confront / timed subtitle
+CASE_001_WITNESS_CONFRONT_BEAT_1,I moved BD-17 to the bench for the adjustment even though permission was deferred.,虽然批准暂缓了，我还是把 BD-17 搬到了维修台准备调校。,CASE 001 interview confront / timed subtitle
+CASE_001_WITNESS_CONFRONT_BEAT_2,Later I bent the empty bracket with a tool and wrote the forced-latch story.,后来我用工具弄弯了空柜里的托架，编了个撬闩行窃的说法。,CASE 001 interview confront / timed subtitle
+CASE_001_WITNESS_CONFRONT_BEAT_3,I thought it would hide the move.,我以为这样就能掩盖搬移的事。,CASE 001 interview confront / timed subtitle
+CASE_001_WITNESS_CONFRONT_BEAT_4,The unit is still in the repair bay.,原型还在维修工位。,CASE 001 interview confront / timed subtitle
+CASE_003_EVIDENCE_TIMETABLE_NAME,Night departures sheet,夜间发车表,CASE 003 source timetable / name
+CASE_003_EVIDENCE_TIMETABLE_DESCRIPTION,A red DEPARTED stamp is set over a handwritten 02:17 special. The train-number column beside it is blank.,手写的 02:17 特别班次上盖有红色「已出发」章，旁边的车次编号栏空着。,CASE 003 source timetable / description
+CASE_003_EVIDENCE_TIMETABLE_SIGNIFICANCE,The stamp attests to a local entry. A movement record from the signalman would independently verify a train.,印章只能证明车站录入了这一笔。若有列车开出，信号员的行车记录可独立核实。,CASE 003 source timetable / significance
+CASE_003_EVIDENCE_TIMETABLE_RECORD,"MARROW FEN  /  STATION COPY
+17 NOVEMBER 1956
+01:46    Goods relief    P. 2
+02:17    Special          P. 0    DEPARTED
+05:36    First up          P. 1","马罗芬  /  车站存档
+1956 年 11 月 17 日
+01:46    加开货运    2 号站台
+02:17    特别班次    0 号站台    已出发
+05:36    首班上行    1 号站台",CASE 003 source timetable / record
+CASE_003_EVIDENCE_STATION_MAP_NAME,Official station plan,官方站场图,CASE 003 source station_map / name
+CASE_003_EVIDENCE_STATION_MAP_DESCRIPTION,"The public map lists platforms 1 and 2. Where the doorway ahead leads to the edge of Platform 0, the plan shows a retaining wall.",公示图列出了 1、2 号站台。正前方的门明明通往 0 号站台边缘，图上却画着一堵挡土墙。,CASE 003 source station_map / description
+CASE_003_EVIDENCE_STATION_MAP_SIGNIFICANCE,Compare the plan to the platform’s physical sign and the ticket issued for it.,将站场图与现场站台标牌及签发的车票比对。,CASE 003 source station_map / significance
+CASE_003_EVIDENCE_STATION_MAP_RECORD,"EASTERN DISTRICT  /  PUBLIC PLAN 1956
+Ticket office → Platform 1 (Up)
+Footbridge   → Platform 2 (Down)
+Red hatched area   /   Solid retaining wall","东区  /  1956 年公示图
+售票处 → 1 号站台（上行）
+天桥 → 2 号站台（下行）
+红色斜线区  /  实心挡土墙",CASE 003 source station_map / record
+CASE_003_EVIDENCE_STOPPED_CLOCK_NAME,Stopped platform clock,停走的站台时钟,CASE 003 source stopped_clock / name
+CASE_003_EVIDENCE_STOPPED_CLOCK_DESCRIPTION,The hands are stopped at 02:17. A dated isolation tag is wired through the movement housing below the enamel Platform 0 sign.,指针停在 02:17。搪瓷的 0 号站台标牌下，机芯外壳上用铁丝系着一张注明日期的隔离标签。,CASE 003 source stopped_clock / description
+CASE_003_EVIDENCE_STOPPED_CLOCK_SIGNIFICANCE,The clock is physical evidence of the platform. A stopped clock cannot independently time a departure.,这座钟是站台存在的实物证据。停走的钟不能独立证明发车时间。,CASE 003 source stopped_clock / significance
+CASE_003_EVIDENCE_STOPPED_CLOCK_RECORD,"PLATFORM 0  /  EAST CLOCK
+Hands fixed at 02:17.
+Clock circuit isolated. 17 NOV 1956.
+Do not reset until tested.","0 号站台  /  东侧时钟
+指针停在 02:17。
+时钟电路已隔离。1956 年 11 月 17 日。
+测试前请勿复位。",CASE 003 source stopped_clock / record
+CASE_003_EVIDENCE_PLATFORM_TICKET_NAME,Platform 0 ticket,0 号站台车票,CASE 003 source platform_ticket / name
+CASE_003_EVIDENCE_PLATFORM_TICKET_DESCRIPTION,A green card on the platform bench carries a counterfoil and a transfer docket in two different inks.,站台长凳上有张绿色卡片，存根和转运凭单用了两种不同的墨水。,CASE 003 source platform_ticket / description
+CASE_003_EVIDENCE_PLATFORM_TICKET_SIGNIFICANCE,The same counterfoil number should appear on any luggage sent with this passenger.,与这位乘客同行的行李记录上，应当也有相同的存根编号。,CASE 003 source platform_ticket / significance
+CASE_003_EVIDENCE_PLATFORM_TICKET_RECORD,"MARROW FEN  /  PLATFORM 0
+17 NOV 56     02:17
+Counterfoil MF-217     One passenger
+Transfer docket   L04 / R-04","马罗芬  /  0 号站台
+1956 年 11 月 17 日    02:17
+存根 MF-217    乘客一名
+转运凭单  L04 / R-04",CASE 003 source platform_ticket / record
+CASE_003_EVIDENCE_SIGNAL_REGISTER_NAME,Night signal register,夜班信号登记簿,CASE 003 source signal_register / name
+CASE_003_EVIDENCE_SIGNAL_REGISTER_DESCRIPTION,The block register records the line closed at 02:17 and the starter at danger. The control lever carries the matching seal number.,闭塞登记簿记载，02:17 线路封锁，出站信号禁止通行。操纵杆上的铅封编号也相符。,CASE 003 source signal_register / description
+CASE_003_EVIDENCE_SIGNAL_REGISTER_SIGNIFICANCE,The station departure stamp has no authorized railway movement behind it.,车站盖了出发章，却没有对应的列车获得行车许可。,CASE 003 source signal_register / significance
+CASE_003_EVIDENCE_SIGNAL_REGISTER_RECORD,"EASTERN DISTRICT  /  BLOCK REGISTER
+01:46   Goods relief clear of block
+02:00–02:40   Down line blocked for works
+02:17   Starter at danger. No authority issued.
+Lever seal 113 intact at handover.","东区  /  闭塞登记簿
+01:46    加开货运已驶离闭塞区间
+02:00–02:40    下行线封锁施工
+02:17    出站信号禁止通行。未发出行车许可。
+交班时操纵杆铅封 113 完好。",CASE 003 source signal_register / record
+CASE_003_EVIDENCE_LUGGAGE_RECORD_NAME,Luggage transfer ledger,行李转运账簿,CASE 003 source luggage_record / name
+CASE_003_EVIDENCE_LUGGAGE_RECORD_DESCRIPTION,The luggage line repeats the passenger’s counterfoil. It names Lift 04 and the return relay from the earlier survey.,行李记录再次出现乘客的存根编号，并写明了之前勘察时见过的 04 号电梯及返程继电器。,CASE 003 source luggage_record / description
+CASE_003_EVIDENCE_LUGGAGE_RECORD_SIGNIFICANCE,"The matching transfer links the passenger’s docket to the passage network. It records a valise, without saying what happened to the passenger.",匹配的转运记录将乘客的凭单与通道网络联系起来。账簿记录了一只手提箱，却没有交代乘客的去向。,CASE 003 source luggage_record / significance
+CASE_003_EVIDENCE_LUGGAGE_RECORD_RECORD,"MARROW FEN  /  TRANSFERS
+17 NOV 56     02:17
+MF-217   Brown valise   1 piece
+Sent by service lift 04. Return circuit R-04.
+Receiving shelf marked PRIVATE OFFICE.","马罗芬  /  转运记录
+1956 年 11 月 17 日    02:17
+MF-217    棕色手提箱    一件
+经 04 号勤务电梯转运。返程电路 R-04。
+接收架标注「私人办公室」。",CASE 003 source luggage_record / record

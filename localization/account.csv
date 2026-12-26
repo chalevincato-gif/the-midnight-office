@@ -1,0 +1,27 @@
+keys,en,zh_CN
+Detective account,Detective account,侦探账户
+"Sign in to keep your collection and gameplay time.","Sign in to keep your collection and gameplay time.",登录后即可保存收藏和游玩时长。
+Username,Username,用户名
+Password,Password,密码
+Sign in,Sign in,登录
+Register,Register,注册
+Play offline,Play offline,离线游玩
+Enter office,Enter office,进入办公室
+Sign out,Sign out,退出登录
+Letters collected,Letters collected,已归档信件
+Objects collected,Objects collected,已收集物件
+Successful sign-ins,Successful sign-ins,成功登录次数
+Total gameplay time,Total gameplay time,累计游玩时长
+Contacting the account service…,Contacting the account service…,正在连接账户服务……
+Some progress is waiting to sync.,Some progress is waiting to sync.,部分进度正在等待同步。
+"Enter a username with 3–32 letters, numbers, dots, dashes, or underscores.","Enter a username with 3–32 letters, numbers, dots, dashes, or underscores.",用户名须为 3 至 32 个字，可使用字母、汉字、数字、点、连字符或下划线。
+Use a password with 8–128 characters.,Use a password with 8–128 characters.,密码须为 8 至 128 个字符。
+The username or password is incorrect.,The username or password is incorrect.,用户名或密码不正确。
+That username is already registered. Sign in with your password.,That username is already registered. Sign in with your password.,该用户名已注册。请使用密码登录。
+"Backend unavailable. Start PostgreSQL and run backend/start.ps1, then retry.","Backend unavailable. Start PostgreSQL and run backend/start.ps1, then retry.",无法连接后端。请启动 PostgreSQL 并运行 backend/start.ps1 后重试。
+Your session has expired. Sign in again to restore your progress.,Your session has expired. Sign in again to restore your progress.,登录已过期。请重新登录以恢复进度。
+Account data could not be written to this device.,Account data could not be written to this device.,无法在此设备上保存账户数据。
+The account service could not complete the request. Please retry.,The account service could not complete the request. Please retry.,账户服务未能完成请求。请重试。
+Letter filed,Letter filed,信件已归档
+File letter to account,File letter to account,将信件归档到账户
+Sign in from Office settings to file this letter.,Sign in from Office settings to file this letter.,请在办公室设置中登录账户后归档此信件。
